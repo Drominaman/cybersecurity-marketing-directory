@@ -1,5 +1,7 @@
 [build]
-  command = "npm run build"
+  # The restored .next/cache breaks next/font/google under Turbopack ("queries
+  # have exactly one entry", exit 2). Start every build from a clean cache.
+  command = "rm -rf .next/cache && npm run build"
   publish = ".next"
 
 [[plugins]]
