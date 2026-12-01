@@ -1,5 +1,8 @@
+import type { ReactNode } from 'react';
+
 interface TldrSummaryProps {
-  points: string[];
+  // Plain text, or JSX when a point needs a link.
+  points: ReactNode[];
 }
 
 export default function TldrSummary({ points }: TldrSummaryProps) {
