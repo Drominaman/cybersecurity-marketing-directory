@@ -777,5 +777,44 @@
     "linkedinUrl": "https://www.linkedin.com/company/obilityb2b",
     "clutchUrl": "https://clutch.co/profile/obility",
     "lastVerified": "2026-08-30"
+  },
+  {
+    "id": "the-rubicon-agency",
+    "name": "The Rubicon Agency",
+    "website": "https://therubiconagency.com/cybersecurity-marketing-agency/",
+    "description": "The Rubicon Agency is a B2B cybersecurity marketing agency that helps vendors and service providers take complex products to market. Its work covers brand positioning, content marketing, demand generation and partner marketing. Rubicon is a good fit for security companies that need to explain a technical offer to several people in the buying process, from the person evaluating the product to the executive approving the spend. Its cybersecurity clients include Trend AI, OpenText, Fossa, Symantec and RSA Security.",
+    "shortDescription": "B2B cybersecurity marketing agency for brand positioning, content marketing, demand generation and partner marketing.",
+    "featured": false,
+    "services": [
+      "Brand Strategy",
+      "Content Marketing",
+      "Demand Generation"
+    ],
+    "specialties": [
+      "Brand Positioning",
+      "Partner Marketing",
+      "Enterprise Demand Generation"
+    ],
+    "location": "Leigh-on-Sea, Essex, UK",
+    "geography": "Regional - UK",
+    "clientTypes": [
+      "Enterprise Security Vendors",
+      "Security Service Providers"
+    ],
+    "notableClients": [
+      "Trend AI",
+      "OpenText",
+      "Fossa",
+      "Symantec",
+      "RSA Security"
+    ],
+    "editorNotes": "Suited to cybersecurity vendors and service providers that need to sharpen their positioning and build enterprise demand. Pricing isn’t published: contact Rubicon for a quote based on the scope of the brief.",
+    "pros": [
+      "Cybersecurity clients shown on its own site include Trend AI, OpenText, Fossa, Symantec and RSA Security",
+      "Published cybersecurity case studies for OpenText, Trend AI, Carbonite and Proofpoint",
+      "Takes on single projects, such as a messaging framework or a website, as well as retained programmes"
+    ],
+    "linkedinUrl": "https://www.linkedin.com/company/5312053",
+    "lastVerified": "2026-12-04"
   }
 ]
