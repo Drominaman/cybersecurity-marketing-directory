@@ -48,6 +48,13 @@
   status = 301
   force = true
 
+# Babel PR removed 2026-12-04
+[[redirects]]
+  from = "/agency/babel-pr"
+  to = "/location/uk"
+  status = 301
+  force = true
+
 [[redirects]]
   from = "/submit"
   to = "/submit-agency"
