@@ -41,7 +41,7 @@ export default function ComparisonTable({ agencies }: ComparisonTableProps) {
                 Agency
               </th>
               {agencies.map((agency) => {
-                const logoUrl = getAgencyLogoUrl(agency.website);
+                const logoUrl = getAgencyLogoUrl(agency);
                 return (
                   <th key={agency.id} className="px-6 py-4 text-center min-w-[200px]">
                     {logoUrl && (

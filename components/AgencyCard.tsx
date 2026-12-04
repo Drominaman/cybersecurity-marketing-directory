@@ -30,7 +30,7 @@ interface AgencyCardProps {
 
 export default function AgencyCard({ agency }: AgencyCardProps) {
   const badges = agency.editorBadges || [];
-  const logoUrl = getAgencyLogoUrl(agency.website);
+  const logoUrl = getAgencyLogoUrl(agency);
 
   return (
     <div className="bg-gray-900 border-4 border-white p-4 sm:p-6 hover:shadow-[8px_8px_0px_0px_rgba(255,255,255,0.3)] transition-all relative">

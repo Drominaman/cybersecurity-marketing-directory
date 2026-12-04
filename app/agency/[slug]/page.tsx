@@ -86,7 +86,7 @@ export default async function AgencyPage({ params }: { params: Promise<{ slug: s
     ...(agency.designRushUrl ? [agency.designRushUrl] : []),
   ];
 
-  const logoUrl = getAgencyLogoUrl(agency.website);
+  const logoUrl = getAgencyLogoUrl(agency);
 
   // Schema.org markup for the agency
   const agencySchema = {

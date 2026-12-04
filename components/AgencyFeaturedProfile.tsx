@@ -24,7 +24,7 @@ const FIT_GAP_CHANNELS: [string, string][] = [
 ];
 
 export default function AgencyFeaturedProfile({ agency }: { agency: Agency }) {
-  const logoUrl = getAgencyLogoUrl(agency.website);
+  const logoUrl = getAgencyLogoUrl(agency);
 
   const facts: [string, string][] = [];
   if (agency.yearFounded) facts.push(['Founded', String(agency.yearFounded)]);
