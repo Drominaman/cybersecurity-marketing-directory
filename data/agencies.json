@@ -781,5 +781,53 @@
     "linkedinUrl": "https://www.linkedin.com/company/5312053",
     "lastVerified": "2026-12-04",
     "logo": "/logos/the-rubicon-agency.svg"
+  },
+  {
+    "id": "devlo",
+    "name": "devlo",
+    "website": "https://devlo.ch/en",
+    "description": "devlo is a B2B prospecting agency founded in 2020 in the canton of Vaud, Switzerland. It runs outbound campaigns by cold email, LinkedIn and phone, and books meetings with buyers for its clients across Switzerland, Belgium, France and the DACH region. Its cybersecurity work includes more than ten campaigns for Saporo, a cybersecurity software company, in which devlo qualified 4,500 target companies. devlo works on outbound only and does not offer content, SEO or PR.",
+    "shortDescription": "Swiss B2B outbound agency: cold email, LinkedIn and cold calling to book meetings with IT and security buyers.",
+    "featured": false,
+    "services": [
+      "Lead Generation"
+    ],
+    "specialties": [
+      "Cold Email",
+      "LinkedIn Outreach",
+      "Cold Calling",
+      "Appointment Setting"
+    ],
+    "location": "Vaud, Switzerland",
+    "geography": "Regional - Europe",
+    "yearFounded": 2020,
+    "minBudget": "CHF 3,500/month",
+    "clientTypes": [
+      "Cybersecurity Vendors",
+      "MSSPs",
+      "IT Integrators"
+    ],
+    "notableClients": [
+      "Saporo"
+    ],
+    "caseStudies": [
+      {
+        "client": "Saporo",
+        "results": "4,500 target companies qualified across 10+ campaigns, with a 26% reply rate",
+        "description": "Outbound campaigns for a cybersecurity software company across France, the United States, the Middle East, DACH and Benelux."
+      }
+    ],
+    "editorNotes": "Suited to security vendors selling into Switzerland and Europe that want booked meetings from outbound. devlo is an outbound specialist, and its published cybersecurity work so far is one client.",
+    "pros": [
+      "Published cybersecurity case study: more than ten outbound campaigns for Saporo, with 4,500 companies qualified and a 26% reply rate",
+      "Publishes its price: managed outbound for cybersecurity and IT firms from CHF 3,500 a month",
+      "Runs campaigns in French, German, English and Dutch"
+    ],
+    "cons": [
+      "One published cybersecurity client; its other case studies are in other sectors",
+      "Outbound only: no content, SEO or PR"
+    ],
+    "linkedinUrl": "https://www.linkedin.com/company/devlo-connects-you-with-more-prospects",
+    "lastVerified": "2026-12-16"
   }
 ]

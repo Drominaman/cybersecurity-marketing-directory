@@ -276,8 +276,7 @@ export default function MethodologyPage() {
                 award does not change how any agency is listed or ordered.
               </p>
               <p>
-                This directory is run by the team behind Content Visit, which is eligible and is judged
-                by the same panel as everyone else. See the{' '}
+                Agencies connected to the people who run this directory cannot enter. See the{' '}
                 <Link href={agencyOfTheYear.path} className="text-ink underline hover:text-accent">
                   award rules and dates
                 </Link>

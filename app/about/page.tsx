@@ -13,7 +13,7 @@ const pageUrl = 'https://cybersecuritymarketingagencies.com/about';
 export const metadata: Metadata = {
   title: 'About Us - Cybersecurity Marketing Agencies',
   description:
-    'Who runs the Cybersecurity Marketing Agencies directory, why it exists, how agencies are listed and checked, and how to get in touch.',
+    'Why the Cybersecurity Marketing Agencies directory exists, how agencies are listed and checked, and how to get in touch.',
   alternates: { canonical: pageUrl },
 };
 
@@ -52,10 +52,21 @@ const whatWeDo = [
 
 function PersonCard({ person }: { person: TeamMember }) {
   return (
-    <div className="bg-white border border-line rounded-md p-6 text-left">
-      <h3 className="text-lg font-semibold text-ink">{person.name}</h3>
+    <div className="flex flex-col items-center text-center">
+      {person.photo && (
+        // Stylised portraits from scripts/stylise-portrait.py, in public/team/.
+        // eslint-disable-next-line @next/next/no-img-element
+        <img
+          src={person.photo}
+          alt={`${person.name}, ${person.role}`}
+          width={176}
+          height={176}
+          className="w-44 h-44 rounded-full object-cover mb-5 ring-4 ring-band"
+        />
+      )}
+      <h3 className="text-xl font-semibold text-ink">{person.name}</h3>
       <p className="text-accent text-sm font-medium mb-3">{person.role}</p>
-      <p className="text-neutral-800 text-sm leading-relaxed">{person.bio}</p>
+      <p className="text-neutral-800 text-sm leading-relaxed max-w-xs">{person.bio}</p>
       {person.linkedinUrl && (
         <a
           href={person.linkedinUrl}
@@ -84,7 +95,7 @@ export default function AboutPage() {
       name: 'About Cybersecurity Marketing Agencies',
       url: pageUrl,
       description:
-        'Who runs the Cybersecurity Marketing Agencies directory, why it exists and how agencies are listed and checked.',
+        'Why the Cybersecurity Marketing Agencies directory exists and how agencies are listed and checked.',
       about: {
         '@type': 'Organization',
         name: 'Cybersecurity Marketing Agencies',
@@ -129,10 +140,6 @@ export default function AboutPage() {
                 <p>
                   We started the directory in November 2025. It now lists {agencyCount} agencies, with a
                   published methodology and a library of buyer guides.
-                </p>
-                <p>
-                  The directory is run by the team behind Content Visit, a cybersecurity marketing agency
-                  that is also listed here.
                 </p>
               </div>
               <p className="mt-8 text-xl font-heading font-semibold text-ink leading-snug">
@@ -247,32 +254,28 @@ export default function AboutPage() {
         </section>
 
         {/* Who we are */}
-        <section className="bg-page border-t border-line">
-          <div className="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8 py-16 text-center">
-            <h2 className="text-3xl md:text-4xl font-bold text-ink mb-6">Who we are</h2>
-            {team.length > 0 ? (
-              <div className="grid sm:grid-cols-2 gap-5 mt-8">
-                {team.map((p) => <PersonCard key={p.name} person={p} />)}
-              </div>
-            ) : (
-              <p className="text-lg text-neutral-800 leading-relaxed max-w-3xl mx-auto">
-                Cybersecurity Marketing Agencies is run by the team behind{' '}
-                <Link href="/agency/content-visit" className="text-ink underline hover:text-accent">
-                  Content Visit
-                </Link>
-                , a marketing agency that works only with cybersecurity companies.
-              </p>
-            )}
-            {advisers.length > 0 && (
-              <>
-                <h2 className="text-2xl md:text-3xl font-bold text-ink mt-16 mb-8">Our advisers</h2>
-                <div className="grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
-                  {advisers.map((p) => <PersonCard key={p.name} person={p} />)}
-                </div>
-              </>
-            )}
-          </div>
-        </section>
+        {(team.length > 0 || advisers.length > 0) && (
+          <section className="bg-page border-t border-line">
+            <div className="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8 py-16 text-center">
+              {team.length > 0 && (
+                <>
+                  <h2 className="text-3xl md:text-4xl font-bold text-ink mb-10">Who we are</h2>
+                  <div className="grid sm:grid-cols-2 lg:grid-cols-3 gap-8">
+                    {team.map((p) => <PersonCard key={p.name} person={p} />)}
+                  </div>
+                </>
+              )}
+              {advisers.length > 0 && (
+                <>
+                  <h2 className="text-2xl md:text-3xl font-bold text-ink mt-16 mb-8">Our advisers</h2>
+                  <div className="grid sm:grid-cols-2 lg:grid-cols-3 gap-8">
+                    {advisers.map((p) => <PersonCard key={p.name} person={p} />)}
+                  </div>
+                </>
+              )}
+            </div>
+          </section>
+        )}
 
         {/* Closing band */}
         <section className="bg-brand text-white">

@@ -27,7 +27,7 @@ export const agencyOfTheYear = {
 
   // Add judges here. Until this has entries, the page says the panel will be
   // named before nominations close. Do not add anyone who has a commercial
-  // tie to an entrant, to Content Visit, or to this directory.
+  // tie to an entrant or to this directory.
   panel: [] as PanelMember[],
 
   // Set once the panel has reported. The page then switches to the result.
@@ -41,7 +41,7 @@ const awardUrl = `https://cybersecuritymarketingagencies.com${agencyOfTheYear.pa
 export function awardSummaryText(): string {
   const a = agencyOfTheYear;
   const lines = [
-    `The ${a.name} award ${a.year} is separate from the directory and does not change how any agency is listed or ordered. Entry is free. An outside panel judges documented work from ${a.workPeriod}. This directory is run by the team behind Content Visit, which is eligible and is judged by the same panel as every other entry.`,
+    `The ${a.name} award ${a.year} is separate from the directory and does not change how any agency is listed or ordered. Entry is free. An outside panel judges documented work from ${a.workPeriod}. Agencies connected to the people who run this directory cannot enter.`,
   ];
   if (a.winner) {
     lines.push(

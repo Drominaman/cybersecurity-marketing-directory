@@ -1,10 +1,14 @@
 // People shown in the About page's "Who we are" section.
-// Add real people only, with their own wording for the bio. The section
-// shows the line about who runs the directory until this list has names.
+// Real people only, with their own wording for the bio. The section is
+// hidden until this list has names.
+//
+// photo: a stylised portrait in public/team/, made with
+//   python3 scripts/stylise-portrait.py <original photo> <slug>
 export interface TeamMember {
   name: string;
   role: string;
   bio: string;
+  photo?: string;
   linkedinUrl?: string;
 }
 

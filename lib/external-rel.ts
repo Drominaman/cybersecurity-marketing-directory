@@ -11,7 +11,7 @@
 const ESTATE = [
   'cybervendorguide.com', 'pentestingproviders.com', 'geoagencies.com',
   'cybersecuritymarketingagencies.com', 'insidecybersec.com',
-  'cybersecstats.com', 'akeylessalternative.com', 'contentvisit.com',
+  'cybersecstats.com', 'akeylessalternative.com',
 ];
 
 export function isEstate(url: string): boolean {

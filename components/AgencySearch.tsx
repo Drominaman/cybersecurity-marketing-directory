@@ -8,7 +8,7 @@ import { Agency } from '@/types/agency';
 const MARKET_FILTERS = [
   { value: '', label: 'All markets', keywords: [] },
   { value: 'usa', label: 'USA', keywords: ['USA', 'United States', 'America', 'US', 'California', 'New York', 'San Diego', 'Irvine', 'Sacramento', 'NYC', 'NY', 'CA'] },
-  { value: 'europe', label: 'Europe', keywords: ['Europe', 'European', 'EU', 'DACH', 'Germany', 'France', 'Netherlands'] },
+  { value: 'europe', label: 'Europe', keywords: ['Europe', 'European', 'EU', 'DACH', 'Germany', 'France', 'Netherlands', 'Switzerland'] },
   { value: 'uk', label: 'UK', keywords: ['UK', 'United Kingdom', 'London', 'Britain'] },
   { value: 'global', label: 'Global', keywords: ['Global'] },
 ];

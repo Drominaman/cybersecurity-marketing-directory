@@ -11,7 +11,7 @@ import type { Metadata } from 'next';
 
 const locations = {
   'usa': { name: 'United States', keywords: ['USA', 'United States', 'America', 'US'] },
-  'europe': { name: 'Europe', keywords: ['Europe', 'European', 'EU'] },
+  'europe': { name: 'Europe', keywords: ['Europe', 'European', 'EU', 'Switzerland'] },
   'uk': { name: 'United Kingdom', keywords: ['UK', 'United Kingdom', 'London', 'Britain'] },
   'california': { name: 'California', keywords: ['California', 'CA', 'San Diego', 'Irvine', 'Sacramento'] },
   'new-york': { name: 'New York', keywords: ['New York', 'NY', 'NYC'] },

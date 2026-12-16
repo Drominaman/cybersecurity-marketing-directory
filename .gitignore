@@ -42,3 +42,6 @@ yarn-error.log*
 # typescript
 *.tsbuildinfo
 next-env.d.ts
+
+# Original team photos: only the stylised portraits in public/team are published
+data/team-photos/

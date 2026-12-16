@@ -15,10 +15,7 @@ const montserrat = Montserrat({
 });
 
 const allAgencyNames = getAllAgencies().map(a => a.name).sort((a, b) => a.localeCompare(b));
-// Content Visit is hardcoded first (not just relied on via the dynamic list below)
-// so it is guaranteed to appear in the search snippet regardless of data changes.
-const otherAgencyNames = allAgencyNames.filter(name => name !== "Content Visit");
-const agencyNames = ["Content Visit", ...otherAgencyNames];
+const agencyNames = allAgencyNames;
 
 export const metadata: Metadata = {
   title: "Cybersecurity Marketing Agencies 2026 - Best SEO & AI Visibility Experts",

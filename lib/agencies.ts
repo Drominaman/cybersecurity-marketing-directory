@@ -3,8 +3,9 @@ import agenciesDataRaw from '@/data/agencies.json';
 
 const agenciesData = agenciesDataRaw as Agency[];
 
+// Alphabetical, so no agency benefits from its place in the data file.
 export function getAllAgencies(): Agency[] {
-  return agenciesData;
+  return [...agenciesData].sort((a, b) => a.name.localeCompare(b.name));
 }
 
 // Featured Partners (disclosed paid placements) first, then everyone else -

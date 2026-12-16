@@ -71,7 +71,7 @@ export default function AgencyOfTheYearPage() {
               `Nominations are open from ${award.opens} to ${award.closes}. Entry is free.`,
               'Any agency with cybersecurity client work can be nominated, whether or not it is listed in the directory.',
               `An outside panel judges entries on work delivered in ${award.workPeriod}. Nobody at this directory scores entries or chooses the winner.`,
-              'This directory is run by the team behind Content Visit. Content Visit is eligible and is judged by the same panel as every other entry.',
+              'Agencies connected to the people who run this directory cannot enter.',
               'A listing, a Featured placement or sponsorship has no effect on eligibility or judging.',
               `The winner is announced in ${award.announcement}.`,
             ]}
@@ -98,37 +98,9 @@ export default function AgencyOfTheYearPage() {
                   . The panel announced its result in {winner.announced}.
                 </p>
                 {finalists.length > 0 && <p>Finalists: {finalists.join(', ')}.</p>}
-                {winner.agency === 'Content Visit' && (
-                  <p>
-                    Content Visit runs this directory. The result is the outside panel&apos;s and
-                    was published as the panel delivered it.
-                  </p>
-                )}
               </div>
             </section>
           )}
-
-          <section className="bg-panel border border-line p-10 mb-10 rounded-md">
-            <h2 className="text-2xl font-heading font-bold mb-6">
-              A disclosure first
-            </h2>
-            <div className="text-neutral-800 leading-relaxed space-y-4">
-              <p>
-                This directory is run by the team behind{' '}
-                <Link href="/agency/content-visit" className="text-ink underline hover:text-accent">
-                  Content Visit
-                </Link>
-                , an agency listed here. Content Visit is eligible for this award. We chose to allow
-                that, so the rules are written to keep our own entry honest.
-              </p>
-              <ul className="space-y-2 ml-1">
-                <li className="flex gap-3"><span className="text-accent" aria-hidden="true">&#8226;</span><span>Content Visit enters through the same nomination form as every other agency.</span></li>
-                <li className="flex gap-3"><span className="text-accent" aria-hidden="true">&#8226;</span><span>The outside panel judges its entry. We do not score entries, break ties or change the panel&apos;s result.</span></li>
-                <li className="flex gap-3"><span className="text-accent" aria-hidden="true">&#8226;</span><span>The directory gives Content Visit no help with its entry that other entrants do not get.</span></li>
-                <li className="flex gap-3"><span className="text-accent" aria-hidden="true">&#8226;</span><span>If Content Visit wins, this page says so next to this disclosure.</span></li>
-              </ul>
-            </div>
-          </section>
 
           <section className="bg-panel border border-line p-10 mb-10 rounded-md">
             <h2 className="text-2xl font-heading font-bold mb-6">
@@ -167,6 +139,7 @@ export default function AgencyOfTheYearPage() {
                 <li className="flex gap-3"><span className="text-accent" aria-hidden="true">&#8226;</span><span>It has operated as an agency for at least two years.</span></li>
                 <li className="flex gap-3"><span className="text-accent" aria-hidden="true">&#8226;</span><span>It has a working website and a LinkedIn company page.</span></li>
                 <li className="flex gap-3"><span className="text-accent" aria-hidden="true">&#8226;</span><span>It offers at least one marketing service the directory covers.</span></li>
+                <li className="flex gap-3"><span className="text-accent" aria-hidden="true">&#8226;</span><span>It has no connection to the people who run this directory.</span></li>
               </ul>
               <p>
                 An agency does not need a listing in the directory. Agencies can enter themselves, and

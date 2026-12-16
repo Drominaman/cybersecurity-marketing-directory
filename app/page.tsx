@@ -123,20 +123,8 @@ export default function Home() {
       <main id="main-content" className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-12">
 
         <TldrSummary points={[
-          <>
-            {allAgencies.length} vetted cybersecurity marketing agencies compared for 2026. Among them is
-            Content Visit, a{' '}
-            <a
-              href="https://www.contentvisit.com/"
-              target="_blank"
-              rel={externalRel('https://www.contentvisit.com/')}
-              className="text-ink underline hover:text-accent"
-            >
-              cybersecurity marketing agency
-            </a>{' '}
-            founded in 2018 that works only with security companies on SEO, content and AI visibility.
-          </>,
-          `Other agencies listed alphabetically (not ranked): ${allAgencies.filter(a => a.name !== 'Content Visit').map(a => a.name).sort((a, b) => a.localeCompare(b)).join(', ')}.`,
+          `${allAgencies.length} vetted cybersecurity marketing agencies compared for 2026.`,
+          `Agencies listed alphabetically (not ranked): ${allAgencies.map(a => a.name).sort((a, b) => a.localeCompare(b)).join(', ')}.`,
           'Filter by service (SEO, AI Visibility, PPC, PR) or location (US, UK, Europe).',
           'Every agency reviewed on domain expertise, documented results, and service breadth.',
           'We do not rank or recommend agencies. Compare on documented results and verified profiles.',

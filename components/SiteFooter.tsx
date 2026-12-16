@@ -65,7 +65,7 @@ export default function SiteFooter() {
         </div>
         <div className="border-t border-white/15 pt-6 flex flex-col md:flex-row md:items-start md:justify-between gap-4 text-xs text-white/70">
           <p className="max-w-md leading-relaxed">
-            A directory of cybersecurity marketing agencies, with named clients, documented work and a published methodology. Run by the team behind Content Visit.
+            A directory of cybersecurity marketing agencies, with named clients, documented work and a published methodology.
           </p>
           <p className="md:text-right">&copy; {new Date().getFullYear()} Cybersecurity Marketing Agencies</p>
         </div>
