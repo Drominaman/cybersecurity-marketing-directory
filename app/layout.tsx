@@ -1,5 +1,5 @@
 import type { Metadata } from "next";
-import { Inter } from "next/font/google";
+import { Montserrat } from "next/font/google";
 import Script from "next/script";
 import { Suspense } from "react";
 import "./globals.css";
@@ -7,10 +7,10 @@ import ConsultationCTA from "@/components/ConsultationCTA";
 import { getAllAgencies } from "@/lib/agencies";
 import PageViewBeacon from '@/components/PageViewBeacon'
 
-const inter = Inter({
-  variable: "--font-inter",
+const montserrat = Montserrat({
+  variable: "--font-montserrat",
   subsets: ["latin"],
-  weight: ["400", "500", "600", "700"],
+  weight: ["500", "600", "700"],
   display: "swap",
 });
 
@@ -85,7 +85,7 @@ export default function RootLayout({
   children: React.ReactNode;
 }>) {
   return (
-    <html lang="en">
+    <html lang="en" className={montserrat.variable}>
       <head>
         <link rel="llms-txt" href="https://cybersecuritymarketingagencies.com/llms.txt" />
         <link rel="alternate" type="application/rss+xml" title="Cybersecurity Marketing Agencies Blog" href="/feed.xml" />
@@ -95,11 +95,11 @@ export default function RootLayout({
         />
       </head>
       <body
-        className={`${inter.variable} antialiased`}
+        className="antialiased"
       >
         <a
           href="#main-content"
-          className="sr-only focus:not-sr-only focus:fixed focus:top-4 focus:left-4 focus:z-50 focus:bg-white focus:text-black focus:px-4 focus:py-2 focus:font-bold focus:border-2 focus:border-black"
+          className="sr-only focus:not-sr-only focus:fixed focus:top-4 focus:left-4 focus:z-50 focus:bg-white focus:text-ink focus:px-4 focus:py-2 focus:font-semibold focus:border focus:border-ink"
         >
           Skip to main content
         </a>

@@ -3,54 +3,52 @@
 import { useState } from 'react';
 import Link from 'next/link';
 
+const links = [
+  { href: '/', label: 'Directory' },
+  { href: '/compare', label: 'Compare' },
+  { href: '/best-cybersecurity-marketing-agency', label: 'Best agency' },
+  { href: '/blog', label: 'Blog' },
+  { href: '/about', label: 'About' },
+];
+
 export default function SiteNav() {
   const [menuOpen, setMenuOpen] = useState(false);
 
   return (
-    <nav className="bg-black border-b-4 border-white">
-      <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-3 flex items-center justify-between">
-        <Link href="/" className="text-sm font-mono text-white hover:text-gray-400 transition-colors">
-          ■ CYBERSEC.DIR v1.0
+    <nav className="bg-ink text-white">
+      <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-20 flex items-center justify-between gap-6">
+        <Link href="/" className="flex items-center gap-3 group" aria-label="Cybersecurity Marketing Agencies home">
+          <span className="grid grid-cols-2 gap-0.5 shrink-0" aria-hidden="true">
+            <span className="w-2.5 h-2.5 rounded-full bg-white" />
+            <span className="w-2.5 h-2.5 rounded-full bg-accent" />
+            <span className="w-2.5 h-2.5 rounded-full bg-accent" />
+            <span className="w-2.5 h-2.5 rounded-full bg-white" />
+          </span>
+          <span className="font-heading font-bold leading-tight text-[15px] sm:text-base">
+            Cybersecurity Marketing
+            <span className="block text-[11px] font-medium tracking-[0.3em] text-white/70 uppercase">Agencies</span>
+          </span>
         </Link>
 
         {/* Desktop nav */}
-        <div className="hidden md:flex items-center gap-4 text-sm font-mono">
-          <Link
-            href="/blog"
-            className="text-gray-300 hover:text-white transition-colors"
-          >
-            BLOG
-          </Link>
-          <Link
-            href="/best-cybersecurity-marketing-agency"
-            className="text-gray-300 hover:text-white transition-colors"
-          >
-            BEST AGENCY
-          </Link>
-          <Link
-            href="/compare"
-            className="text-gray-300 hover:text-white transition-colors"
-          >
-            COMPARE
-          </Link>
+        <div className="hidden md:flex items-center gap-7 text-sm">
+          {links.map(({ href, label }) => (
+            <Link key={href} href={href} className="font-medium text-white hover:text-accent transition-colors">
+              {label}
+            </Link>
+          ))}
           <Link
             href="/submit-agency"
-            className="text-gray-300 hover:text-white transition-colors"
+            className="bg-accent hover:bg-accent-dark text-white font-semibold px-5 py-2.5 rounded-sm transition-colors"
           >
-            SUBMIT AGENCY
-          </Link>
-          <Link
-            href="/"
-            className="text-white hover:text-gray-300 transition-colors border-2 border-white hover:border-gray-400 px-3 py-1"
-          >
-            DIRECTORY
+            Submit agency
           </Link>
         </div>
 
         {/* Hamburger button */}
         <button
           onClick={() => setMenuOpen(!menuOpen)}
-          className="md:hidden text-white font-mono text-sm border-2 border-white px-3 py-1 hover:bg-white hover:text-black transition-colors"
+          className="md:hidden text-white text-xl px-2 py-1 hover:text-accent transition-colors"
           aria-label="Toggle menu"
           aria-expanded={menuOpen}
         >
@@ -60,41 +58,23 @@ export default function SiteNav() {
 
       {/* Mobile dropdown */}
       {menuOpen && (
-        <div className="md:hidden border-t-2 border-white/20 bg-black px-4 pb-4">
-          <Link
-            href="/blog"
-            onClick={() => setMenuOpen(false)}
-            className="block py-3 text-sm font-mono text-gray-300 hover:text-white transition-colors border-b border-white/30"
-          >
-            BLOG
-          </Link>
-          <Link
-            href="/best-cybersecurity-marketing-agency"
-            onClick={() => setMenuOpen(false)}
-            className="block py-3 text-sm font-mono text-gray-300 hover:text-white transition-colors border-b border-white/30"
-          >
-            BEST AGENCY
-          </Link>
-          <Link
-            href="/compare"
-            onClick={() => setMenuOpen(false)}
-            className="block py-3 text-sm font-mono text-gray-300 hover:text-white transition-colors border-b border-white/30"
-          >
-            COMPARE
-          </Link>
+        <div className="md:hidden border-t border-white/15 bg-ink px-4 pb-5">
+          {links.map(({ href, label }) => (
+            <Link
+              key={href}
+              href={href}
+              onClick={() => setMenuOpen(false)}
+              className="block py-3 text-sm font-medium text-white hover:text-accent transition-colors border-b border-white/15"
+            >
+              {label}
+            </Link>
+          ))}
           <Link
             href="/submit-agency"
             onClick={() => setMenuOpen(false)}
-            className="block py-3 text-sm font-mono text-gray-300 hover:text-white transition-colors border-b border-white/30"
+            className="mt-4 block text-center bg-accent hover:bg-accent-dark text-white font-semibold px-5 py-3 rounded-sm transition-colors"
           >
-            SUBMIT AGENCY
-          </Link>
-          <Link
-            href="/"
-            onClick={() => setMenuOpen(false)}
-            className="block py-3 text-sm font-mono text-white hover:text-gray-300 transition-colors"
-          >
-            DIRECTORY
+            Submit agency
           </Link>
         </div>
       )}

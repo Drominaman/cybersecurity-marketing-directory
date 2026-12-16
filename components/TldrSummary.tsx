@@ -7,14 +7,12 @@ interface TldrSummaryProps {
 
 export default function TldrSummary({ points }: TldrSummaryProps) {
   return (
-    <div className="tldr-summary bg-gray-900 border-4 border-white p-6 mb-8 shadow-[4px_4px_0px_0px_rgba(255,255,255,0.2)]">
-      <h2 className="text-lg font-black text-white uppercase tracking-wider mb-4 flex items-center gap-2">
-        <span>&#9632;</span> TL;DR
-      </h2>
-      <ul className="space-y-2">
+    <div className="tldr-summary bg-panel rounded-md p-6 sm:p-8 mb-10">
+      <h2 className="text-lg font-semibold text-ink mb-4">TL;DR</h2>
+      <ul className="space-y-2.5">
         {points.map((point, i) => (
-          <li key={i} className="text-gray-300 flex items-start gap-2 text-sm leading-relaxed">
-            <span className="text-white mt-0.5 shrink-0">&#9656;</span>
+          <li key={i} className="text-neutral-800 flex items-start gap-3 text-[15px] leading-relaxed">
+            <span className="mt-2.5 w-1.5 h-1.5 rounded-full bg-accent shrink-0" aria-hidden="true" />
             <span>{point}</span>
           </li>
         ))}

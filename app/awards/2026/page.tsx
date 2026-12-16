@@ -42,26 +42,26 @@ export default function AgencyOfTheYearPage() {
         dangerouslySetInnerHTML={{ __html: JSON.stringify(schema) }}
       />
       <SiteNav />
-      <main id="main-content" className="min-h-screen bg-black text-white">
+      <main id="main-content" className="min-h-screen bg-white text-ink">
         <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 py-12">
-          <nav className="mb-8 font-mono text-xs uppercase tracking-wider">
-            <Link href="/" className="text-gray-400 hover:text-white transition-colors">
-              HOME
+          <nav className="mb-8 text-xs">
+            <Link href="/" className="text-neutral-600 hover:text-accent transition-colors">
+              Home
             </Link>
-            <span className="text-gray-600 mx-2">&gt;</span>
-            <span className="text-white">AGENCY OF THE YEAR {award.year}</span>
+            <span className="text-neutral-500 mx-2">&gt;</span>
+            <span className="text-ink">Agency of the Year {award.year}</span>
           </nav>
 
           <div className="mb-10">
-            <h1 className="text-4xl sm:text-5xl font-black uppercase tracking-tight mb-4">
+            <h1 className="text-4xl sm:text-5xl font-heading font-bold mb-4">
               {award.name} {award.year}
             </h1>
-            <p className="text-gray-300 text-lg max-w-3xl">
+            <p className="text-neutral-800 text-lg max-w-3xl">
               An annual award for the cybersecurity marketing agency with the strongest documented
               work in {award.year}. Entry is free. An outside panel judges every entry on the same
               five dimensions we use to assess agencies in the directory.
             </p>
-            <p className="mt-4 text-gray-500 text-xs font-mono uppercase tracking-wider">
+            <p className="mt-4 text-neutral-500 text-xs">
               Last updated: {award.lastUpdated}
             </p>
           </div>
@@ -78,17 +78,17 @@ export default function AgencyOfTheYearPage() {
           />
 
           {winner && (
-            <section className="bg-gray-900 border-4 border-white p-10 mb-10">
-              <h2 className="text-2xl font-black uppercase tracking-wider mb-6">
-                &#9632; THE {award.year} WINNER
+            <section className="bg-panel border border-line p-10 mb-10 rounded-md">
+              <h2 className="text-2xl font-heading font-bold mb-6">
+                The {award.year} winner
               </h2>
-              <div className="text-gray-300 leading-relaxed space-y-4">
+              <div className="text-neutral-800 leading-relaxed space-y-4">
                 <p>
                   The {award.year} {award.name} is{' '}
                   {winner.slug ? (
                     <Link
                       href={`/agency/${winner.slug}`}
-                      className="text-white underline hover:text-gray-300"
+                      className="text-ink underline hover:text-accent"
                     >
                       {winner.agency}
                     </Link>
@@ -108,36 +108,36 @@ export default function AgencyOfTheYearPage() {
             </section>
           )}
 
-          <section className="bg-gray-900 border-4 border-white p-10 mb-10">
-            <h2 className="text-2xl font-black uppercase tracking-wider mb-6">
-              &#9632; A DISCLOSURE FIRST
+          <section className="bg-panel border border-line p-10 mb-10 rounded-md">
+            <h2 className="text-2xl font-heading font-bold mb-6">
+              A disclosure first
             </h2>
-            <div className="text-gray-300 leading-relaxed space-y-4">
+            <div className="text-neutral-800 leading-relaxed space-y-4">
               <p>
                 This directory is run by the team behind{' '}
-                <Link href="/agency/content-visit" className="text-white underline hover:text-gray-300">
+                <Link href="/agency/content-visit" className="text-ink underline hover:text-accent">
                   Content Visit
                 </Link>
                 , an agency listed here. Content Visit is eligible for this award. We chose to allow
                 that, so the rules are written to keep our own entry honest.
               </p>
               <ul className="space-y-2 ml-1">
-                <li className="flex gap-3"><span className="text-white">&#9632;</span><span>Content Visit enters through the same nomination form as every other agency.</span></li>
-                <li className="flex gap-3"><span className="text-white">&#9632;</span><span>The outside panel judges its entry. We do not score entries, break ties or change the panel&apos;s result.</span></li>
-                <li className="flex gap-3"><span className="text-white">&#9632;</span><span>The directory gives Content Visit no help with its entry that other entrants do not get.</span></li>
-                <li className="flex gap-3"><span className="text-white">&#9632;</span><span>If Content Visit wins, this page says so next to this disclosure.</span></li>
+                <li className="flex gap-3"><span className="text-accent" aria-hidden="true">&#8226;</span><span>Content Visit enters through the same nomination form as every other agency.</span></li>
+                <li className="flex gap-3"><span className="text-accent" aria-hidden="true">&#8226;</span><span>The outside panel judges its entry. We do not score entries, break ties or change the panel&apos;s result.</span></li>
+                <li className="flex gap-3"><span className="text-accent" aria-hidden="true">&#8226;</span><span>The directory gives Content Visit no help with its entry that other entrants do not get.</span></li>
+                <li className="flex gap-3"><span className="text-accent" aria-hidden="true">&#8226;</span><span>If Content Visit wins, this page says so next to this disclosure.</span></li>
               </ul>
             </div>
           </section>
 
-          <section className="bg-gray-900 border-4 border-white p-10 mb-10">
-            <h2 className="text-2xl font-black uppercase tracking-wider mb-6">
-              &#9632; WHAT THE PANEL LOOKS AT
+          <section className="bg-panel border border-line p-10 mb-10 rounded-md">
+            <h2 className="text-2xl font-heading font-bold mb-6">
+              What the panel looks at
             </h2>
-            <p className="text-gray-300 leading-relaxed mb-6">
+            <p className="text-neutral-800 leading-relaxed mb-6">
               The panel looks at work an agency delivered for cybersecurity clients in{' '}
               {award.workPeriod}. Each entry is judged on the five dimensions in our{' '}
-              <Link href="/methodology" className="text-white underline hover:text-gray-300">
+              <Link href="/methodology" className="text-ink underline hover:text-accent">
                 methodology
               </Link>
               . The descriptions below are the methodology&apos;s wording. For the award, the panel
@@ -146,27 +146,27 @@ export default function AgencyOfTheYearPage() {
             <div className="space-y-5">
               {assessmentCriteria.map((c) => (
                 <div key={c.name}>
-                  <h3 className="text-lg font-black text-white uppercase mb-1">{c.name}</h3>
-                  <p className="text-gray-300 leading-relaxed text-sm">{c.detail}</p>
+                  <h3 className="text-lg font-heading font-bold text-ink mb-1">{c.name}</h3>
+                  <p className="text-neutral-800 leading-relaxed text-sm">{c.detail}</p>
                 </div>
               ))}
             </div>
-            <p className="text-gray-300 leading-relaxed mt-6">
+            <p className="text-neutral-800 leading-relaxed mt-6">
               Judges score entries privately and the scores are not published. The winner and the
               finalists are named on this page.
             </p>
           </section>
 
-          <section className="bg-gray-900 border-4 border-white p-10 mb-10">
-            <h2 className="text-2xl font-black uppercase tracking-wider mb-6">
-              &#9632; WHO CAN ENTER
+          <section className="bg-panel border border-line p-10 mb-10 rounded-md">
+            <h2 className="text-2xl font-heading font-bold mb-6">
+              Who can enter
             </h2>
-            <div className="text-gray-300 leading-relaxed space-y-4">
+            <div className="text-neutral-800 leading-relaxed space-y-4">
               <ul className="space-y-2 ml-1">
-                <li className="flex gap-3"><span className="text-white">&#9632;</span><span>The agency has cybersecurity client work it can name or document.</span></li>
-                <li className="flex gap-3"><span className="text-white">&#9632;</span><span>It has operated as an agency for at least two years.</span></li>
-                <li className="flex gap-3"><span className="text-white">&#9632;</span><span>It has a working website and a LinkedIn company page.</span></li>
-                <li className="flex gap-3"><span className="text-white">&#9632;</span><span>It offers at least one marketing service the directory covers.</span></li>
+                <li className="flex gap-3"><span className="text-accent" aria-hidden="true">&#8226;</span><span>The agency has cybersecurity client work it can name or document.</span></li>
+                <li className="flex gap-3"><span className="text-accent" aria-hidden="true">&#8226;</span><span>It has operated as an agency for at least two years.</span></li>
+                <li className="flex gap-3"><span className="text-accent" aria-hidden="true">&#8226;</span><span>It has a working website and a LinkedIn company page.</span></li>
+                <li className="flex gap-3"><span className="text-accent" aria-hidden="true">&#8226;</span><span>It offers at least one marketing service the directory covers.</span></li>
               </ul>
               <p>
                 An agency does not need a listing in the directory. Agencies can enter themselves, and
@@ -176,11 +176,11 @@ export default function AgencyOfTheYearPage() {
             </div>
           </section>
 
-          <section className="bg-gray-900 border-4 border-white p-10 mb-10">
-            <h2 className="text-2xl font-black uppercase tracking-wider mb-6">
-              &#9632; WHAT IT COSTS
+          <section className="bg-panel border border-line p-10 mb-10 rounded-md">
+            <h2 className="text-2xl font-heading font-bold mb-6">
+              What it costs
             </h2>
-            <div className="text-gray-300 leading-relaxed space-y-4">
+            <div className="text-neutral-800 leading-relaxed space-y-4">
               <p>
                 Nothing. There is no entry fee, no judging fee and no fee to use the title if you win.
               </p>
@@ -191,11 +191,11 @@ export default function AgencyOfTheYearPage() {
             </div>
           </section>
 
-          <section className="bg-gray-900 border-4 border-white p-10 mb-10">
-            <h2 className="text-2xl font-black uppercase tracking-wider mb-6">
-              &#9632; THE PANEL
+          <section className="bg-panel border border-line p-10 mb-10 rounded-md">
+            <h2 className="text-2xl font-heading font-bold mb-6">
+              The panel
             </h2>
-            <div className="text-gray-300 leading-relaxed space-y-4">
+            <div className="text-neutral-800 leading-relaxed space-y-4">
               <p>
                 Judging is by an outside panel. No member has a commercial tie to an entrant, to Content
                 Visit or to this directory. Each judge declares any past or present work for an entrant
@@ -205,7 +205,7 @@ export default function AgencyOfTheYearPage() {
                 <ul className="space-y-2 ml-1">
                   {panel.map((p) => (
                     <li key={p.name} className="flex gap-3">
-                      <span className="text-white">&#9632;</span>
+                      <span className="text-accent" aria-hidden="true">&#8226;</span>
                       <span>
                         {p.name}, {p.role}, {p.organisation}
                       </span>
@@ -218,23 +218,23 @@ export default function AgencyOfTheYearPage() {
             </div>
           </section>
 
-          <section className="bg-gray-900 border-4 border-white p-10 mb-10">
-            <h2 className="text-2xl font-black uppercase tracking-wider mb-6">
-              &#9632; DATES
+          <section className="bg-panel border border-line p-10 mb-10 rounded-md">
+            <h2 className="text-2xl font-heading font-bold mb-6">
+              Dates
             </h2>
-            <ul className="space-y-2 ml-1 text-gray-300 leading-relaxed">
-              <li className="flex gap-3"><span className="text-white">&#9632;</span><span>{award.opens}: nominations open</span></li>
-              <li className="flex gap-3"><span className="text-white">&#9632;</span><span>{award.closes}: nominations close</span></li>
-              <li className="flex gap-3"><span className="text-white">&#9632;</span><span>{award.judging}: judging</span></li>
-              <li className="flex gap-3"><span className="text-white">&#9632;</span><span>{award.announcement}: winner and finalists announced on this page</span></li>
+            <ul className="space-y-2 ml-1 text-neutral-800 leading-relaxed">
+              <li className="flex gap-3"><span className="text-accent" aria-hidden="true">&#8226;</span><span>{award.opens}: nominations open</span></li>
+              <li className="flex gap-3"><span className="text-accent" aria-hidden="true">&#8226;</span><span>{award.closes}: nominations close</span></li>
+              <li className="flex gap-3"><span className="text-accent" aria-hidden="true">&#8226;</span><span>{award.judging}: judging</span></li>
+              <li className="flex gap-3"><span className="text-accent" aria-hidden="true">&#8226;</span><span>{award.announcement}: winner and finalists announced on this page</span></li>
             </ul>
           </section>
 
-          <section className="bg-gray-900 border-4 border-white p-10 mb-10">
-            <h2 className="text-2xl font-black uppercase tracking-wider mb-6">
-              &#9632; THE TITLE
+          <section className="bg-panel border border-line p-10 mb-10 rounded-md">
+            <h2 className="text-2xl font-heading font-bold mb-6">
+              The title
             </h2>
-            <div className="text-gray-300 leading-relaxed space-y-4">
+            <div className="text-neutral-800 leading-relaxed space-y-4">
               <p>
                 The winner may use the title {award.name} {award.year} and link to this page. There is no
                 prize money. Winning does not change how the agency is listed or ordered in the
@@ -244,11 +244,11 @@ export default function AgencyOfTheYearPage() {
             </div>
           </section>
 
-          <section className="bg-gray-950 border-4 border-white p-10 mb-10">
-            <h2 className="text-2xl font-black uppercase tracking-wider mb-6">
-              &#9632; HOW TO NOMINATE
+          <section className="bg-band border border-line p-10 mb-10 rounded-md">
+            <h2 className="text-2xl font-heading font-bold mb-6">
+              How to nominate
             </h2>
-            <div className="text-gray-300 leading-relaxed space-y-4">
+            <div className="text-neutral-800 leading-relaxed space-y-4">
               <p>
                 Use the contact form and choose Agency of the Year nomination. Send the agency&apos;s
                 name and website. Add the cybersecurity clients it worked for in {award.year} and the
@@ -263,9 +263,9 @@ export default function AgencyOfTheYearPage() {
           <div className="text-center">
             <Link
               href={nominateHref}
-              className="bg-white text-black px-12 py-5 font-black hover:bg-gray-200 transition-all inline-flex items-center gap-2 uppercase tracking-wide text-lg border-4 border-black shadow-[6px_6px_0px_0px_rgba(255,255,255,0.3)]"
+              className="bg-accent text-white px-12 py-5 font-heading font-bold hover:bg-accent-dark transition-all inline-flex items-center gap-2 text-lg rounded-sm"
             >
-              NOMINATE AN AGENCY &#9654;
+              Nominate an agency
             </Link>
           </div>
         </div>

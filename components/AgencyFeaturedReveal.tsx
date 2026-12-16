@@ -23,24 +23,24 @@ export default function AgencyFeaturedReveal({ agency }: { agency: Agency }) {
             type="button"
             onClick={() => setOpen(false)}
             aria-expanded={true}
-            className="w-full mt-2 border-2 border-yellow-300 text-white px-3 py-2 font-mono font-bold text-xs uppercase tracking-wider hover:bg-yellow-300 hover:text-black transition-colors"
+            className="w-full mt-2 border border-accent text-accent px-3 py-2 font-semibold text-xs hover:bg-accent hover:text-white transition-colors rounded-sm"
           >
-            ■ Read less ▲
+            Read less ▲
           </button>
         </>
       ) : (
-        <div className="bg-gray-900 border-4 border-yellow-300 p-4 sm:p-5 shadow-[8px_8px_0px_0px_rgba(253,224,71,0.3)]">
-          <h2 className="text-white font-black uppercase text-lg mb-2">
+        <div className="bg-panel border border-accent p-4 sm:p-5 rounded-md">
+          <h2 className="text-ink font-heading font-bold text-lg mb-2">
             {agency.name}: Our Featured Cybersecurity Marketing Agency
           </h2>
-          <p className="text-white text-sm mb-3">{agency.shortDescription}</p>
+          <p className="text-ink text-sm mb-3">{agency.shortDescription}</p>
           <button
             type="button"
             onClick={() => setOpen(true)}
             aria-expanded={false}
-            className="border-2 border-yellow-300 text-white px-4 py-2 font-mono font-bold text-xs uppercase tracking-wider hover:bg-yellow-300 hover:text-black transition-colors"
+            className="border border-accent text-accent px-4 py-2 font-semibold text-xs hover:bg-accent hover:text-white transition-colors rounded-sm"
           >
-            ■ Read more ▼
+            Read more ▼
           </button>
         </div>
       )}

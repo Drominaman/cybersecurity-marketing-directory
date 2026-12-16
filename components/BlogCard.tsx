@@ -24,15 +24,15 @@ export default function BlogCard({ post }: BlogCardProps) {
     `/api/placeholder/${post.slug}/og-image?title=${encodeURIComponent(post.title)}`;
 
   return (
-    <article className="bg-gray-900 border-4 border-white overflow-hidden hover:shadow-[8px_8px_0px_0px_rgba(255,255,255,0.3)] transition-all relative">
+    <article className="bg-panel border border-line overflow-hidden hover:shadow-md transition-all relative">
       {post.featured && (
-        <div className="absolute top-4 right-4 z-10 bg-gray-800 border-2 border-white text-white px-3 py-1 text-xs font-black uppercase">
+        <div className="absolute top-4 right-4 z-10 bg-white border border-line text-ink px-3 py-1 text-xs font-heading font-bold rounded-md">
           Featured
         </div>
       )}
 
       {/* Cover Image */}
-      <div className="relative w-full h-48 bg-black border-b-4 border-white">
+      <div className="relative w-full h-48 bg-white border-b border-line rounded-md">
         <Image
           src={coverImageUrl}
           alt={post.title}
@@ -44,32 +44,32 @@ export default function BlogCard({ post }: BlogCardProps) {
 
       <div className="p-6">
         <div className="mb-4">
-          <div className="flex items-center gap-4 text-xs font-mono text-gray-400 mb-3">
-            <time dateTime={post.publishedDate} className="text-white">
+          <div className="flex items-center gap-4 text-xs text-neutral-600 mb-3">
+            <time dateTime={post.publishedDate} className="text-ink">
               {formattedDate}
             </time>
             {post.readingTime && (
               <>
                 <span>•</span>
-                <span className="text-gray-300">{post.readingTime} min read</span>
+                <span className="text-neutral-800">{post.readingTime} min read</span>
               </>
             )}
             <span>•</span>
             <Link
               href={`/blog/author/${slugify(post.author)}`}
-              className="text-gray-300 hover:text-white transition-colors"
+              className="text-neutral-800 hover:text-accent transition-colors"
             >
               {post.author}
             </Link>
           </div>
 
-        <h2 className="text-xl font-black text-white mb-3 uppercase leading-tight hover:text-gray-300 transition-colors">
+        <h2 className="text-xl font-heading font-bold text-ink mb-3 leading-tight hover:text-accent transition-colors">
           <Link href={`/blog/${post.slug}`}>
             {post.title}
           </Link>
         </h2>
 
-        <p className="text-gray-300 text-sm mb-4 line-clamp-3">
+        <p className="text-neutral-800 text-sm mb-4 line-clamp-3">
           {post.excerpt}
         </p>
       </div>
@@ -81,13 +81,13 @@ export default function BlogCard({ post }: BlogCardProps) {
                 <Link
                   key={tag}
                   href={`/blog/tag/${slugify(tag)}`}
-                  className="bg-gray-800 border-2 border-white/40 text-gray-300 px-2 py-1 text-xs font-bold hover:border-white hover:text-white transition-colors"
+                  className="bg-white border border-line text-neutral-800 px-2 py-1 text-xs font-bold hover:border-accent hover:text-accent transition-colors rounded-md"
                 >
                   {tag}
                 </Link>
               ))}
               {post.tags.length > 3 && (
-                <span className="text-gray-400 text-xs py-1 font-bold">
+                <span className="text-neutral-600 text-xs py-1 font-bold">
                   +{post.tags.length - 3}
                 </span>
               )}
@@ -97,9 +97,9 @@ export default function BlogCard({ post }: BlogCardProps) {
 
         <Link
           href={`/blog/${post.slug}`}
-          className="block w-full text-center bg-white border-4 border-white text-black px-4 py-3 font-black hover:bg-gray-200 transition-all uppercase text-xs tracking-wide shadow-[4px_4px_0px_0px_rgba(255,255,255,0.3)] hover:shadow-[6px_6px_0px_0px_rgba(255,255,255,0.3)] hover:translate-x-[-2px] hover:translate-y-[-2px]"
+          className="block w-full text-center bg-accent text-white px-4 py-3 font-heading font-bold hover:bg-accent-dark transition-all text-xs hover:shadow-md rounded-sm"
         >
-          ■ Read Article
+          Read Article
         </Link>
       </div>
     </article>

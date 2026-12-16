@@ -14,27 +14,20 @@ export const metadata: Metadata = {
 
 export default function ContactPage() {
   return (
-    <div className="min-h-screen bg-black">
+    <div className="min-h-screen bg-white">
       <SiteNav />
 
-      <header className="bg-gray-950 border-b-8 border-white relative">
-        <div
-          className="absolute inset-0 opacity-5"
-          style={{
-            backgroundImage:
-              'repeating-linear-gradient(0deg, transparent, transparent 2px, white 2px, white 4px)',
-          }}
-        ></div>
+      <header className="bg-band border-b border-line relative">
         <div className="max-w-3xl mx-auto px-4 sm:px-6 lg:px-8 py-12 relative z-10">
-          <nav className="mb-6 font-mono text-xs uppercase tracking-wider">
-            <a href="/" className="text-gray-400 hover:text-white transition-colors">HOME</a>
-            <span className="text-gray-600 mx-2">&gt;</span>
-            <span className="text-white">CONTACT</span>
+          <nav className="mb-6 text-xs">
+            <a href="/" className="text-neutral-600 hover:text-accent transition-colors">Home</a>
+            <span className="text-neutral-500 mx-2">&gt;</span>
+            <span className="text-ink">Contact</span>
           </nav>
-          <h1 className="text-4xl md:text-6xl font-black text-white tracking-wider mb-4">
-            CONTACT
+          <h1 className="text-4xl md:text-6xl font-heading font-bold text-ink mb-4">
+            Contact
           </h1>
-          <p className="text-gray-300 text-lg max-w-2xl">
+          <p className="text-neutral-800 text-lg max-w-2xl">
             Report a data correction, ask about a Verified or Featured listing, or get in touch
             for any other reason. We reply within a few business days.
           </p>
@@ -42,7 +35,7 @@ export default function ContactPage() {
       </header>
 
       <main id="main-content" className="max-w-3xl mx-auto px-4 sm:px-6 lg:px-8 py-12">
-        <Suspense fallback={<div className="text-white font-mono text-center py-12">■ LOADING FORM...</div>}>
+        <Suspense fallback={<div className="text-ink text-center py-12">Loading form...</div>}>
           <ContactForm />
         </Suspense>
       </main>

@@ -10,10 +10,10 @@ interface ComparisonTableProps {
 
 function SectionHeader({ label, colSpan }: { label: string; colSpan: number }) {
   return (
-    <tr className="bg-black border-t-2 border-white">
+    <tr className="bg-white border-t border-line rounded-md">
       <td
         colSpan={colSpan}
-        className="px-6 py-2 text-xs font-mono text-gray-400 uppercase tracking-widest"
+        className="px-6 py-2 text-xs text-neutral-600"
       >
         {label}
       </td>
@@ -29,15 +29,15 @@ export default function ComparisonTable({ agencies }: ComparisonTableProps) {
   const colCount = agencies.length + 1;
 
   return (
-    <div className="bg-gray-900 border-4 border-white overflow-hidden">
-      <p className="md:hidden text-center text-xs font-mono text-gray-400 py-2 border-b border-white/20">
-        ← SCROLL HORIZONTALLY →
+    <div className="bg-panel border border-line overflow-hidden">
+      <p className="md:hidden text-center text-xs text-neutral-600 py-2 border-b border-line">
+        ← Scroll horizontally →
       </p>
       <div className="overflow-x-auto">
         <table className="w-full">
-          <thead className="bg-black border-b-4 border-white sticky top-0 z-20">
+          <thead className="bg-white border-b border-line sticky top-0 z-20 rounded-md">
             <tr>
-              <th className="px-6 py-4 text-left text-sm font-black text-white uppercase tracking-wider sticky left-0 bg-black z-10">
+              <th className="px-6 py-4 text-left text-sm font-heading font-bold text-ink sticky left-0 bg-white z-10">
                 Agency
               </th>
               {agencies.map((agency) => {
@@ -56,65 +56,65 @@ export default function ComparisonTable({ agencies }: ComparisonTableProps) {
                         />
                       </div>
                     )}
-                    <div className="font-black text-white uppercase">{agency.name}</div>
+                    <div className="font-heading font-bold text-ink">{agency.name}</div>
                   </th>
                 );
               })}
             </tr>
           </thead>
-          <tbody className="divide-y divide-white/20">
+          <tbody className="divide-y divide-line">
             {/* ── OVERVIEW ── */}
             <SectionHeader label="Overview" colSpan={colCount} />
 
             {/* Location */}
-            <tr className="hover:bg-gray-800">
-              <td className="px-6 py-4 text-sm font-bold text-white uppercase sticky left-0 bg-gray-900 z-10">
+            <tr className="hover:border-accent">
+              <td className="px-6 py-4 text-sm font-bold text-ink sticky left-0 bg-panel z-10 rounded-md">
                 Location
               </td>
               {agencies.map((agency) => (
-                <td key={agency.id} className="px-6 py-4 text-sm text-gray-300 text-center">
+                <td key={agency.id} className="px-6 py-4 text-sm text-neutral-800 text-center">
                   {agency.location || '-'}
                 </td>
               ))}
             </tr>
 
             {/* Geography */}
-            <tr className="hover:bg-gray-800">
-              <td className="px-6 py-4 text-sm font-bold text-white uppercase sticky left-0 bg-gray-900 z-10">
+            <tr className="hover:border-accent">
+              <td className="px-6 py-4 text-sm font-bold text-ink sticky left-0 bg-panel z-10 rounded-md">
                 Geography
               </td>
               {agencies.map((agency) => (
-                <td key={agency.id} className="px-6 py-4 text-sm text-gray-300 text-center">
+                <td key={agency.id} className="px-6 py-4 text-sm text-neutral-800 text-center">
                   {agency.geography || '-'}
                 </td>
               ))}
             </tr>
 
             {/* Min Budget */}
-            <tr className="hover:bg-gray-800">
-              <td className="px-6 py-4 text-sm font-bold text-white uppercase sticky left-0 bg-gray-900 z-10">
+            <tr className="hover:border-accent">
+              <td className="px-6 py-4 text-sm font-bold text-ink sticky left-0 bg-panel z-10 rounded-md">
                 Min Budget
               </td>
               {agencies.map((agency) => (
                 <td key={agency.id} className="px-6 py-4 text-sm text-center">
-                  <span className="font-mono text-white">{agency.minBudget || 'Contact for quote'}</span>
+                  <span className="text-ink">{agency.minBudget || 'Contact for quote'}</span>
                 </td>
               ))}
             </tr>
 
             {/* Pros */}
             {agencies.some(a => a.pros && a.pros.length > 0) && (
-              <tr className="hover:bg-gray-800">
-                <td className="px-6 py-4 text-sm font-bold text-white uppercase sticky left-0 bg-gray-900 z-10">
+              <tr className="hover:border-accent">
+                <td className="px-6 py-4 text-sm font-bold text-ink sticky left-0 bg-panel z-10 rounded-md">
                   Strengths
                 </td>
                 {agencies.map((agency) => (
-                  <td key={agency.id} className="px-6 py-4 text-sm text-gray-300">
+                  <td key={agency.id} className="px-6 py-4 text-sm text-neutral-800">
                     {agency.pros && agency.pros.length > 0 ? (
                       <ul className="text-left space-y-1">
                         {agency.pros.slice(0, 2).map((pro, i) => (
                           <li key={i} className="flex items-start">
-                            <span className="text-green-400 mr-2">+</span>
+                            <span className="text-green-700 mr-2">+</span>
                             {pro}
                           </li>
                         ))}
@@ -129,17 +129,17 @@ export default function ComparisonTable({ agencies }: ComparisonTableProps) {
 
             {/* Cons */}
             {agencies.some(a => a.cons && a.cons.length > 0) && (
-              <tr className="hover:bg-gray-800">
-                <td className="px-6 py-4 text-sm font-bold text-white uppercase sticky left-0 bg-gray-900 z-10">
+              <tr className="hover:border-accent">
+                <td className="px-6 py-4 text-sm font-bold text-ink sticky left-0 bg-panel z-10 rounded-md">
                   Limitations
                 </td>
                 {agencies.map((agency) => (
-                  <td key={agency.id} className="px-6 py-4 text-sm text-gray-300">
+                  <td key={agency.id} className="px-6 py-4 text-sm text-neutral-800">
                     {agency.cons && agency.cons.length > 0 ? (
                       <ul className="text-left space-y-1">
                         {agency.cons.slice(0, 2).map((con, i) => (
                           <li key={i} className="flex items-start">
-                            <span className="text-red-400 mr-2">−</span>
+                            <span className="text-red-600 mr-2">−</span>
                             {con}
                           </li>
                         ))}
@@ -156,21 +156,21 @@ export default function ComparisonTable({ agencies }: ComparisonTableProps) {
             <SectionHeader label="Capabilities" colSpan={colCount} />
 
             {/* Services */}
-            <tr className="hover:bg-gray-800">
-              <td className="px-6 py-4 text-sm font-bold text-white uppercase sticky left-0 bg-gray-900 z-10">
+            <tr className="hover:border-accent">
+              <td className="px-6 py-4 text-sm font-bold text-ink sticky left-0 bg-panel z-10 rounded-md">
                 Services
               </td>
               {agencies.map((agency) => (
-                <td key={agency.id} className="px-6 py-4 text-sm text-gray-300">
+                <td key={agency.id} className="px-6 py-4 text-sm text-neutral-800">
                   <ul className="text-left space-y-1">
                     {agency.services.slice(0, 5).map((service) => (
                       <li key={service} className="flex items-start">
-                        <span className="text-white mr-2">✓</span>
+                        <span className="text-ink mr-2">✓</span>
                         {service}
                       </li>
                     ))}
                     {agency.services.length > 5 && (
-                      <li className="text-gray-500 italic">+{agency.services.length - 5} more</li>
+                      <li className="text-neutral-500 italic">+{agency.services.length - 5} more</li>
                     )}
                   </ul>
                 </td>
@@ -178,18 +178,18 @@ export default function ComparisonTable({ agencies }: ComparisonTableProps) {
             </tr>
 
             {/* Client Types */}
-            <tr className="hover:bg-gray-800">
-              <td className="px-6 py-4 text-sm font-bold text-white uppercase sticky left-0 bg-gray-900 z-10">
+            <tr className="hover:border-accent">
+              <td className="px-6 py-4 text-sm font-bold text-ink sticky left-0 bg-panel z-10 rounded-md">
                 Client Types
               </td>
               {agencies.map((agency) => (
-                <td key={agency.id} className="px-6 py-4 text-sm text-gray-300">
+                <td key={agency.id} className="px-6 py-4 text-sm text-neutral-800">
                   {agency.clientTypes && agency.clientTypes.length > 0 ? (
                     <div className="flex flex-wrap gap-1 justify-center">
                       {agency.clientTypes.map((type) => (
                         <span
                           key={type}
-                          className="bg-gray-800 border border-white/40 text-gray-300 px-2 py-1 text-xs font-bold"
+                          className="bg-white border border-line text-neutral-800 px-2 py-1 text-xs font-bold rounded-md"
                         >
                           {type}
                         </span>
@@ -204,18 +204,18 @@ export default function ComparisonTable({ agencies }: ComparisonTableProps) {
 
             {/* Specialties */}
             {agencies.some(a => a.specialties && a.specialties.length > 0) && (
-              <tr className="hover:bg-gray-800">
-                <td className="px-6 py-4 text-sm font-bold text-white uppercase sticky left-0 bg-gray-900 z-10">
+              <tr className="hover:border-accent">
+                <td className="px-6 py-4 text-sm font-bold text-ink sticky left-0 bg-panel z-10 rounded-md">
                   Specialties
                 </td>
                 {agencies.map((agency) => (
-                  <td key={agency.id} className="px-6 py-4 text-sm text-gray-300">
+                  <td key={agency.id} className="px-6 py-4 text-sm text-neutral-800">
                     {agency.specialties && agency.specialties.length > 0 ? (
                       <div className="flex flex-wrap gap-1 justify-center">
                         {agency.specialties.map((specialty) => (
                           <span
                             key={specialty}
-                            className="bg-gray-800 border border-white/40 text-gray-300 px-2 py-1 text-xs font-bold"
+                            className="bg-white border border-line text-neutral-800 px-2 py-1 text-xs font-bold rounded-md"
                           >
                             {specialty}
                           </span>
@@ -230,8 +230,8 @@ export default function ComparisonTable({ agencies }: ComparisonTableProps) {
             )}
 
             {/* Website CTA */}
-            <tr className="bg-black">
-              <td className="px-6 py-4 text-sm font-bold text-white uppercase sticky left-0 bg-black z-10">
+            <tr className="bg-white">
+              <td className="px-6 py-4 text-sm font-bold text-ink sticky left-0 bg-white z-10">
                 Website
               </td>
               {agencies.map((agency) => (
@@ -240,7 +240,7 @@ export default function ComparisonTable({ agencies }: ComparisonTableProps) {
                     href={agency.website}
                     target="_blank"
                     rel={externalRel(agency.website)}
-                    className="inline-block bg-white text-black px-6 py-2 text-sm font-black hover:bg-gray-200 transition-colors uppercase border-2 border-white"
+                    className="inline-block bg-accent text-white px-6 py-2 text-sm font-heading font-bold hover:bg-accent-dark transition-colors rounded-sm"
                   >
                     Visit Website
                   </Link>

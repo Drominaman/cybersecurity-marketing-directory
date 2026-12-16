@@ -1,153 +1,69 @@
 @import "tailwindcss";
 
 /**
- * Theme CSS Variables
- *
- * These variables power the neutral design system.
- * Override in site.config.ts or customize directly here.
+ * Site theme: navy header and footer, navy Montserrat headings, light
+ * Helvetica body text, teal buttons, and pale grey and teal-grey panels.
+ * Every colour on the site comes from the variables below.
  */
+@theme {
+  --color-ink: #0f2742;         /* header, footer, headings, links */
+  --color-brand: #16365a;       /* closing call-to-action band */
+  --color-deep: #0b1d33;        /* dark callout boxes */
+  --color-accent: #0f766e;      /* buttons, eyebrows, accents */
+  --color-accent-dark: #115e59; /* button hover */
+  --color-band: #e3eef0;        /* alternate section band */
+  --color-page: #fbfcfd;        /* page background */
+  --color-panel: #f1f4f7;       /* grey panels */
+  --color-line: #d6dee6;        /* borders and rules */
 
-:root {
-  /* Colors - Light Mode */
-  --color-primary: #2563eb;
-  --color-primary-foreground: #ffffff;
-  --color-secondary: #64748b;
-  --color-secondary-foreground: #ffffff;
-  --color-accent: #10b981;
-  --color-accent-foreground: #ffffff;
-
-  --color-background: #ffffff;
-  --color-foreground: #0f172a;
-
-  --color-muted: #f1f5f9;
-  --color-muted-foreground: #64748b;
-
-  --color-card: #ffffff;
-  --color-card-foreground: #0f172a;
-
-  --color-border: #e2e8f0;
-  --color-ring: #2563eb;
-
-  --color-destructive: #ef4444;
-  --color-destructive-foreground: #ffffff;
-
-  --color-success: #10b981;
-  --color-warning: #f59e0b;
-
-  /* Spacing & Sizing */
-  --radius: 0.5rem;
-  --radius-sm: 0.25rem;
-  --radius-lg: 0.75rem;
-  --radius-full: 9999px;
-
-  /* Shadows */
-  --shadow-sm: 0 1px 2px 0 rgb(0 0 0 / 0.05);
-  --shadow: 0 1px 3px 0 rgb(0 0 0 / 0.1), 0 1px 2px -1px rgb(0 0 0 / 0.1);
-  --shadow-md: 0 4px 6px -1px rgb(0 0 0 / 0.1), 0 2px 4px -2px rgb(0 0 0 / 0.1);
-  --shadow-lg: 0 10px 15px -3px rgb(0 0 0 / 0.1), 0 4px 6px -4px rgb(0 0 0 / 0.1);
+  --font-sans: "Helvetica Neue", Helvetica, Arial, sans-serif;
 }
 
-/* Dark Mode */
-@media (prefers-color-scheme: dark) {
-  :root {
-    --color-background: #0f172a;
-    --color-foreground: #f8fafc;
+/* Inline so the utility reads the Montserrat variable that next/font sets on <body>. */
+@theme inline {
+  --font-heading: var(--font-montserrat), "Helvetica Neue", Helvetica, Arial, sans-serif;
+}
 
-    --color-muted: #1e293b;
-    --color-muted-foreground: #94a3b8;
+/* In the base layer so Tailwind utilities (text-white and so on) override it. */
+@layer base {
+  html {
+    scroll-behavior: smooth;
+  }
 
-    --color-card: #1e293b;
-    --color-card-foreground: #f8fafc;
+  body {
+    background-color: var(--color-page);
+    color: #1f1f24;
+    font-family: var(--font-sans);
+    font-weight: 300;
+    line-height: 1.6;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
 
-    --color-border: #334155;
+  h1,
+  h2,
+  h3,
+  h4 {
+    font-family: var(--font-montserrat), "Helvetica Neue", Helvetica, Arial, sans-serif;
+    color: var(--color-ink);
+  }
 
-    /* Shadows in dark mode */
-    --shadow-sm: 0 1px 2px 0 rgb(0 0 0 / 0.3);
-    --shadow: 0 1px 3px 0 rgb(0 0 0 / 0.4), 0 1px 2px -1px rgb(0 0 0 / 0.3);
-    --shadow-md: 0 4px 6px -1px rgb(0 0 0 / 0.4), 0 2px 4px -2px rgb(0 0 0 / 0.3);
-    --shadow-lg: 0 10px 15px -3px rgb(0 0 0 / 0.4), 0 4px 6px -4px rgb(0 0 0 / 0.3);
+  strong,
+  b {
+    font-weight: 600;
+  }
+
+  *:focus-visible {
+    outline: 2px solid var(--color-accent);
+    outline-offset: 2px;
+  }
+
+  ::selection {
+    background-color: var(--color-ink);
+    color: #ffffff;
   }
 }
 
-/* Tailwind Theme Integration */
-@theme inline {
-  /* Colors */
-  --color-background: var(--color-background);
-  --color-foreground: var(--color-foreground);
-  --color-primary: var(--color-primary);
-  --color-primary-foreground: var(--color-primary-foreground);
-  --color-secondary: var(--color-secondary);
-  --color-secondary-foreground: var(--color-secondary-foreground);
-  --color-accent: var(--color-accent);
-  --color-accent-foreground: var(--color-accent-foreground);
-  --color-muted: var(--color-muted);
-  --color-muted-foreground: var(--color-muted-foreground);
-  --color-card: var(--color-card);
-  --color-card-foreground: var(--color-card-foreground);
-  --color-border: var(--color-border);
-  --color-ring: var(--color-ring);
-  --color-destructive: var(--color-destructive);
-  --color-destructive-foreground: var(--color-destructive-foreground);
-  --color-success: var(--color-success);
-  --color-warning: var(--color-warning);
-
-  /* Typography */
-  --font-sans: var(--font-inter), system-ui, -apple-system, sans-serif;
-  --font-mono: ui-monospace, SFMono-Regular, 'SF Mono', Menlo, monospace;
-
-  /* Borders */
-  --radius-sm: var(--radius-sm);
-  --radius: var(--radius);
-  --radius-lg: var(--radius-lg);
-  --radius-full: var(--radius-full);
-}
-
-/* Base Styles */
-html {
-  scroll-behavior: smooth;
-}
-
-body {
-  background-color: var(--color-background);
-  color: var(--color-foreground);
-  font-family: var(--font-sans);
-  line-height: 1.6;
-  -webkit-font-smoothing: antialiased;
-  -moz-osx-font-smoothing: grayscale;
-}
-
-/* Focus Styles */
-*:focus-visible {
-  outline: 2px solid var(--color-ring);
-  outline-offset: 2px;
-}
-
-/* Selection */
-::selection {
-  background-color: var(--color-primary);
-  color: var(--color-primary-foreground);
-}
-
-/* Scrollbar Styling (optional) */
-::-webkit-scrollbar {
-  width: 8px;
-  height: 8px;
-}
-
-::-webkit-scrollbar-track {
-  background: var(--color-muted);
-}
-
-::-webkit-scrollbar-thumb {
-  background: var(--color-secondary);
-  border-radius: var(--radius-full);
-}
-
-::-webkit-scrollbar-thumb:hover {
-  background: var(--color-primary);
-}
-
-/* Accessibility: Screen reader only utility */
 .sr-only {
   position: absolute;
   width: 1px;

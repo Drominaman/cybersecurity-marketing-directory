@@ -84,7 +84,7 @@ export default async function LocationPage({ params }: { params: Promise<{ slug:
   );
 
   return (
-    <div className="min-h-screen bg-black">
+    <div className="min-h-screen bg-white">
       <Script
         id="breadcrumb-schema"
         type="application/ld+json"
@@ -98,18 +98,18 @@ export default async function LocationPage({ params }: { params: Promise<{ slug:
 
       <SiteNav />
 
-      <header className="bg-gray-950 border-b-8 border-white">
+      <header className="bg-band border-b border-line">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-12">
-          <nav className="text-sm font-mono text-gray-400 mb-4">
-            <Link href="/" className="hover:text-gray-300">■ HOME</Link>
-            <span className="text-gray-500 mx-2">/</span>
-            <span className="text-white">{location.name.toUpperCase()}</span>
+          <nav className="text-sm text-neutral-600 mb-4">
+            <Link href="/" className="hover:text-accent">Home</Link>
+            <span className="text-neutral-500 mx-2">/</span>
+            <span className="text-ink">{location.name}</span>
           </nav>
-          <h1 className="text-4xl md:text-6xl font-black text-white tracking-wider mb-4">
-            {location.name.toUpperCase()}
+          <h1 className="text-4xl md:text-6xl font-heading font-bold text-ink mb-4">
+            {location.name}
           </h1>
-          <p className="text-gray-300 font-mono">
-            ■ CYBERSECURITY MARKETING AGENCIES SERVING {location.name.toUpperCase()}
+          <p className="text-neutral-800">
+            Cybersecurity marketing agencies serving {location.name}
           </p>
         </div>
       </header>
@@ -123,19 +123,19 @@ export default async function LocationPage({ params }: { params: Promise<{ slug:
         ]} />
 
         <div className="mb-12">
-          <h2 className="text-2xl font-black text-white mb-4 uppercase">
-            ■ {totalAgencies} AGENCIES AVAILABLE
+          <h2 className="text-2xl font-heading font-bold text-ink mb-4">
+            {totalAgencies} agencies available
           </h2>
-          <p className="text-white mb-4">
+          <p className="text-ink mb-4">
             These{' '}
-            <Link href="/" className="text-white hover:text-gray-300 font-bold underline">
+            <Link href="/" className="text-ink hover:text-accent font-bold underline">
               cybersecurity marketing agencies
             </Link>{' '}
             serve clients in {location.name}. Includes both local agencies and global firms with international capabilities.
           </p>
-          <p className="text-gray-300">
+          <p className="text-neutral-800">
             Want more options? Check the full{' '}
-            <Link href="/" className="text-white hover:text-gray-300 font-bold underline">
+            <Link href="/" className="text-ink hover:text-accent font-bold underline">
               cybersecurity marketing agencies
             </Link>{' '}
             directory to see all regions.
@@ -145,14 +145,14 @@ export default async function LocationPage({ params }: { params: Promise<{ slug:
         {/* Global/Recommended Agencies Section */}
         {globalAgencies.length > 0 && (
           <div className="mb-16">
-            <div className="bg-gray-900 border-4 border-white p-8 mb-8">
+            <div className="bg-panel border border-line p-8 mb-8 rounded-md">
               <div className="flex items-center gap-3 mb-4">
                 <span className="text-4xl">⭐</span>
-                <h3 className="text-3xl font-black text-white uppercase tracking-wider">
-                  TOP RECOMMENDED - SERVES {location.name.toUpperCase()}
+                <h3 className="text-3xl font-heading font-bold text-ink">
+                  Top recommended: serves {location.name}
                 </h3>
               </div>
-              <p className="text-gray-300 text-lg">
+              <p className="text-neutral-800 text-lg">
                 These global agencies work with clients in {location.name} and worldwide
               </p>
             </div>
@@ -167,8 +167,8 @@ export default async function LocationPage({ params }: { params: Promise<{ slug:
         {/* Local Agencies Section */}
         {localAgencies.length > 0 && (
           <div className="mb-16">
-            <h3 className="text-2xl font-black text-white mb-6 uppercase">
-              ■ LOCAL AGENCIES IN {location.name.toUpperCase()}
+            <h3 className="text-2xl font-heading font-bold text-ink mb-6">
+              Local agencies in {location.name}
             </h3>
             <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-6">
               {localAgencies.map((agency) => (
@@ -179,36 +179,36 @@ export default async function LocationPage({ params }: { params: Promise<{ slug:
         )}
 
         {totalAgencies === 0 && (
-          <div className="text-center py-12 bg-gray-900 border-4 border-white">
-            <p className="text-white text-lg font-black">⚠ NO AGENCIES FOUND ⚠</p>
-            <p className="text-gray-400 font-mono text-sm mt-2">CHECK MAIN DIRECTORY FOR ALL LOCATIONS</p>
+          <div className="text-center py-12 bg-panel border border-line rounded-md">
+            <p className="text-ink text-lg font-heading font-bold">No agencies found</p>
+            <p className="text-neutral-600 text-sm mt-2">Check main directory for all locations</p>
           </div>
         )}
 
-        <div className="bg-gray-900 border-4 border-white p-10 mt-12">
-          <h3 className="text-2xl font-black text-white mb-4 uppercase">
-            ■ ABOUT {location.name.toUpperCase()} CYBERSECURITY MARKET
+        <div className="bg-panel border border-line p-10 mt-12 rounded-md">
+          <h3 className="text-2xl font-heading font-bold text-ink mb-4">
+            About the {location.name} cybersecurity market
           </h3>
-          <div className="text-white space-y-4">
+          <div className="text-ink space-y-4">
             <p>
               Cybersecurity is growing in {location.name}. More threats, more regulations, more demand for security products. The{' '}
-              <Link href="/" className="text-white hover:text-gray-300 font-bold underline">
+              <Link href="/" className="text-ink hover:text-accent font-bold underline">
                 cybersecurity marketing agencies
               </Link>{' '}
               here know how to reach security buyers in the region.
             </p>
             <p>
               When picking from{' '}
-              <Link href="/" className="text-white hover:text-gray-300 font-bold underline">
+              <Link href="/" className="text-ink hover:text-accent font-bold underline">
                 cybersecurity marketing agencies
               </Link>{' '}
               in {location.name}, check:
             </p>
-            <ul className="list-none space-y-2 text-gray-300">
-              <li className="text-gray-300"><span className="text-white">■</span> Do they know the local market?</li>
-              <li className="text-gray-300"><span className="text-white">■</span> Experience with regional compliance (GDPR, etc.)?</li>
-              <li className="text-gray-300"><span className="text-white">■</span> Understand local buyer behavior?</li>
-              <li className="text-gray-300"><span className="text-white">■</span> Past work with security companies?</li>
+            <ul className="list-none space-y-2 text-neutral-800">
+              <li className="text-neutral-800"><span className="text-accent" aria-hidden="true">&#8226;</span> Do they know the local market?</li>
+              <li className="text-neutral-800"><span className="text-accent" aria-hidden="true">&#8226;</span> Experience with regional compliance (GDPR, etc.)?</li>
+              <li className="text-neutral-800"><span className="text-accent" aria-hidden="true">&#8226;</span> Understand local buyer behavior?</li>
+              <li className="text-neutral-800"><span className="text-accent" aria-hidden="true">&#8226;</span> Past work with security companies?</li>
             </ul>
           </div>
         </div>

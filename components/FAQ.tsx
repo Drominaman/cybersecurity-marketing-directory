@@ -44,32 +44,32 @@ const faqs = homepageFaqs;
 export default function FAQ() {
   return (
     <>
-      <div className="bg-gray-900 border-4 border-white p-10 mt-20">
-        <h2 className="text-3xl font-black text-white mb-8 uppercase tracking-wider">
-          ■ FREQUENTLY ASKED QUESTIONS
+      <div className="bg-panel border border-line p-10 mt-20 rounded-md">
+        <h2 className="text-3xl font-heading font-bold text-ink mb-8">
+          Frequently asked questions
         </h2>
 
         <div className="space-y-4">
           {faqs.map((faq, index) => (
-            <details key={index} className="border-2 border-white group">
-              <summary className="w-full text-left p-4 bg-black hover:bg-gray-800 transition-colors cursor-pointer list-none flex justify-between items-center [&::-webkit-details-marker]:hidden">
-                <span className="text-white font-bold text-lg">
-                  <span className="group-open:hidden">■</span>
+            <details key={index} className="border border-line group">
+              <summary className="w-full text-left p-4 bg-white hover:border-accent transition-colors cursor-pointer list-none flex justify-between items-center [&::-webkit-details-marker]:hidden rounded-md">
+                <span className="text-ink font-bold text-lg">
+                  <span className="group-open:hidden text-accent" aria-hidden="true">&#8226;</span>
                   <span className="hidden group-open:inline">▼</span>
                   {' '}{faq.question}
                 </span>
               </summary>
-              <div className="p-6 bg-gray-800 border-t-2 border-white">
-                <p className="text-white leading-relaxed">
+              <div className="p-6 bg-white border-t border-line rounded-md">
+                <p className="text-ink leading-relaxed">
                   {faq.answer}
                   {index === 0 && (
                     <>
                       {' '}
-                      <Link href="/best-cybersecurity-marketing-agency" className="text-gray-300 hover:text-white font-bold underline">
+                      <Link href="/best-cybersecurity-marketing-agency" className="text-neutral-800 hover:text-accent font-bold underline">
                         Read our complete guide on the best cybersecurity marketing agencies
                       </Link>
                       {' or '}
-                      <Link href="/" className="text-gray-300 hover:text-white font-bold underline">
+                      <Link href="/" className="text-neutral-800 hover:text-accent font-bold underline">
                         browse the full directory to compare agencies
                       </Link>
                       .
@@ -78,7 +78,7 @@ export default function FAQ() {
                   {index === 6 && (
                     <>
                       {' '}
-                      <Link href="/" className="text-gray-300 hover:text-white font-bold underline">
+                      <Link href="/" className="text-neutral-800 hover:text-accent font-bold underline">
                         Browse our full directory of cybersecurity marketing agencies
                       </Link>
                       {' to compare these factors across different firms.'}

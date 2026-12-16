@@ -113,7 +113,7 @@ export default async function TagPage({ params }: Props) {
   };
 
   return (
-    <div className="min-h-screen bg-black text-white">
+    <div className="min-h-screen bg-white text-ink">
       <Script
         id="tag-schema"
         type="application/ld+json"
@@ -123,34 +123,34 @@ export default async function TagPage({ params }: Props) {
       <SiteNav />
 
       {/* Breadcrumb */}
-      <div className="bg-gray-900 border-b-2 border-white/20">
+      <div className="bg-panel border-b border-line">
         <div className="max-w-7xl mx-auto px-4 py-3">
-          <nav className="flex items-center gap-4 text-sm font-mono">
-            <Link href="/" className="text-white hover:text-gray-300 transition-colors">
-              HOME
+          <nav className="flex items-center gap-4 text-sm">
+            <Link href="/" className="text-ink hover:text-accent transition-colors">
+              Home
             </Link>
-            <span className="text-gray-600">■</span>
-            <Link href="/blog" className="text-white hover:text-gray-300 transition-colors">
-              BLOG
+            <span className="text-accent" aria-hidden="true">&#8226;</span>
+            <Link href="/blog" className="text-ink hover:text-accent transition-colors">
+              Blog
             </Link>
-            <span className="text-gray-600">■</span>
-            <span className="text-gray-400">{tagName}</span>
+            <span className="text-accent" aria-hidden="true">&#8226;</span>
+            <span className="text-neutral-600">{tagName}</span>
           </nav>
         </div>
       </div>
 
       {/* Hero Section */}
-      <section className="border-b-8 border-white bg-gray-950 py-16">
+      <section className="border-b border-line bg-band py-16 rounded-md">
         <div className="max-w-7xl mx-auto px-4 text-center">
-          <div className="inline-block border-4 border-white bg-black px-6 py-3 mb-6">
-            <span className="text-white font-mono text-sm uppercase">
-              ■ TAG
+          <div className="inline-block border border-line bg-white px-6 py-3 mb-6 rounded-md">
+            <span className="text-ink text-sm">
+              Tag
             </span>
           </div>
-          <h1 className="text-4xl md:text-6xl font-black text-white mb-6 uppercase tracking-tight">
+          <h1 className="text-4xl md:text-6xl font-heading font-bold text-ink mb-6">
             {tagName}
           </h1>
-          <p className="text-xl text-gray-300 max-w-3xl mx-auto mb-8">
+          <p className="text-xl text-neutral-800 max-w-3xl mx-auto mb-8">
             {posts.length} {posts.length === 1 ? 'article' : 'articles'} about {tagName} in cybersecurity marketing.
           </p>
         </div>
@@ -167,7 +167,7 @@ export default async function TagPage({ params }: Props) {
         <div className="mt-12 text-center">
           <Link
             href="/blog"
-            className="inline-block bg-white border-4 border-white text-black px-8 py-4 font-black hover:bg-gray-200 transition-all uppercase tracking-wide shadow-[6px_6px_0px_0px_rgba(255,255,255,0.3)] hover:shadow-[8px_8px_0px_0px_rgba(255,255,255,0.3)] hover:translate-x-[-2px] hover:translate-y-[-2px]"
+            className="inline-block bg-accent text-white px-8 py-4 font-heading font-bold hover:bg-accent-dark transition-all hover:shadow-md rounded-sm"
           >
             ◄ All Articles
           </Link>

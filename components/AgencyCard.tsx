@@ -33,10 +33,10 @@ export default function AgencyCard({ agency }: AgencyCardProps) {
   const logoUrl = getAgencyLogoUrl(agency);
 
   return (
-    <div className="bg-gray-900 border-4 border-white p-4 sm:p-6 hover:shadow-[8px_8px_0px_0px_rgba(255,255,255,0.3)] transition-all relative">
+    <div className="bg-panel border border-line p-4 sm:p-6 hover:shadow-md transition-all relative rounded-md">
       {agency.featured && (
         <span
-          className="absolute top-3 right-3 text-[10px] font-mono uppercase tracking-wider text-gray-500"
+          className="absolute top-3 right-3 text-[10px] text-neutral-500"
           title="Sponsored placement. See our methodology for how featured listings work."
         >
           Sponsored
@@ -59,7 +59,7 @@ export default function AgencyCard({ agency }: AgencyCardProps) {
           {badges.map((badge) => (
             <div
               key={badge}
-              className="inline-block bg-gray-800 border border-white/60 text-white px-2 py-1 text-xs font-bold mr-1 mb-1"
+              className="inline-block bg-white border border-line text-ink px-2 py-1 text-xs font-bold mr-1 mb-1 rounded-md"
             >
               {badge}
             </div>
@@ -69,35 +69,32 @@ export default function AgencyCard({ agency }: AgencyCardProps) {
 
       <div className="flex items-start justify-between mb-4">
         <div className="flex-1">
-          <h3 className="text-xl font-black text-white mb-2 uppercase">{agency.name}</h3>
-          <p className="text-gray-300 text-sm mb-3">{agency.shortDescription}</p>
+          <h3 className="text-xl font-heading font-bold text-ink mb-2">{agency.name}</h3>
+          <p className="text-neutral-800 text-sm mb-3">{agency.shortDescription}</p>
         </div>
         {agency.rating && (
-          <div className="border-2 border-white bg-black px-3 py-2 ml-4 flex-shrink-0">
-            <div className="text-lg font-black text-white">{agency.rating}</div>
-            <div className="text-xs text-gray-300 uppercase font-bold">RATING</div>
+          <div className="border border-line bg-white px-3 py-2 ml-4 flex-shrink-0 rounded-md">
+            <div className="text-lg font-heading font-bold text-ink">{agency.rating}</div>
+            <div className="text-xs text-neutral-800 font-bold">Rating</div>
           </div>
         )}
       </div>
 
-      <div className="space-y-2 mb-4 font-mono text-xs">
+      <div className="space-y-2 mb-4 text-xs">
         {agency.location && (
-          <div className="flex items-center gap-2 text-gray-300">
-            <span>■</span>
+          <div className="flex items-center gap-2 text-neutral-800">
             <span>{agency.location}</span>
           </div>
         )}
 
         {agency.teamSize && (
-          <div className="flex items-center gap-2 text-gray-300">
-            <span>■</span>
+          <div className="flex items-center gap-2 text-neutral-800">
             <span>{agency.teamSize}</span>
           </div>
         )}
 
         {agency.yearFounded && (
-          <div className="flex items-center gap-2 text-gray-300">
-            <span>■</span>
+          <div className="flex items-center gap-2 text-neutral-800">
             <span>Founded {agency.yearFounded}</span>
           </div>
         )}
@@ -105,15 +102,15 @@ export default function AgencyCard({ agency }: AgencyCardProps) {
 
       {agency.notableClients && agency.notableClients.length > 0 && (
         <div className="mb-4">
-          <div className="text-xs font-bold text-white mb-2 uppercase tracking-wider">■ Clients</div>
-          <p className="text-gray-300 text-xs font-mono leading-relaxed">
+          <div className="text-xs font-bold text-ink mb-2">Clients</div>
+          <p className="text-neutral-800 text-xs leading-relaxed">
             {agency.notableClients.join(', ')}
           </p>
         </div>
       )}
 
       <div className="mb-4">
-        <div className="text-xs font-bold text-white mb-2 uppercase tracking-wider">■ SERVICES</div>
+        <div className="text-xs font-bold text-ink mb-2">Services</div>
         <div className="flex flex-wrap gap-2">
           {agency.services.slice(0, 4).map((service) => {
             const slug = SERVICE_SLUGS[service];
@@ -121,12 +118,12 @@ export default function AgencyCard({ agency }: AgencyCardProps) {
               <Link
                 key={service}
                 href={`/best-for/${slug}`}
-                className="bg-gray-800 border-2 border-white text-gray-300 px-2 py-1 text-xs font-bold hover:bg-white hover:text-black transition-colors"
+                className="bg-white border border-line text-ink px-2 py-1 text-xs font-medium hover:border-accent hover:text-accent transition-colors rounded-sm"
               >
                 {service}
               </Link>
             ) : (
-              <span key={service} className="bg-gray-800 border-2 border-white text-gray-300 px-2 py-1 text-xs font-bold">
+              <span key={service} className="bg-white border border-line text-ink px-2 py-1 text-xs font-medium rounded-sm">
                 {service}
               </span>
             );
@@ -134,7 +131,7 @@ export default function AgencyCard({ agency }: AgencyCardProps) {
           {agency.services.length > 4 && (
             <Link
               href={`/agency/${agency.id}`}
-              className="text-gray-400 text-xs py-1 font-bold hover:text-white transition-colors"
+              className="text-neutral-600 text-xs py-1 font-bold hover:text-accent transition-colors"
             >
               +{agency.services.length - 4}
             </Link>
@@ -145,17 +142,17 @@ export default function AgencyCard({ agency }: AgencyCardProps) {
       <div className="grid grid-cols-2 gap-2 sm:gap-3">
         <Link
           href={`/agency/${agency.id}`}
-          className="block w-full text-center bg-white border-4 border-white text-black px-3 py-3.5 font-black hover:bg-gray-200 transition-colors uppercase text-xs sm:text-sm tracking-wide"
+          className="block w-full text-center bg-accent text-white px-3 py-3.5 font-heading font-bold hover:bg-accent-dark transition-colors text-xs sm:text-sm rounded-sm"
         >
-          ■ VIEW PROFILE
+          View profile
         </Link>
         <Link
           href={agency.website}
           target="_blank"
           rel={externalRel(agency.website)}
-          className="block w-full text-center bg-transparent border-4 border-white text-white px-3 py-3.5 font-black hover:bg-white hover:text-black transition-colors uppercase text-xs sm:text-sm tracking-wide"
+          className="block w-full text-center bg-white text-ink border border-ink hover:bg-ink hover:text-white px-3 py-3.5 font-heading font-bold transition-colors text-xs sm:text-sm rounded-sm"
         >
-          ■ VISIT WEBSITE
+          Visit website
         </Link>
       </div>
     </div>

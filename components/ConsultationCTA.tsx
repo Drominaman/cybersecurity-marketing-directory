@@ -128,13 +128,13 @@ export default function ConsultationCTA() {
 
   return (
     <div
-      className={`fixed bottom-4 right-4 z-50 w-80 bg-gray-900 border-4 border-white p-6 shadow-[6px_6px_0px_0px_rgba(255,255,255,0.3)] transition-all duration-500 ${
-        visible ? 'translate-x-0 opacity-100' : 'translate-x-[120%] opacity-0'
-      }`}
+      className={`fixed bottom-4 right-4 z-50 w-80 bg-panel border border-line p-6 transition-all duration-500 ${
+ visible ? 'translate-x-0 opacity-100' : 'translate-x-[120%] opacity-0'
+ } rounded-md`}
     >
       <button
         onClick={handleDismiss}
-        className="absolute top-2 right-3 text-gray-400 hover:text-white text-xl font-bold transition-colors"
+        className="absolute top-2 right-3 text-neutral-600 hover:text-accent text-xl font-bold transition-colors"
         aria-label="Dismiss"
       >
         &times;
@@ -142,15 +142,15 @@ export default function ConsultationCTA() {
 
       {status === 'success' ? (
         <div className="text-center py-2">
-          <p className="text-white font-black uppercase tracking-wide text-sm mb-1">WE&apos;LL BE IN TOUCH</p>
-          <p className="text-gray-400 font-mono text-xs">Check your inbox soon.</p>
+          <p className="text-ink font-heading font-bold text-sm mb-1">We&apos;ll be in touch</p>
+          <p className="text-neutral-600 text-xs">Check your inbox soon.</p>
         </div>
       ) : (
         <>
-          <p className="text-xs font-bold text-gray-400 uppercase tracking-wider font-mono mb-1">
-            FREE CONSULTATION
+          <p className="text-xs font-bold text-neutral-600 mb-1">
+            Free consultation
           </p>
-          <p className="text-white font-black uppercase tracking-tight text-sm mb-4">
+          <p className="text-ink font-heading font-bold text-sm mb-4">
             Get a free {contextText} consultation
           </p>
 
@@ -171,17 +171,17 @@ export default function ConsultationCTA() {
               value={email}
               onChange={(e) => setEmail(e.target.value)}
               placeholder="your@email.com"
-              className="w-full px-3 py-2 border-4 border-white bg-black text-white font-mono text-sm placeholder-gray-600 outline-none focus:border-gray-400"
+              className="w-full px-3 py-2 border border-line bg-white text-ink text-sm placeholder-neutral-400 outline-none focus:border-ink rounded-md"
             />
             <button
               type="submit"
               disabled={status === 'submitting'}
-              className="w-full bg-white text-black py-2 font-black uppercase tracking-wide text-sm border-4 border-black hover:bg-gray-200 transition-colors disabled:opacity-50 disabled:cursor-not-allowed"
+              className="w-full bg-accent text-white py-2 font-heading font-bold text-sm hover:bg-accent-dark transition-colors disabled:opacity-50 disabled:cursor-not-allowed rounded-sm"
             >
-              {status === 'submitting' ? 'SENDING...' : 'GET CONSULTATION'}
+              {status === 'submitting' ? 'Sending...' : 'Get consultation'}
             </button>
             {status === 'error' && (
-              <p className="text-red-400 font-mono text-xs text-center">Something went wrong. Try again.</p>
+              <p className="text-red-600 text-xs text-center">Something went wrong. Try again.</p>
             )}
           </form>
         </>

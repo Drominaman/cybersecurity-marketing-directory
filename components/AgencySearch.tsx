@@ -6,11 +6,11 @@ import AgencyCard from '@/components/AgencyCard';
 import { Agency } from '@/types/agency';
 
 const MARKET_FILTERS = [
-  { value: '', label: 'ALL MARKETS', keywords: [] },
+  { value: '', label: 'All markets', keywords: [] },
   { value: 'usa', label: 'USA', keywords: ['USA', 'United States', 'America', 'US', 'California', 'New York', 'San Diego', 'Irvine', 'Sacramento', 'NYC', 'NY', 'CA'] },
-  { value: 'europe', label: 'EUROPE', keywords: ['Europe', 'European', 'EU', 'DACH', 'Germany', 'France', 'Netherlands'] },
+  { value: 'europe', label: 'Europe', keywords: ['Europe', 'European', 'EU', 'DACH', 'Germany', 'France', 'Netherlands'] },
   { value: 'uk', label: 'UK', keywords: ['UK', 'United Kingdom', 'London', 'Britain'] },
-  { value: 'global', label: 'GLOBAL', keywords: ['Global'] },
+  { value: 'global', label: 'Global', keywords: ['Global'] },
 ];
 
 interface AgencySearchProps {
@@ -85,49 +85,49 @@ function AgencySearchInner({ agencies, allServices }: AgencySearchProps) {
   return (
     <>
       {/* Search and Filter */}
-      <div className="mb-12 bg-gray-900 border-4 border-white p-4 sm:p-6 md:p-8 shadow-[8px_8px_0px_0px_rgba(255,255,255,0.3)]">
-        <h2 className="text-xl sm:text-2xl font-black text-white mb-6 uppercase tracking-wider">
-          ■ SEARCH DIRECTORY
+      <div className="mb-12 bg-panel border border-line p-4 sm:p-6 md:p-8 rounded-md">
+        <h2 className="text-xl sm:text-2xl font-heading font-bold text-ink mb-6">
+          Search directory
         </h2>
         <div className="grid md:grid-cols-3 gap-4 sm:gap-6">
           <div>
-            <label htmlFor="search" className="block text-xs font-bold text-gray-300 mb-2 uppercase tracking-wider font-mono">
-              ■ SEARCH DATABASE
+            <label htmlFor="search" className="block text-xs font-bold text-neutral-800 mb-2">
+              Search database
             </label>
             <input
               id="search"
               type="text"
-              placeholder="ENTER QUERY..."
+              placeholder="Search agencies..."
               value={searchTerm}
               onChange={(e) => handleSearchChange(e.target.value)}
-              className="w-full px-4 py-3 border-4 border-white focus:border-gray-400 outline-none bg-black text-white font-mono placeholder-gray-600"
+              className="w-full px-4 py-3 border border-line focus:border-ink outline-none bg-white text-ink placeholder-neutral-400 rounded-md"
             />
           </div>
           <div>
-            <label htmlFor="service" className="block text-xs font-bold text-gray-300 mb-2 uppercase tracking-wider font-mono">
-              ■ FILTER BY SERVICE
+            <label htmlFor="service" className="block text-xs font-bold text-neutral-800 mb-2">
+              Filter by service
             </label>
             <select
               id="service"
               value={selectedService}
               onChange={(e) => handleServiceChange(e.target.value)}
-              className="w-full px-4 py-3 border-4 border-white focus:border-gray-400 outline-none bg-black text-white font-mono font-bold"
+              className="w-full px-4 py-3 border border-line focus:border-ink outline-none bg-white text-ink text-base rounded-md"
             >
-              <option value="">ALL SERVICES</option>
+              <option value="">All services</option>
               {allServices.map(service => (
                 <option key={service} value={service}>{service}</option>
               ))}
             </select>
           </div>
           <div>
-            <label htmlFor="market" className="block text-xs font-bold text-gray-300 mb-2 uppercase tracking-wider font-mono">
-              ■ FILTER BY MARKET
+            <label htmlFor="market" className="block text-xs font-bold text-neutral-800 mb-2">
+              Filter by market
             </label>
             <select
               id="market"
               value={selectedMarket}
               onChange={(e) => handleMarketChange(e.target.value)}
-              className="w-full px-4 py-3 border-4 border-white focus:border-gray-400 outline-none bg-black text-white font-mono font-bold"
+              className="w-full px-4 py-3 border border-line focus:border-ink outline-none bg-white text-ink text-base rounded-md"
             >
               {MARKET_FILTERS.map(market => (
                 <option key={market.value} value={market.value}>{market.label}</option>
@@ -137,14 +137,14 @@ function AgencySearchInner({ agencies, allServices }: AgencySearchProps) {
         </div>
         {hasActiveFilters && (
           <div className="mt-4 flex items-center justify-between">
-            <div className="text-sm text-white font-bold font-mono animate-pulse">
-              ■ {filteredAgencies.length} RESULTS FOUND
+            <div className="text-sm text-ink font-bold animate-pulse">
+              {filteredAgencies.length} RESULTS FOUND
             </div>
             <button
               onClick={handleClearFilters}
-              className="px-4 py-2 border-2 border-white bg-black text-white font-mono font-bold text-xs uppercase tracking-wider hover:bg-white hover:text-black transition-colors"
+              className="px-4 py-2 bg-white text-ink border border-ink hover:bg-ink hover:text-white font-semibold text-xs transition-colors rounded-sm"
             >
-              ■ CLEAR FILTERS
+              Clear filters
             </button>
           </div>
         )}
@@ -158,9 +158,9 @@ function AgencySearchInner({ agencies, allServices }: AgencySearchProps) {
       </div>
 
       {filteredAgencies.length === 0 && (
-        <div className="text-center py-12 bg-gray-900 border-4 border-white">
-          <p className="text-white text-lg font-black animate-pulse">⚠ NO MATCHES FOUND ⚠</p>
-          <p className="text-gray-300 font-mono text-sm mt-2">TRY DIFFERENT SEARCH PARAMETERS</p>
+        <div className="text-center py-12 bg-panel border border-line rounded-md">
+          <p className="text-ink text-lg font-heading font-bold animate-pulse">No matches found</p>
+          <p className="text-neutral-800 text-sm mt-2">Try different search parameters</p>
         </div>
       )}
     </>

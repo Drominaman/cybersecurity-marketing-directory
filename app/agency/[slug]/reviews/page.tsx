@@ -40,15 +40,15 @@ function ReviewAnswer({ lines }: { lines: string[] }) {
   const bullets = (items: string[]) => (
     <ul className="space-y-1 mt-1">
       {items.map((line, i) => (
-        <li key={i} className="text-gray-300 leading-relaxed flex gap-2"><span className="text-white">&#9632;</span><span>{line}</span></li>
+        <li key={i} className="text-neutral-800 leading-relaxed flex gap-2"><span className="text-accent" aria-hidden="true">&#8226;</span><span>{line}</span></li>
       ))}
     </ul>
   );
   if (lines.length > 1 && lines[0].endsWith(':')) {
-    return (<><p className="text-gray-300 leading-relaxed mt-1">{lines[0]}</p>{bullets(lines.slice(1))}</>);
+    return (<><p className="text-neutral-800 leading-relaxed mt-1">{lines[0]}</p>{bullets(lines.slice(1))}</>);
   }
   if (lines.length > 1 && lines.every((l) => l.length < 120)) return bullets(lines);
-  return (<>{lines.map((line, i) => (<p key={i} className="text-gray-300 leading-relaxed mt-1">{line}</p>))}</>);
+  return (<>{lines.map((line, i) => (<p key={i} className="text-neutral-800 leading-relaxed mt-1">{line}</p>))}</>);
 }
 
 const SOURCE_URL: Record<string, (a: ReturnType<typeof getAllAgencies>[number]) => string | undefined> = {
@@ -128,34 +128,34 @@ export default async function AgencyReviewsPage({ params }: { params: Promise<{ 
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(reviewSchema) }} />
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(breadcrumbSchema) }} />
       <SiteNav />
-      <main id="main-content" className="min-h-screen bg-black text-white">
+      <main id="main-content" className="min-h-screen bg-white text-ink">
         <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 py-12">
           {/* Breadcrumbs */}
-          <nav className="mb-8 font-mono text-xs uppercase tracking-wider">
-            <Link href="/" className="text-gray-400 hover:text-white">Home</Link>
-            <span className="text-gray-600 mx-2">/</span>
-            <Link href={`/agency/${slug}`} className="text-gray-400 hover:text-white">{agency.name}</Link>
-            <span className="text-gray-600 mx-2">/</span>
-            <span className="text-white">Reviews</span>
+          <nav className="mb-8 text-xs">
+            <Link href="/" className="text-neutral-600 hover:text-accent">Home</Link>
+            <span className="text-neutral-500 mx-2">/</span>
+            <Link href={`/agency/${slug}`} className="text-neutral-600 hover:text-accent">{agency.name}</Link>
+            <span className="text-neutral-500 mx-2">/</span>
+            <span className="text-ink">Reviews</span>
           </nav>
 
           {/* Header + aggregate */}
           <header className="mb-10">
-            <h1 className="text-4xl sm:text-5xl font-black uppercase tracking-tight mb-4">
+            <h1 className="text-4xl sm:text-5xl font-heading font-bold mb-4">
               {agency.name} Reviews
             </h1>
             <div className="flex flex-wrap items-baseline gap-3 mb-3">
-              <span className="text-4xl font-black text-white">{avg.toFixed(1)}</span>
-              <span className="text-white font-mono">/ 5</span>
-              <span className="text-white">from {count} verified {count === 1 ? 'review' : 'reviews'}</span>
+              <span className="text-4xl font-heading font-bold text-ink">{avg.toFixed(1)}</span>
+              <span className="text-ink">/ 5</span>
+              <span className="text-ink">from {count} verified {count === 1 ? 'review' : 'reviews'}</span>
             </div>
             {sourceLinks.length > 0 && (
-              <p className="text-white text-sm">
+              <p className="text-ink text-sm">
                 Aggregated from{' '}
                 {sourceLinks.map(([name, url], i) => (
                   <span key={name}>
                     {i > 0 && ' · '}
-                    <a href={url} target="_blank" rel={externalRel(url)} className="text-white underline hover:text-gray-300">{name}</a>
+                    <a href={url} target="_blank" rel={externalRel(url)} className="text-ink underline hover:text-accent">{name}</a>
                   </span>
                 ))}
                 . Each review is verified on its source platform.
@@ -168,51 +168,51 @@ export default async function AgencyReviewsPage({ params }: { params: Promise<{ 
             {reviews.map((r, i) => {
               const srcUrl = r.sourceUrl || (r.source ? SOURCE_URL[r.source]?.(agency) : undefined);
               return (
-                <figure key={i} id={`review-${i + 1}`} className="bg-gray-900 border-4 border-white p-8 scroll-mt-24">
-                  <div className="flex items-center gap-2 mb-3 font-mono text-sm">
-                    <span className="text-white font-black">{(r.rating ?? 5).toFixed(1)} / 5</span>
-                    <span className="text-white">{'★'.repeat(Math.round(r.rating ?? 5))}</span>
+                <figure key={i} id={`review-${i + 1}`} className="bg-panel border border-line p-8 scroll-mt-24 rounded-md">
+                  <div className="flex items-center gap-2 mb-3 text-sm">
+                    <span className="text-ink font-heading font-bold">{(r.rating ?? 5).toFixed(1)} / 5</span>
+                    <span className="text-ink">{'★'.repeat(Math.round(r.rating ?? 5))}</span>
                   </div>
-                  {r.title && <h2 className="text-xl font-black text-white mb-2">{r.title}</h2>}
-                  <blockquote className="text-white leading-relaxed">&ldquo;{r.quote}&rdquo;</blockquote>
+                  {r.title && <h2 className="text-xl font-heading font-bold text-ink mb-2">{r.title}</h2>}
+                  <blockquote className="text-ink leading-relaxed">&ldquo;{r.quote}&rdquo;</blockquote>
                   {r.project && (
-                    <p className="text-gray-400 text-xs font-mono mt-4"><span className="text-gray-500 uppercase">Project:</span> {r.project}</p>
+                    <p className="text-neutral-600 text-xs mt-4"><span className="text-neutral-500">Project:</span> {r.project}</p>
                   )}
                   {r.reviewerProfile && (
-                    <p className="text-gray-400 text-xs font-mono mt-1"><span className="text-gray-500 uppercase">Reviewer:</span> {r.reviewerProfile}</p>
+                    <p className="text-neutral-600 text-xs mt-1"><span className="text-neutral-500">Reviewer:</span> {r.reviewerProfile}</p>
                   )}
                   {r.scores && r.scores.length > 0 && (
                     <div className="flex flex-wrap gap-2 mt-4">
                       {r.scores.map((sc) => (
-                        <span key={sc.label} className="bg-black border-2 border-white/40 text-white px-2 py-1 text-xs font-mono">{sc.label} {sc.score.toFixed(1)}</span>
+                        <span key={sc.label} className="bg-white border border-line text-ink px-2 py-1 text-xs rounded-md">{sc.label} {sc.score.toFixed(1)}</span>
                       ))}
                     </div>
                   )}
                   {r.body && r.body.length > 0 && (
-                    <div className="mt-5 space-y-3 border-t-2 border-white/20 pt-5">
+                    <div className="mt-5 space-y-3 border-t border-line pt-5">
                       {r.body.map((para, pi) => (
-                        <p key={pi} className="text-gray-300 leading-relaxed">{para}</p>
+                        <p key={pi} className="text-neutral-800 leading-relaxed">{para}</p>
                       ))}
                     </div>
                   )}
                   {r.answers && r.answers.length > 0 && (
-                    <dl className="mt-5 space-y-4 border-t-2 border-white/20 pt-5">
+                    <dl className="mt-5 space-y-4 border-t border-line pt-5">
                       {r.answers.map((a, ai) => (
                         <div key={ai}>
-                          <dt className="text-gray-400 text-xs font-mono">{a.question}</dt>
+                          <dt className="text-neutral-600 text-xs">{a.question}</dt>
                           <dd><ReviewAnswer lines={a.answer} /></dd>
                         </div>
                       ))}
                     </dl>
                   )}
-                  <figcaption className="text-white text-sm font-mono mt-4">
+                  <figcaption className="text-ink text-sm mt-4">
                     {r.role}{r.company ? `, ${r.company}` : ''}
                     {r.date ? ` · ${r.date}` : ''}
                     {r.source ? (
                       <>
                         {' · '}
                         {srcUrl ? (
-                          <a href={srcUrl} target="_blank" rel={externalRel(srcUrl)} className="text-white underline hover:text-gray-300">via {r.source}</a>
+                          <a href={srcUrl} target="_blank" rel={externalRel(srcUrl)} className="text-ink underline hover:text-accent">via {r.source}</a>
                         ) : (
                           <span>via {r.source}</span>
                         )}
@@ -226,11 +226,11 @@ export default async function AgencyReviewsPage({ params }: { params: Promise<{ 
 
           {/* CTA */}
           <div className="mt-10 flex flex-wrap gap-3">
-            <Link href={`/agency/${slug}`} className="bg-white text-black px-6 py-3 font-black uppercase text-sm border-4 border-white hover:bg-gray-200 transition-colors">
-              ■ View {agency.name} profile
+            <Link href={`/agency/${slug}`} className="bg-accent text-white px-6 py-3 font-heading font-bold text-sm hover:bg-accent-dark transition-colors rounded-sm">
+              View {agency.name} profile
             </Link>
-            <Link href={agency.website} target="_blank" rel={externalRel(agency.website)} className="bg-transparent text-white px-6 py-3 font-black uppercase text-sm border-4 border-white hover:bg-white hover:text-black transition-colors">
-              ■ Visit website
+            <Link href={agency.website} target="_blank" rel={externalRel(agency.website)} className="bg-white text-ink border border-ink hover:bg-ink hover:text-white px-6 py-3 font-heading font-bold text-sm transition-colors rounded-sm">
+              Visit website
             </Link>
           </div>
         </div>

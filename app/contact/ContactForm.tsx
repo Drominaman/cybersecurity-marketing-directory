@@ -77,10 +77,10 @@ export default function ContactForm() {
         aria-hidden="true"
       />
 
-      <div className="bg-gray-900 border-4 border-white p-10 mb-8 shadow-[6px_6px_0px_0px_rgba(255,255,255,0.3)]">
+      <div className="bg-panel border border-line p-10 mb-8 rounded-md">
         <div className="space-y-6">
           <div>
-            <label htmlFor="name" className="block text-xs font-bold text-gray-300 mb-2 uppercase tracking-wider font-mono">
+            <label htmlFor="name" className="block text-xs font-bold text-neutral-800 mb-2">
               Name *
             </label>
             <input
@@ -90,12 +90,12 @@ export default function ContactForm() {
               value={name}
               onChange={(e) => setName(e.target.value)}
               placeholder="Your name"
-              className="w-full px-4 py-3 border-4 border-white focus:border-gray-400 outline-none bg-black text-white font-mono placeholder-gray-600"
+              className="w-full px-4 py-3 border border-line focus:border-ink outline-none bg-white text-ink placeholder-neutral-400 rounded-md"
             />
           </div>
 
           <div>
-            <label htmlFor="email" className="block text-xs font-bold text-gray-300 mb-2 uppercase tracking-wider font-mono">
+            <label htmlFor="email" className="block text-xs font-bold text-neutral-800 mb-2">
               Email *
             </label>
             <input
@@ -105,12 +105,12 @@ export default function ContactForm() {
               value={email}
               onChange={(e) => setEmail(e.target.value)}
               placeholder="you@example.com"
-              className="w-full px-4 py-3 border-4 border-white focus:border-gray-400 outline-none bg-black text-white font-mono placeholder-gray-600"
+              className="w-full px-4 py-3 border border-line focus:border-ink outline-none bg-white text-ink placeholder-neutral-400 rounded-md"
             />
           </div>
 
           <div>
-            <label htmlFor="reason" className="block text-xs font-bold text-gray-300 mb-2 uppercase tracking-wider font-mono">
+            <label htmlFor="reason" className="block text-xs font-bold text-neutral-800 mb-2">
               Reason for contact *
             </label>
             <select
@@ -118,7 +118,7 @@ export default function ContactForm() {
               required
               value={reason}
               onChange={(e) => setReason(e.target.value)}
-              className="w-full px-4 py-3 border-4 border-white focus:border-gray-400 outline-none bg-black text-white font-mono"
+              className="w-full px-4 py-3 border border-line focus:border-ink outline-none bg-white text-ink rounded-md"
             >
               {REASONS.map(([value, label]) => (
                 <option key={value} value={value}>{label}</option>
@@ -127,7 +127,7 @@ export default function ContactForm() {
           </div>
 
           <div>
-            <label htmlFor="message" className="block text-xs font-bold text-gray-300 mb-2 uppercase tracking-wider font-mono">
+            <label htmlFor="message" className="block text-xs font-bold text-neutral-800 mb-2">
               Message *
             </label>
             <textarea
@@ -137,23 +137,23 @@ export default function ContactForm() {
               value={message}
               onChange={(e) => setMessage(e.target.value)}
               placeholder="Tell us what you'd like to discuss."
-              className="w-full px-4 py-3 border-4 border-white focus:border-gray-400 outline-none bg-black text-white font-mono placeholder-gray-600 resize-vertical"
+              className="w-full px-4 py-3 border border-line focus:border-ink outline-none bg-white text-ink placeholder-neutral-400 resize-vertical rounded-md"
             />
           </div>
         </div>
       </div>
 
       {submitStatus === 'success' && (
-        <div className="bg-green-900 border-4 border-green-400 p-6 mb-8 text-center">
-          <p className="text-green-400 font-black uppercase tracking-wide text-lg mb-2">MESSAGE SENT</p>
-          <p className="text-green-300 font-mono text-sm">Thanks. We will get back to you within a few business days.</p>
+        <div className="bg-green-50 border border-green-300 p-6 mb-8 text-center">
+          <p className="text-green-700 font-heading font-bold text-lg mb-2">Message sent</p>
+          <p className="text-green-700 text-sm">Thanks. We will get back to you within a few business days.</p>
         </div>
       )}
 
       {submitStatus === 'error' && (
-        <div className="bg-red-900 border-4 border-red-400 p-6 mb-8 text-center">
-          <p className="text-red-400 font-black uppercase tracking-wide text-lg mb-2">MESSAGE FAILED</p>
-          <p className="text-red-300 font-mono text-sm">{errorMessage}</p>
+        <div className="bg-red-50 border border-red-300 p-6 mb-8 text-center">
+          <p className="text-red-600 font-heading font-bold text-lg mb-2">Message failed</p>
+          <p className="text-red-700 text-sm">{errorMessage}</p>
         </div>
       )}
 
@@ -161,9 +161,9 @@ export default function ContactForm() {
         <button
           type="submit"
           disabled={isSubmitting}
-          className="bg-white text-black px-12 py-5 font-black hover:bg-gray-200 transition-all inline-flex items-center gap-2 uppercase tracking-wide text-lg border-4 border-black shadow-[6px_6px_0px_0px_rgba(255,255,255,0.3)] disabled:opacity-50 disabled:cursor-not-allowed"
+          className="bg-accent text-white px-12 py-5 font-heading font-bold hover:bg-accent-dark transition-all inline-flex items-center gap-2 text-lg disabled:opacity-50 disabled:cursor-not-allowed rounded-sm"
         >
-          {isSubmitting ? 'SENDING...' : 'SEND MESSAGE ▶'}
+          {isSubmitting ? 'Sending...' : 'Send message'}
         </button>
       </div>
     </form>

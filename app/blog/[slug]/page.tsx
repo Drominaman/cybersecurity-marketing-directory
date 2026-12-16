@@ -70,12 +70,12 @@ function mdxImage(props: React.ImgHTMLAttributes<HTMLImageElement>) {
   return (
     <figure className="my-8">
       <img
-        className="w-full border-2 border-white/20 shadow-lg"
+        className="w-full border border-line shadow-lg"
         loading="lazy"
         {...props}
       />
       {props.alt && (
-        <figcaption className="text-center text-sm text-gray-500 mt-2 italic">
+        <figcaption className="text-center text-sm text-neutral-500 mt-2 italic">
           {props.alt}
         </figcaption>
       )}
@@ -85,13 +85,13 @@ function mdxImage(props: React.ImgHTMLAttributes<HTMLImageElement>) {
 
 const mdxComponents = {
   h1: (props: React.HTMLAttributes<HTMLHeadingElement>) => (
-    <h1 className="text-3xl md:text-4xl font-black text-white mb-6 mt-10 uppercase" {...props} />
+    <h1 className="text-3xl md:text-4xl font-heading font-bold text-ink mb-6 mt-10" {...props} />
   ),
   h2: (props: React.HTMLAttributes<HTMLHeadingElement>) => (
-    <h2 className="text-2xl md:text-3xl font-black text-white mb-4 mt-8 uppercase" {...props} />
+    <h2 className="text-2xl md:text-3xl font-heading font-bold text-ink mb-4 mt-8" {...props} />
   ),
   h3: (props: React.HTMLAttributes<HTMLHeadingElement>) => (
-    <h3 className="text-xl font-black text-gray-200 mb-3 mt-6 uppercase" {...props} />
+    <h3 className="text-xl font-heading font-bold text-neutral-800 mb-3 mt-6" {...props} />
   ),
   p: (props: React.HTMLAttributes<HTMLParagraphElement>) => {
     // Markdown compiles a standalone `![alt](url)` line into a paragraph
@@ -107,61 +107,61 @@ const mdxComponents = {
     if (isImageOnly) {
       return <>{onlyChild}</>;
     }
-    return <p className="text-gray-300 mb-4 leading-relaxed" {...props} />;
+    return <p className="text-neutral-800 mb-4 leading-relaxed" {...props} />;
   },
   ul: (props: React.HTMLAttributes<HTMLUListElement>) => (
     <ul className="list-none space-y-2 mb-6 ml-4" {...props} />
   ),
   ol: (props: React.HTMLAttributes<HTMLOListElement>) => (
-    <ol className="list-decimal list-inside space-y-2 mb-6 ml-4 text-gray-300" {...props} />
+    <ol className="list-decimal list-inside space-y-2 mb-6 ml-4 text-neutral-800" {...props} />
   ),
   li: (props: React.HTMLAttributes<HTMLLIElement>) => (
-    <li className="text-gray-300 flex items-start gap-2">
-      <span className="text-white mt-1">■</span>
+    <li className="text-neutral-800 flex items-start gap-2">
+      <span className="mt-1 text-accent" aria-hidden="true">&#8226;</span>
       <span {...props} />
     </li>
   ),
   a: (props: React.AnchorHTMLAttributes<HTMLAnchorElement>) => (
     <a
-      className="text-white hover:text-gray-300 underline transition-colors"
+      className="text-ink hover:text-accent underline transition-colors"
       {...props}
       rel={props.href && /^https?:\/\//.test(props.href) ? externalRel(props.href) : props.rel}
     />
   ),
   blockquote: (props: React.HTMLAttributes<HTMLQuoteElement>) => (
-    <blockquote className="border-l-4 border-white pl-4 my-6 italic text-gray-400" {...props} />
+    <blockquote className="border-l-4 border-line pl-4 my-6 italic text-neutral-600" {...props} />
   ),
   code: (props: React.HTMLAttributes<HTMLElement>) => (
-    <code className="bg-gray-800 border border-white/20 px-2 py-1 text-sm font-mono text-gray-200" {...props} />
+    <code className="bg-white border border-line px-2 py-1 text-sm text-neutral-800 rounded-md" {...props} />
   ),
   pre: (props: React.HTMLAttributes<HTMLPreElement>) => (
-    <pre className="bg-gray-900 border-2 border-white p-4 overflow-x-auto mb-6 font-mono text-sm" {...props} />
+    <pre className="bg-panel border border-line p-4 overflow-x-auto mb-6 text-sm rounded-md" {...props} />
   ),
   strong: (props: React.HTMLAttributes<HTMLElement>) => (
-    <strong className="text-white font-bold" {...props} />
+    <strong className="text-ink font-bold" {...props} />
   ),
   hr: () => (
-    <hr className="border-t-2 border-white/20 my-8" />
+    <hr className="border-t border-line my-8" />
   ),
   table: (props: React.TableHTMLAttributes<HTMLTableElement>) => (
     <div className="overflow-x-auto my-6">
-      <table className="w-full bg-white border border-gray-300 rounded" {...props} />
+      <table className="w-full bg-white border border-line rounded" {...props} />
     </div>
   ),
   thead: (props: React.HTMLAttributes<HTMLTableSectionElement>) => (
-    <thead className="bg-gray-100" {...props} />
+    <thead className="bg-panel" {...props} />
   ),
   tbody: (props: React.HTMLAttributes<HTMLTableSectionElement>) => (
     <tbody {...props} />
   ),
   tr: (props: React.HTMLAttributes<HTMLTableRowElement>) => (
-    <tr className="border-b border-gray-200" {...props} />
+    <tr className="border-b border-line" {...props} />
   ),
   th: (props: React.ThHTMLAttributes<HTMLTableCellElement>) => (
-    <th className="px-4 py-3 text-left text-black font-bold border border-gray-300" {...props} />
+    <th className="px-4 py-3 text-left text-ink font-bold border border-line" {...props} />
   ),
   td: (props: React.TdHTMLAttributes<HTMLTableCellElement>) => (
-    <td className="px-4 py-3 text-black border border-gray-300" {...props} />
+    <td className="px-4 py-3 text-ink border border-line" {...props} />
   ),
   img: mdxImage,
 };
@@ -210,7 +210,7 @@ export default async function BlogPostPage({ params }: Props) {
   ]);
 
   return (
-    <div className="min-h-screen bg-black text-white">
+    <div className="min-h-screen bg-white text-ink">
       <script
         type="application/ld+json"
         dangerouslySetInnerHTML={{ __html: JSON.stringify(articleSchema) }}
@@ -223,18 +223,18 @@ export default async function BlogPostPage({ params }: Props) {
       <SiteNav />
 
       {/* Breadcrumb */}
-      <div className="bg-gray-900 border-b-2 border-white/20">
+      <div className="bg-panel border-b border-line">
         <div className="max-w-7xl mx-auto px-4 py-3">
-          <nav className="flex items-center gap-4 text-sm font-mono">
-            <Link href="/" className="text-white hover:text-gray-300 transition-colors">
-              HOME
+          <nav className="flex items-center gap-4 text-sm">
+            <Link href="/" className="text-ink hover:text-accent transition-colors">
+              Home
             </Link>
-            <span className="text-gray-600">■</span>
-            <Link href="/blog" className="text-white hover:text-gray-300 transition-colors">
-              BLOG
+            <span className="text-accent" aria-hidden="true">&#8226;</span>
+            <Link href="/blog" className="text-ink hover:text-accent transition-colors">
+              Blog
             </Link>
-            <span className="text-gray-600">■</span>
-            <span className="text-gray-400 truncate max-w-xs">{post.title}</span>
+            <span className="text-accent" aria-hidden="true">&#8226;</span>
+            <span className="text-neutral-600 truncate max-w-xs">{post.title}</span>
           </nav>
         </div>
       </div>
@@ -243,27 +243,27 @@ export default async function BlogPostPage({ params }: Props) {
       <article id="main-content" className="max-w-4xl mx-auto px-4 py-12">
         {/* Article Header */}
         <header className="mb-10">
-          <div className="flex flex-wrap items-center gap-4 text-sm font-mono mb-6">
-            <time dateTime={post.publishedDate} className="text-white">
+          <div className="flex flex-wrap items-center gap-4 text-sm mb-6">
+            <time dateTime={post.publishedDate} className="text-ink">
               {formattedDate}
             </time>
             {post.readingTime && (
               <>
-                <span className="text-gray-600">•</span>
-                <span className="text-gray-400">{post.readingTime} min read</span>
+                <span className="text-neutral-500">•</span>
+                <span className="text-neutral-600">{post.readingTime} min read</span>
               </>
             )}
-            <span className="text-gray-600">•</span>
+            <span className="text-neutral-500">•</span>
             <Link
               href={`/blog/author/${slugify(post.author)}`}
-              className="text-white hover:text-gray-300 underline transition-colors"
+              className="text-ink hover:text-accent underline transition-colors"
             >
               {post.author}
             </Link>
             {post.updatedDate && post.updatedDate !== post.publishedDate && (
               <>
-                <span className="text-gray-600">•</span>
-                <span className="text-gray-400 text-xs">
+                <span className="text-neutral-500">•</span>
+                <span className="text-neutral-600 text-xs">
                   Updated: {new Date(post.updatedDate).toLocaleDateString('en-US', {
                     year: 'numeric',
                     month: 'short',
@@ -274,11 +274,11 @@ export default async function BlogPostPage({ params }: Props) {
             )}
           </div>
 
-          <h1 className="text-3xl md:text-5xl font-black text-white mb-6 uppercase leading-tight">
+          <h1 className="text-3xl md:text-5xl font-heading font-bold text-ink mb-6 leading-tight">
             {post.title}
           </h1>
 
-          <p className="text-xl text-gray-400 mb-6">
+          <p className="text-xl text-neutral-600 mb-6">
             {post.excerpt}
           </p>
 
@@ -288,7 +288,7 @@ export default async function BlogPostPage({ params }: Props) {
                 <Link
                   key={tag}
                   href={`/blog/tag/${slugify(tag)}`}
-                  className="bg-gray-800 border-2 border-white text-gray-300 px-3 py-1 text-xs font-bold hover:border-gray-400 hover:text-gray-300 transition-colors"
+                  className="bg-white border border-line text-neutral-800 px-3 py-1 text-xs font-bold hover:border-accent hover:text-accent transition-colors rounded-md"
                 >
                   {tag}
                 </Link>
@@ -304,8 +304,8 @@ export default async function BlogPostPage({ params }: Props) {
         ]} />
 
         {/* Article Content */}
-        <div className="border-4 border-white bg-gray-900 p-6 md:p-10 mb-10">
-          <div className="prose prose-invert max-w-none">
+        <div className="border border-line bg-panel p-6 md:p-10 mb-10 rounded-md">
+          <div className="prose max-w-none">
             <MDXRemote
               source={post.content}
               components={mdxComponents}
@@ -316,21 +316,21 @@ export default async function BlogPostPage({ params }: Props) {
 
         {/* Related Posts */}
         {relatedPosts.length > 0 && (
-          <section className="border-4 border-white bg-gray-900/50 p-6 mb-10">
-            <h2 className="text-xl font-black text-white mb-6 uppercase">
-              ■ Related Articles
+          <section className="border border-line bg-panel p-6 mb-10 rounded-md">
+            <h2 className="text-xl font-heading font-bold text-ink mb-6">
+              Related Articles
             </h2>
             <div className="grid md:grid-cols-3 gap-4">
               {relatedPosts.map(related => (
                 <Link
                   key={related.slug}
                   href={`/blog/${related.slug}`}
-                  className="block bg-black border-2 border-white/20 p-4 hover:border-gray-400 transition-colors"
+                  className="block bg-white border border-line p-4 hover:border-accent transition-colors rounded-md"
                 >
-                  <h3 className="text-sm font-bold text-white mb-2 line-clamp-2">
+                  <h3 className="text-sm font-bold text-ink mb-2 line-clamp-2">
                     {related.title}
                   </h3>
-                  <p className="text-xs text-gray-500">
+                  <p className="text-xs text-neutral-500">
                     {related.readingTime} min read
                   </p>
                 </Link>
@@ -343,7 +343,7 @@ export default async function BlogPostPage({ params }: Props) {
         <div className="text-center">
           <Link
             href="/blog"
-            className="inline-block bg-white border-4 border-white text-black px-8 py-4 font-black hover:bg-gray-200 transition-all uppercase tracking-wide shadow-[6px_6px_0px_0px_rgba(255,255,255,0.3)] hover:shadow-[8px_8px_0px_0px_rgba(255,255,255,0.3)] hover:translate-x-[-2px] hover:translate-y-[-2px]"
+            className="inline-block bg-accent text-white px-8 py-4 font-heading font-bold hover:bg-accent-dark transition-all hover:shadow-md rounded-sm"
           >
             ◄ Back to All Articles
           </Link>
