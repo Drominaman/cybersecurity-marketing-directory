@@ -84,16 +84,16 @@ export default function SubmitAgencyPage() {
   return (
     <>
       <SiteNav />
-      <main id="main-content" className="min-h-screen bg-white text-ink">
+      <main id="main-content" className="min-h-screen bg-white text-black">
         <div className="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8 py-12">
 
           {/* Breadcrumbs */}
           <nav className="mb-8 text-xs">
-            <Link href="/" className="text-neutral-600 hover:text-accent transition-colors">
+            <Link href="/" className="text-black hover:underline transition-colors">
               Home
             </Link>
-            <span className="text-neutral-500 mx-2">&gt;</span>
-            <span className="text-ink">List your agency</span>
+            <span className="text-black mx-2">&gt;</span>
+            <span className="text-black">List your agency</span>
           </nav>
 
           {/* Page Header */}
@@ -101,8 +101,8 @@ export default function SubmitAgencyPage() {
             <h1 className="text-4xl sm:text-5xl font-heading font-bold mb-4">
               List your cybersecurity marketing agency
             </h1>
-            <p className="text-neutral-800 text-lg max-w-3xl mb-2">
-              We are a curated directory of cybersecurity marketing agencies, used by founders, CMOs and security buyers researching specialist partners. Submissions are paid because evaluation is real work: we research your client base, verify your claims and profiles, and maintain your data after you are live. The fee buys the evaluation, never the outcome - see <Link href="/methodology" className="text-ink underline hover:text-accent">our methodology</Link> for exactly how listing decisions are made. We do not rank or recommend agencies.
+            <p className="text-black text-lg max-w-3xl mb-2">
+              We are a curated directory of cybersecurity marketing agencies, used by founders, CMOs and security buyers researching specialist partners. Submissions are paid because evaluation is real work: we research your client base, verify your claims and profiles, and maintain your data after you are live. The fee buys the evaluation, never the outcome - see <Link href="/methodology" className="text-black underline hover:decoration-2">our methodology</Link> for exactly how listing decisions are made. We do not rank or recommend agencies.
             </p>
           </div>
 
@@ -115,88 +115,88 @@ export default function SubmitAgencyPage() {
 
           {/* Pricing Tiers */}
           <div className="mb-12">
-            <h2 className="text-3xl font-heading font-bold text-ink mb-6">
+            <h2 className="text-3xl font-heading font-bold text-black mb-6">
               Listing tiers
             </h2>
 
             <div className="grid md:grid-cols-2 gap-6 max-w-3xl">
               {/* Editorial */}
               <div className="bg-panel border border-line p-8 flex flex-col rounded-md">
-                <div className="text-xs text-neutral-600 mb-2">
+                <div className="text-xs text-black mb-2">
                   Tier 1
                 </div>
                 <h3 className="text-2xl font-heading font-bold mb-2">Editorial</h3>
-                <div className="text-3xl font-heading font-bold text-ink mb-1">Free</div>
-                <div className="text-xs text-neutral-600 mb-6">
+                <div className="text-3xl font-heading font-bold text-black mb-1">Free</div>
+                <div className="text-xs text-black mb-6">
                   By invitation only
                 </div>
-                <p className="text-sm text-neutral-800 mb-6 leading-relaxed">
+                <p className="text-sm text-black mb-6 leading-relaxed">
                   Editorial listings are agencies we researched and added ourselves, at no charge. The existing pre-pricing listings sit here. They cannot be purchased.
                 </p>
-                <ul className="space-y-2 text-sm text-neutral-800 mb-6">
+                <ul className="space-y-2 text-sm text-black mb-6">
                   <li className="flex gap-2">
-                    <span className="text-accent" aria-hidden="true">&#8226;</span>
+                    <span className="text-black" aria-hidden="true">&#8226;</span>
                     <span>Researched and added by us</span>
                   </li>
                   <li className="flex gap-2">
-                    <span className="text-accent" aria-hidden="true">&#8226;</span>
+                    <span className="text-black" aria-hidden="true">&#8226;</span>
                     <span>No listing fee</span>
                   </li>
                   <li className="flex gap-2">
-                    <span className="text-accent" aria-hidden="true">&#8226;</span>
+                    <span className="text-black" aria-hidden="true">&#8226;</span>
                     <span>Listed neutrally, the same as any other agency</span>
                   </li>
                 </ul>
-                <div className="mt-auto text-xs text-neutral-500">
+                <div className="mt-auto text-xs text-black">
                   Not available for purchase
                 </div>
               </div>
 
               {/* Featured */}
               <div className="bg-panel border border-accent p-8 flex flex-col rounded-md">
-                <div className="text-xs text-accent mb-2">
+                <div className="text-xs text-black mb-2">
                   Tier 2: most visibility
                 </div>
                 <h3 className="text-2xl font-heading font-bold mb-2">Featured</h3>
-                <div className="text-3xl font-heading font-bold text-ink mb-1">$1,499<span className="text-base text-neutral-600 font-normal">/year</span></div>
-                <div className="text-xs text-neutral-600 mb-6">
+                <div className="text-3xl font-heading font-bold text-black mb-1">$1,499<span className="text-base text-black font-normal">/year</span></div>
+                <div className="text-xs text-black mb-6">
                   Annual renewal
                 </div>
-                <p className="text-sm text-neutral-800 mb-6 leading-relaxed">
+                <p className="text-sm text-black mb-6 leading-relaxed">
                   A complete profile in the directory, plus inclusion in our roundup posts and a dedicated agency Q&amp;A. Placement, not a recommendation.
                 </p>
-                <ul className="space-y-2 text-sm text-neutral-800 mb-6">
+                <ul className="space-y-2 text-sm text-black mb-6">
                   <li className="flex gap-2">
-                    <span className="text-accent" aria-hidden="true">&#8226;</span>
+                    <span className="text-black" aria-hidden="true">&#8226;</span>
                     <span>Full agency profile page</span>
                   </li>
                   <li className="flex gap-2">
-                    <span className="text-accent" aria-hidden="true">&#8226;</span>
+                    <span className="text-black" aria-hidden="true">&#8226;</span>
                     <span>Listed by service category and location</span>
                   </li>
                   <li className="flex gap-2">
-                    <span className="text-accent" aria-hidden="true">&#8226;</span>
+                    <span className="text-black" aria-hidden="true">&#8226;</span>
                     <span>Strengths, services, client types, links</span>
                   </li>
                   <li className="flex gap-2">
-                    <span className="text-accent" aria-hidden="true">&#8226;</span>
+                    <span className="text-black" aria-hidden="true">&#8226;</span>
                     <span>Logo, LinkedIn, Clutch, G2 links</span>
                   </li>
                   <li className="flex gap-2">
-                    <span className="text-accent" aria-hidden="true">&#8226;</span>
+                    <span className="text-black" aria-hidden="true">&#8226;</span>
                     <span>Listed in relevant roundup posts</span>
                   </li>
                   <li className="flex gap-2">
-                    <span className="text-accent" aria-hidden="true">&#8226;</span>
+                    <span className="text-black" aria-hidden="true">&#8226;</span>
                     <span>One agency Q&amp;A blog post per year</span>
                   </li>
                   <li className="flex gap-2">
-                    <span className="text-accent" aria-hidden="true">&#8226;</span>
+                    <span className="text-black" aria-hidden="true">&#8226;</span>
                     <span>Featured placement on relevant category pages</span>
                   </li>
                   <li className="flex gap-2">
-                    <span className="text-neutral-500">&#9633;</span>
-                    <span className="text-neutral-500">No recommendation or ranking (we do not rank agencies)</span>
+                    <span className="text-black">&#9633;</span>
+                    <span className="text-black">No recommendation or ranking (we do not rank agencies)</span>
                   </li>
                 </ul>
                 <Link
@@ -211,29 +211,29 @@ export default function SubmitAgencyPage() {
 
           {/* Editorial Integrity Disclosure */}
           <div className="bg-band border border-line p-10 mb-12 rounded-md">
-            <h2 className="text-2xl font-heading font-bold text-ink mb-4">
+            <h2 className="text-2xl font-heading font-bold text-black mb-4">
               Our editorial line
             </h2>
-            <div className="space-y-4 text-neutral-800 leading-relaxed">
+            <div className="space-y-4 text-black leading-relaxed">
               <p>
-                <strong className="text-ink">Listings are paid. Recommendations do not exist here.</strong> The Featured tier buys you a labelled, boosted placement, shown first in listings and tagged Sponsored wherever it appears. That is placement, not a recommendation: we do not rank or recommend agencies in the directory at all, so there is no Best Overall, no Best for SEO designation, no top ranking, and no &quot;Top Pick&quot; label to buy. Every agency, featured or not, is compared on its own merits by the reader. The only title that can be won is the annual Cybersecurity Marketing Agency of the Year award, which is free to enter, judged by an outside panel and kept apart from the listings.
+                <strong className="text-black">Listings are paid. Recommendations do not exist here.</strong> The Featured tier buys you a labelled, boosted placement, shown first in listings and tagged Sponsored wherever it appears. That is placement, not a recommendation: we do not rank or recommend agencies in the directory at all, so there is no Best Overall, no Best for SEO designation, no top ranking, and no &quot;Top Pick&quot; label to buy. Every agency, featured or not, is compared on its own merits by the reader. The only title that can be won is the annual Cybersecurity Marketing Agency of the Year award, which is free to enter, judged by an outside panel and kept apart from the listings.
               </p>
               <p>
-                <strong className="text-ink">What this means for buyers:</strong> you will not see us crown a winner or tag an agency as a pick in the directory or its roundups. When you see an agency there, that is a listing, disclosed accordingly, not a recommendation from us. The <Link href="/awards/2026" className="text-ink underline hover:text-accent">annual award</Link> is separate and does not affect listings.
+                <strong className="text-black">What this means for buyers:</strong> you will not see us crown a winner or tag an agency as a pick in the directory or its roundups. When you see an agency there, that is a listing, disclosed accordingly, not a recommendation from us. The <Link href="/awards/2026" className="text-black underline hover:decoration-2">annual award</Link> is separate and does not affect listings.
               </p>
               <p>
-                <strong className="text-ink">What this means for agencies:</strong> the paid tier exists to fund the directory and surface you to buyers in a neutral listing. It does not buy a recommendation, because we do not give one to anyone.
+                <strong className="text-black">What this means for agencies:</strong> the paid tier exists to fund the directory and surface you to buyers in a neutral listing. It does not buy a recommendation, because we do not give one to anyone.
               </p>
             </div>
           </div>
 
           {/* Form */}
           <div className="mb-8">
-            <h2 className="text-3xl font-heading font-bold text-ink mb-2">
+            <h2 className="text-3xl font-heading font-bold text-black mb-2">
               Submit your details
             </h2>
-            <p className="text-neutral-600 text-sm mb-6">
-              Fill out the form below and we will follow up with next steps. Or use our <Link href="/contact" className="text-ink underline hover:text-accent">contact form</Link> directly.
+            <p className="text-black text-sm mb-6">
+              Fill out the form below and we will follow up with next steps. Or use our <Link href="/contact" className="text-black underline hover:decoration-2">contact form</Link> directly.
             </p>
           </div>
 
@@ -256,7 +256,7 @@ export default function SubmitAgencyPage() {
               <div className="space-y-6">
                 {/* Agency Name */}
                 <div>
-                  <label htmlFor="agencyName" className="block text-xs font-bold text-neutral-800 mb-2">
+                  <label htmlFor="agencyName" className="block text-xs font-bold text-black mb-2">
                     Agency Name *
                   </label>
                   <input
@@ -266,13 +266,13 @@ export default function SubmitAgencyPage() {
                     value={agencyName}
                     onChange={(e) => setAgencyName(e.target.value)}
                     placeholder="Enter agency name"
-                    className="w-full px-4 py-3 border border-line focus:border-ink outline-none bg-white text-ink placeholder-neutral-400 rounded-md"
+                    className="w-full px-4 py-3 border border-line focus:border-ink outline-none bg-white text-black placeholder-black rounded-md"
                   />
                 </div>
 
                 {/* Website URL */}
                 <div>
-                  <label htmlFor="websiteUrl" className="block text-xs font-bold text-neutral-800 mb-2">
+                  <label htmlFor="websiteUrl" className="block text-xs font-bold text-black mb-2">
                     Website URL *
                   </label>
                   <input
@@ -282,13 +282,13 @@ export default function SubmitAgencyPage() {
                     value={websiteUrl}
                     onChange={(e) => setWebsiteUrl(e.target.value)}
                     placeholder="https://youragency.com"
-                    className="w-full px-4 py-3 border border-line focus:border-ink outline-none bg-white text-ink placeholder-neutral-400 rounded-md"
+                    className="w-full px-4 py-3 border border-line focus:border-ink outline-none bg-white text-black placeholder-black rounded-md"
                   />
                 </div>
 
                 {/* Contact Email */}
                 <div>
-                  <label htmlFor="contactEmail" className="block text-xs font-bold text-neutral-800 mb-2">
+                  <label htmlFor="contactEmail" className="block text-xs font-bold text-black mb-2">
                     Contact Email *
                   </label>
                   <input
@@ -298,13 +298,13 @@ export default function SubmitAgencyPage() {
                     value={contactEmail}
                     onChange={(e) => setContactEmail(e.target.value)}
                     placeholder="contact@youragency.com"
-                    className="w-full px-4 py-3 border border-line focus:border-ink outline-none bg-white text-ink placeholder-neutral-400 rounded-md"
+                    className="w-full px-4 py-3 border border-line focus:border-ink outline-none bg-white text-black placeholder-black rounded-md"
                   />
                 </div>
 
                 {/* Location */}
                 <div>
-                  <label htmlFor="location" className="block text-xs font-bold text-neutral-800 mb-2">
+                  <label htmlFor="location" className="block text-xs font-bold text-black mb-2">
                     Location / Region
                   </label>
                   <input
@@ -313,7 +313,7 @@ export default function SubmitAgencyPage() {
                     value={location}
                     onChange={(e) => setLocation(e.target.value)}
                     placeholder="e.g., United States, Europe, UK"
-                    className="w-full px-4 py-3 border border-line focus:border-ink outline-none bg-white text-ink placeholder-neutral-400 rounded-md"
+                    className="w-full px-4 py-3 border border-line focus:border-ink outline-none bg-white text-black placeholder-black rounded-md"
                   />
                 </div>
               </div>
@@ -324,7 +324,7 @@ export default function SubmitAgencyPage() {
               <h3 className="text-xl font-heading font-bold mb-8">
                 Services offered
               </h3>
-              <p className="text-neutral-600 text-xs mb-6">
+              <p className="text-black text-xs mb-6">
                 Select all that apply
               </p>
               <div className="grid sm:grid-cols-2 gap-4">
@@ -341,7 +341,7 @@ export default function SubmitAgencyPage() {
  } rounded-md`}
                     >
                       {selectedServices.includes(service) && (
-                        <span className="text-ink font-heading font-bold text-sm">&#10003;</span>
+                        <span className="text-black font-heading font-bold text-sm">&#10003;</span>
                       )}
                     </div>
                     <input
@@ -350,7 +350,7 @@ export default function SubmitAgencyPage() {
                       onChange={() => handleServiceToggle(service)}
                       className="sr-only"
                     />
-                    <span className="text-sm text-neutral-800 group-hover:text-accent transition-colors">
+                    <span className="text-sm text-black group-hover:underline transition-colors">
                       {service}
                     </span>
                   </label>
@@ -365,7 +365,7 @@ export default function SubmitAgencyPage() {
               </h3>
 
               <div>
-                <label htmlFor="description" className="block text-xs font-bold text-neutral-800 mb-2">
+                <label htmlFor="description" className="block text-xs font-bold text-black mb-2">
                   Brief Description
                 </label>
                 <textarea
@@ -374,7 +374,7 @@ export default function SubmitAgencyPage() {
                   value={description}
                   onChange={(e) => setDescription(e.target.value)}
                   placeholder="Tell us about your agency, specializations, notable clients, and what sets you apart in the cybersecurity marketing space. Let us know if you are interested in the Featured tier."
-                  className="w-full px-4 py-3 border border-line focus:border-ink outline-none bg-white text-ink placeholder-neutral-400 resize-vertical rounded-md"
+                  className="w-full px-4 py-3 border border-line focus:border-ink outline-none bg-white text-black placeholder-black resize-vertical rounded-md"
                 />
               </div>
             </div>
@@ -382,15 +382,15 @@ export default function SubmitAgencyPage() {
             {/* Status Messages */}
             {submitStatus === 'success' && (
               <div className="bg-green-50 border border-green-300 p-6 mb-12 text-center">
-                <p className="text-green-700 font-heading font-bold text-lg mb-2">Submission received</p>
-                <p className="text-green-700 text-sm">Thanks. We will be in touch within 5 business days with next steps and an invoice link.</p>
+                <p className="text-black font-heading font-bold text-lg mb-2">Submission received</p>
+                <p className="text-black text-sm">Thanks. We will be in touch within 5 business days with next steps and an invoice link.</p>
               </div>
             )}
 
             {submitStatus === 'error' && (
               <div className="bg-red-50 border border-red-300 p-6 mb-12 text-center">
-                <p className="text-red-600 font-heading font-bold text-lg mb-2">Submission failed</p>
-                <p className="text-red-700 text-sm">{errorMessage}</p>
+                <p className="text-black font-heading font-bold text-lg mb-2">Submission failed</p>
+                <p className="text-black text-sm">{errorMessage}</p>
               </div>
             )}
 
@@ -408,38 +408,38 @@ export default function SubmitAgencyPage() {
 
           {/* FAQ */}
           <div className="bg-panel border border-line p-10 mt-12 rounded-md">
-            <h2 className="text-2xl font-heading font-bold text-ink mb-6">
+            <h2 className="text-2xl font-heading font-bold text-black mb-6">
               Frequently asked questions
             </h2>
             <div className="space-y-6">
               <div>
-                <h3 className="text-lg font-heading font-bold text-ink mb-2">How long does the review take?</h3>
-                <p className="text-neutral-800 leading-relaxed">
+                <h3 className="text-lg font-heading font-bold text-black mb-2">How long does the review take?</h3>
+                <p className="text-black leading-relaxed">
                   Five to seven business days. We verify the agency is real, check for documented cybersecurity work, and confirm the website and social profiles match.
                 </p>
               </div>
               <div>
-                <h3 className="text-lg font-heading font-bold text-ink mb-2">What if my agency is rejected?</h3>
-                <p className="text-neutral-800 leading-relaxed">
+                <h3 className="text-lg font-heading font-bold text-black mb-2">What if my agency is rejected?</h3>
+                <p className="text-black leading-relaxed">
                   Full refund within 30 days, no questions asked. We may decline submissions that lack demonstrable cybersecurity experience or have unresolvable trust issues. We let you know why.
                 </p>
               </div>
               <div>
-                <h3 className="text-lg font-heading font-bold text-ink mb-2">Can I buy a recommendation or a top ranking?</h3>
-                <p className="text-neutral-800 leading-relaxed">
+                <h3 className="text-lg font-heading font-bold text-black mb-2">Can I buy a recommendation or a top ranking?</h3>
+                <p className="text-black leading-relaxed">
                   No, and you cannot earn one either, because we do not rank or recommend agencies. There is no Best for SEO designation, no &quot;Top Pick&quot; label, and no editor&apos;s badge for sale or for award. The Featured tier buys a labelled, boosted placement, never a recommendation. That is the only way the directory stays useful to buyers.
                 </p>
               </div>
               <div>
-                <h3 className="text-lg font-heading font-bold text-ink mb-2">Are existing listings paid?</h3>
-                <p className="text-neutral-800 leading-relaxed">
+                <h3 className="text-lg font-heading font-bold text-black mb-2">Are existing listings paid?</h3>
+                <p className="text-black leading-relaxed">
                   No. The {agencyCount} agencies currently in the directory are editorial, researched and added by us at no charge. New submissions follow the Featured tier.
                 </p>
               </div>
               <div>
-                <h3 className="text-lg font-heading font-bold text-ink mb-2">Do you offer custom packages or sponsorship?</h3>
-                <p className="text-neutral-800 leading-relaxed">
-                  Yes, for a clearly disclosed sponsor slot on a category page or content partnerships. Sponsorship is labelled advertising and does not change how any agency is listed or compared, because we do not rank or recommend agencies. <Link href="/contact?reason=sponsorship" className="text-ink underline hover:text-accent">Contact us</Link> to discuss.
+                <h3 className="text-lg font-heading font-bold text-black mb-2">Do you offer custom packages or sponsorship?</h3>
+                <p className="text-black leading-relaxed">
+                  Yes, for a clearly disclosed sponsor slot on a category page or content partnerships. Sponsorship is labelled advertising and does not change how any agency is listed or compared, because we do not rank or recommend agencies. <Link href="/contact?reason=sponsorship" className="text-black underline hover:decoration-2">Contact us</Link> to discuss.
                 </p>
               </div>
             </div>

@@ -73,7 +73,7 @@ export default function AgencyFeaturedProfile({ agency }: { agency: Agency }) {
   }
 
   const sectionHeading = (text: string) => (
-    <h3 className="text-sm font-heading font-bold text-ink mb-3">{text}</h3>
+    <h3 className="text-sm font-heading font-bold text-black mb-3">{text}</h3>
   );
 
   const tagRow = (label: string, items: string[]) => (
@@ -81,7 +81,7 @@ export default function AgencyFeaturedProfile({ agency }: { agency: Agency }) {
       {sectionHeading(label)}
       <div className="flex flex-wrap gap-2">
         {items.map((s) => (
-          <span key={s} className="bg-white border border-line text-ink px-2 py-1 text-xs font-bold rounded-md">{s}</span>
+          <span key={s} className="bg-white border border-line text-black px-2 py-1 text-xs font-bold rounded-md">{s}</span>
         ))}
       </div>
     </div>
@@ -92,7 +92,7 @@ export default function AgencyFeaturedProfile({ agency }: { agency: Agency }) {
       <Link href={agency.website} target="_blank" rel={externalRel(agency.website)} className="block text-center bg-accent text-white px-3 py-3 font-heading font-bold hover:bg-accent-dark transition-colors text-xs sm:text-sm rounded-sm">
         Visit website
       </Link>
-      <Link href={`/agency/${agency.id}`} className="block text-center bg-white text-ink border border-ink hover:bg-ink hover:text-white px-3 py-3 font-heading font-bold transition-colors text-xs sm:text-sm rounded-sm">
+      <Link href={`/agency/${agency.id}`} className="block text-center bg-white text-black border border-ink hover:bg-ink hover:underline px-3 py-3 font-heading font-bold transition-colors text-xs sm:text-sm rounded-sm">
         View profile
       </Link>
     </div>
@@ -101,7 +101,7 @@ export default function AgencyFeaturedProfile({ agency }: { agency: Agency }) {
   return (
     <div className="bg-panel border border-accent p-4 sm:p-6 rounded-md">
       <div className="mb-4">
-        <span className="text-xs text-ink">
+        <span className="text-xs text-black">
           Our Featured Cybersecurity Marketing Agency
         </span>
       </div>
@@ -112,8 +112,8 @@ export default function AgencyFeaturedProfile({ agency }: { agency: Agency }) {
           <Image src={logoUrl} alt={`${agency.name} logo`} width={56} height={56} className="bg-white rounded-sm flex-shrink-0" unoptimized />
         )}
         <div className="flex-1 min-w-0">
-          <h2 className="text-2xl sm:text-3xl font-heading font-bold text-ink mb-1">{agency.name}</h2>
-          <p className="text-ink text-sm">{agency.shortDescription}</p>
+          <h2 className="text-2xl sm:text-3xl font-heading font-bold text-black mb-1">{agency.name}</h2>
+          <p className="text-black text-sm">{agency.shortDescription}</p>
         </div>
       </div>
 
@@ -121,8 +121,8 @@ export default function AgencyFeaturedProfile({ agency }: { agency: Agency }) {
         <div className="grid grid-cols-2 sm:grid-cols-4 gap-2 my-5">
           {facts.map(([label, val]) => (
             <div key={label} className="border border-line p-2">
-              <div className="text-xs text-ink">{label}</div>
-              <div className="text-sm text-ink font-bold">{val}</div>
+              <div className="text-xs text-black">{label}</div>
+              <div className="text-sm text-black font-bold">{val}</div>
             </div>
           ))}
         </div>
@@ -131,7 +131,7 @@ export default function AgencyFeaturedProfile({ agency }: { agency: Agency }) {
       {ctaRow}
 
       <div className="mt-6 border-t border-line pt-6 space-y-6">
-        {agency.description && <p className="text-ink text-sm leading-relaxed">{agency.description}</p>}
+        {agency.description && <p className="text-black text-sm leading-relaxed">{agency.description}</p>}
 
         {/* Trusted by */}
         {clients.length > 0 && (
@@ -139,7 +139,7 @@ export default function AgencyFeaturedProfile({ agency }: { agency: Agency }) {
             {sectionHeading(`${agency.name} has documented client work with`)}
             <div className="flex flex-wrap gap-2">
               {clients.map((c) => (
-                <span key={c} className="bg-white border border-line text-ink px-3 py-1.5 text-sm font-bold rounded-md">{c}</span>
+                <span key={c} className="bg-white border border-line text-black px-3 py-1.5 text-sm font-bold rounded-md">{c}</span>
               ))}
             </div>
           </div>
@@ -150,19 +150,19 @@ export default function AgencyFeaturedProfile({ agency }: { agency: Agency }) {
           <div>
             {sectionHeading(`Client reviews`)}
             {(agency.clutchUrl || agency.designRushUrl || agency.g2Url || agency.reviewsPageUrl) && (
-              <p className="text-ink text-sm mb-3">
+              <p className="text-black text-sm mb-3">
                 Verified reviews on{' '}
                 {[
-                  agency.clutchUrl && <a key="c" href={agency.clutchUrl} target="_blank" rel={externalRel(agency.clutchUrl)} className="text-ink underline hover:text-accent">Clutch</a>,
-                  agency.designRushUrl && <a key="d" href={agency.designRushUrl} target="_blank" rel={externalRel(agency.designRushUrl)} className="text-ink underline hover:text-accent">DesignRush</a>,
-                  agency.g2Url && <a key="g" href={agency.g2Url} target="_blank" rel={externalRel(agency.g2Url)} className="text-ink underline hover:text-accent">G2</a>,
+                  agency.clutchUrl && <a key="c" href={agency.clutchUrl} target="_blank" rel={externalRel(agency.clutchUrl)} className="text-black underline hover:decoration-2">Clutch</a>,
+                  agency.designRushUrl && <a key="d" href={agency.designRushUrl} target="_blank" rel={externalRel(agency.designRushUrl)} className="text-black underline hover:decoration-2">DesignRush</a>,
+                  agency.g2Url && <a key="g" href={agency.g2Url} target="_blank" rel={externalRel(agency.g2Url)} className="text-black underline hover:decoration-2">G2</a>,
                 ].filter(Boolean).map((el, i, arr) => (
                   <span key={i}>{i > 0 && ' · '}{el}</span>
                 ))}.
                 {agency.reviewsPageUrl && (
                   <>
                     {' '}See the full collection on{' '}
-                    <a href={agency.reviewsPageUrl} target="_blank" rel={externalRel(agency.reviewsPageUrl)} className="text-ink underline hover:text-accent">{agency.name}&apos;s own reviews page</a>.
+                    <a href={agency.reviewsPageUrl} target="_blank" rel={externalRel(agency.reviewsPageUrl)} className="text-black underline hover:decoration-2">{agency.name}&apos;s own reviews page</a>.
                   </>
                 )}
               </p>
@@ -170,8 +170,8 @@ export default function AgencyFeaturedProfile({ agency }: { agency: Agency }) {
             <div className="space-y-2">
               {reviews.map((r, i) => (
                 <figure key={i} className="bg-white border-l-4 border-line p-3 rounded-md">
-                  <blockquote className="text-ink text-sm leading-relaxed">&ldquo;{r.quote}&rdquo;</blockquote>
-                  <figcaption className="text-ink text-xs mt-2">
+                  <blockquote className="text-black text-sm leading-relaxed">&ldquo;{r.quote}&rdquo;</blockquote>
+                  <figcaption className="text-black text-xs mt-2">
                     {r.role}{r.company ? `, ${r.company}` : ''}{r.source ? ` · via ${r.source}` : ''}
                   </figcaption>
                 </figure>
@@ -186,8 +186,8 @@ export default function AgencyFeaturedProfile({ agency }: { agency: Agency }) {
             {sectionHeading(`Why buyers shortlist ${agency.name}`)}
             <ul className="space-y-2">
               {(agency.pros || []).map((p) => (
-                <li key={p} className="text-ink text-sm flex gap-2">
-                  <span className="flex-shrink-0 text-accent" aria-hidden="true">&#8226;</span>
+                <li key={p} className="text-black text-sm flex gap-2">
+                  <span className="flex-shrink-0 text-black" aria-hidden="true">&#8226;</span>
                   <span>{p}</span>
                 </li>
               ))}
@@ -199,12 +199,12 @@ export default function AgencyFeaturedProfile({ agency }: { agency: Agency }) {
         {serviceGaps.length > 0 && (
           <div className="bg-white border border-line p-4 rounded-md">
             {sectionHeading(`${agency.name} might not be the best fit if`)}
-            <p className="text-ink text-sm leading-relaxed">
+            <p className="text-black text-sm leading-relaxed">
               Your primary need is a channel this agency does not list:{' '}
               {serviceGaps.map(([name, slug], i) => (
                 <span key={slug}>
                   {i > 0 && (i === serviceGaps.length - 1 ? ' or ' : ', ')}
-                  <Link href={`/best-for/${slug}`} className="text-ink underline hover:text-accent">{name}</Link>
+                  <Link href={`/best-for/${slug}`} className="text-black underline hover:decoration-2">{name}</Link>
                 </span>
               ))}
               . Other agencies in the directory focus there - compare those listings for your channel.
@@ -223,9 +223,9 @@ export default function AgencyFeaturedProfile({ agency }: { agency: Agency }) {
             <div className="space-y-2">
               {agency.caseStudies.map((c, i) => (
                 <div key={i} className="bg-white border-l-4 border-line p-3 rounded-md">
-                  <div className="text-ink font-bold text-sm">{c.client}</div>
-                  {c.results && <div className="text-ink text-xs mt-1">{c.results}</div>}
-                  {c.description && <div className="text-ink text-xs mt-1">{c.description}</div>}
+                  <div className="text-black font-bold text-sm">{c.client}</div>
+                  {c.results && <div className="text-black text-xs mt-1">{c.results}</div>}
+                  {c.description && <div className="text-black text-xs mt-1">{c.description}</div>}
                 </div>
               ))}
             </div>
@@ -238,7 +238,7 @@ export default function AgencyFeaturedProfile({ agency }: { agency: Agency }) {
             {sectionHeading('Recognition')}
             <ul className="space-y-1">
               {agency.awards.map((a, i) => (
-                <li key={i} className="text-ink text-sm">{a.name} ({a.year}){a.status && a.status !== 'won' ? `, ${a.status}` : ''}</li>
+                <li key={i} className="text-black text-sm">{a.name} ({a.year}){a.status && a.status !== 'won' ? `, ${a.status}` : ''}</li>
               ))}
             </ul>
           </div>
@@ -251,12 +251,12 @@ export default function AgencyFeaturedProfile({ agency }: { agency: Agency }) {
             <div className="space-y-2">
               {faqs.map(([q, a]) => (
                 <details key={q} className="bg-white border border-line group rounded-md">
-                  <summary className="cursor-pointer list-none p-3 text-ink font-bold text-sm flex justify-between items-center [&::-webkit-details-marker]:hidden">
+                  <summary className="cursor-pointer list-none p-3 text-black font-bold text-sm flex justify-between items-center [&::-webkit-details-marker]:hidden">
                     <span>{q}</span>
-                    <span className="text-ink group-open:hidden">▼</span>
-                    <span className="text-ink hidden group-open:inline">▲</span>
+                    <span className="text-black group-open:hidden">▼</span>
+                    <span className="text-black hidden group-open:inline">▲</span>
                   </summary>
-                  <p className="px-3 pb-3 text-ink text-sm leading-relaxed">{a}</p>
+                  <p className="px-3 pb-3 text-black text-sm leading-relaxed">{a}</p>
                 </details>
               ))}
             </div>
@@ -266,23 +266,23 @@ export default function AgencyFeaturedProfile({ agency }: { agency: Agency }) {
         {/* Why featured */}
         <div>
           {sectionHeading(`Why ${agency.name} is our Featured Cybersecurity Marketing Agency`)}
-          <p className="text-ink text-sm leading-relaxed">
+          <p className="text-black text-sm leading-relaxed">
             {agency.name} holds the featured placement with a listing that stands on documented work
             {clients.length > 0 ? `: ${(agency.caseStudies || []).length} published case studies with named clients including ${clients.slice(0, 3).join(', ')}` : ''}
             {(agency.awards || []).length > 0 ? `, plus industry recognition (${(agency.awards || []).map((a) => `${a.name} ${a.year}`).join('; ')})` : ''}
             . Every claim above passed the same five-dimension assessment and quarterly re-verification we
             apply to the whole directory, and you can check it independently via the profile links below.{' '}
-            <Link href="/methodology#featured" className="text-ink underline hover:text-accent">How featured listings work</Link>.
+            <Link href="/methodology#featured" className="text-black underline hover:decoration-2">How featured listings work</Link>.
           </p>
         </div>
 
         {/* Seal */}
         <div className="border border-accent/40 p-4">
           <div className="flex items-center gap-2 mb-2">
-            <span className="text-ink text-xl">★</span>
-            <span className="text-sm font-heading font-bold text-ink">Verified Listing Seal</span>
+            <span className="text-black text-xl">★</span>
+            <span className="text-sm font-heading font-bold text-black">Verified Listing Seal</span>
           </div>
-          <p className="text-ink text-sm leading-relaxed">
+          <p className="text-black text-sm leading-relaxed">
             We believe partnering with an agency that publishes named, verifiable client results makes a
             real difference to how safely you can shortlist. This listing&apos;s data - services, clients,
             case studies, reviews, and awards - carries our verification seal and a last-verified date.
@@ -292,26 +292,26 @@ export default function AgencyFeaturedProfile({ agency }: { agency: Agency }) {
         {/* How to move forward */}
         <div>
           {sectionHeading('Our tips on how to move forward')}
-          <ol className="space-y-2 text-ink text-sm leading-relaxed list-none">
-            <li className="flex gap-2"><span className="text-ink font-heading font-bold flex-shrink-0">1.</span><span>Shortlist two or three agencies active in your primary channel and compare their documented results side by side.</span></li>
-            <li className="flex gap-2"><span className="text-ink font-heading font-bold flex-shrink-0">2.</span><span>Ask each for a case study at your company stage, with named clients and concrete metrics - not &quot;significant growth&quot;.</span></li>
-            <li className="flex gap-2"><span className="text-ink font-heading font-bold flex-shrink-0">3.</span><span>Verify independently on Clutch, G2, and LinkedIn before you sign. Every profile here links out for exactly that reason.</span></li>
+          <ol className="space-y-2 text-black text-sm leading-relaxed list-none">
+            <li className="flex gap-2"><span className="text-black font-heading font-bold flex-shrink-0">1.</span><span>Shortlist two or three agencies active in your primary channel and compare their documented results side by side.</span></li>
+            <li className="flex gap-2"><span className="text-black font-heading font-bold flex-shrink-0">2.</span><span>Ask each for a case study at your company stage, with named clients and concrete metrics - not &quot;significant growth&quot;.</span></li>
+            <li className="flex gap-2"><span className="text-black font-heading font-bold flex-shrink-0">3.</span><span>Verify independently on Clutch, G2, and LinkedIn before you sign. Every profile here links out for exactly that reason.</span></li>
           </ol>
         </div>
 
         {(agency.linkedinUrl || agency.clutchUrl || agency.designRushUrl) && (
           <div className="flex flex-wrap gap-4 text-xs">
-            {agency.linkedinUrl && <a href={agency.linkedinUrl} target="_blank" rel={externalRel(agency.linkedinUrl)} className="text-ink underline hover:text-accent">LinkedIn</a>}
-            {agency.clutchUrl && <a href={agency.clutchUrl} target="_blank" rel={externalRel(agency.clutchUrl)} className="text-ink underline hover:text-accent">Clutch profile</a>}
-            {agency.designRushUrl && <a href={agency.designRushUrl} target="_blank" rel={externalRel(agency.designRushUrl)} className="text-ink underline hover:text-accent">DesignRush profile</a>}
+            {agency.linkedinUrl && <a href={agency.linkedinUrl} target="_blank" rel={externalRel(agency.linkedinUrl)} className="text-black underline hover:decoration-2">LinkedIn</a>}
+            {agency.clutchUrl && <a href={agency.clutchUrl} target="_blank" rel={externalRel(agency.clutchUrl)} className="text-black underline hover:decoration-2">Clutch profile</a>}
+            {agency.designRushUrl && <a href={agency.designRushUrl} target="_blank" rel={externalRel(agency.designRushUrl)} className="text-black underline hover:decoration-2">DesignRush profile</a>}
           </div>
         )}
 
         {ctaRow}
 
-        <p className="text-ink text-[10px]">
+        <p className="text-black text-[10px]">
           Featured placements are part of our paid Featured listing tier.{' '}
-          <Link href="/methodology#featured" className="underline hover:text-accent">How listings work</Link>
+          <Link href="/methodology#featured" className="underline hover:decoration-2">How listings work</Link>
         </p>
       </div>
     </div>

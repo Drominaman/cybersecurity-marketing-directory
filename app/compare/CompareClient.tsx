@@ -63,10 +63,10 @@ export default function CompareClient({ agencies }: CompareClientProps) {
       <div className="bg-panel border border-line p-6 mb-10 rounded-md">
         <div className="flex flex-col sm:flex-row items-start sm:items-center justify-between gap-4 mb-4">
           <div>
-            <h2 className="text-xl font-heading font-bold text-ink">
+            <h2 className="text-xl font-heading font-bold text-black">
               Select agencies to compare
             </h2>
-            <p className="text-neutral-600 text-sm mt-1">
+            <p className="text-black text-sm mt-1">
               {selectedIds.length}/3 selected
             </p>
           </div>
@@ -74,7 +74,7 @@ export default function CompareClient({ agencies }: CompareClientProps) {
             {selectedIds.length > 0 && (
               <button
                 onClick={clearAll}
-                className="bg-white text-ink px-4 py-2 font-heading font-bold border border-line hover:border-accent hover:border-accent transition-all text-sm rounded-md"
+                className="bg-white text-black px-4 py-2 font-heading font-bold border border-line hover:border-accent transition-all text-sm rounded-md"
               >
                 Clear all
               </button>
@@ -99,7 +99,7 @@ export default function CompareClient({ agencies }: CompareClientProps) {
                 {agency.name}
                 <button
                   onClick={() => toggleAgency(agency.id)}
-                  className="hover:text-red-600 font-heading font-bold"
+                  className="hover:underline font-heading font-bold"
                   aria-label={`Remove ${agency.name}`}
                 >
                   X
@@ -140,14 +140,14 @@ export default function CompareClient({ agencies }: CompareClientProps) {
  } rounded-md`}
                     >
                       {isSelected && (
-                        <span className="text-ink font-heading font-bold text-xs">&#10003;</span>
+                        <span className="text-black font-heading font-bold text-xs">&#10003;</span>
                       )}
                     </span>
                     <div className="min-w-0">
-                      <div className="text-ink font-bold text-sm truncate">
+                      <div className="text-black font-bold text-sm truncate">
                         {agency.name}
                       </div>
-                      <div className="text-neutral-500 text-xs truncate">
+                      <div className="text-black text-xs truncate">
                         {agency.location}
                         {agency.rating ? ` | ${agency.rating}/5` : ''}
                       </div>
@@ -163,11 +163,11 @@ export default function CompareClient({ agencies }: CompareClientProps) {
       {/* Empty State */}
       {selectedAgencies.length === 0 && (
         <div className="bg-panel border border-line p-12 text-center rounded-md">
-          <div className="text-4xl text-ink mb-4"></div>
-          <h3 className="text-2xl font-heading font-bold text-ink mb-4">
+          <div className="text-4xl text-black mb-4"></div>
+          <h3 className="text-2xl font-heading font-bold text-black mb-4">
             No agencies selected
           </h3>
-          <p className="text-neutral-600 mb-6 max-w-md mx-auto">
+          <p className="text-black mb-6 max-w-md mx-auto">
             Select 2-3 agencies above to see a side-by-side comparison of their services,
             ratings, specialties, and more.
           </p>
@@ -188,7 +188,7 @@ export default function CompareClient({ agencies }: CompareClientProps) {
               {/* Header */}
               <thead className="bg-white border-b border-line rounded-md">
                 <tr>
-                  <th className="px-6 py-5 text-left text-sm font-heading font-bold text-ink sticky left-0 bg-white z-10 min-w-[140px]">
+                  <th className="px-6 py-5 text-left text-sm font-heading font-bold text-black sticky left-0 bg-white z-10 min-w-[140px]">
                     Attribute
                   </th>
                   {selectedAgencies.map((agency) => (
@@ -196,11 +196,11 @@ export default function CompareClient({ agencies }: CompareClientProps) {
                       key={agency.id}
                       className="px-6 py-5 text-center min-w-[220px]"
                     >
-                      <div className="font-heading font-bold text-ink text-lg">
+                      <div className="font-heading font-bold text-black text-lg">
                         {agency.name}
                       </div>
                       {agency.rating && (
-                        <div className="text-sm text-neutral-800 mt-1">
+                        <div className="text-sm text-black mt-1">
                           {agency.rating}/5
                         </div>
                       )}
@@ -212,13 +212,13 @@ export default function CompareClient({ agencies }: CompareClientProps) {
               <tbody className="divide-y divide-line">
                 {/* Location */}
                 <tr className="hover:border-accent transition-colors">
-                  <td className="px-6 py-4 text-sm font-bold text-ink sticky left-0 bg-panel rounded-md">
+                  <td className="px-6 py-4 text-sm font-bold text-black sticky left-0 bg-panel rounded-md">
                     Location
                   </td>
                   {selectedAgencies.map((agency) => (
                     <td
                       key={agency.id}
-                      className="px-6 py-4 text-sm text-neutral-800 text-center"
+                      className="px-6 py-4 text-sm text-black text-center"
                     >
                       {agency.location || '-'}
                     </td>
@@ -227,13 +227,13 @@ export default function CompareClient({ agencies }: CompareClientProps) {
 
                 {/* Min Budget */}
                 <tr className="hover:border-accent transition-colors">
-                  <td className="px-6 py-4 text-sm font-bold text-ink sticky left-0 bg-panel rounded-md">
+                  <td className="px-6 py-4 text-sm font-bold text-black sticky left-0 bg-panel rounded-md">
                     Min Budget
                   </td>
                   {selectedAgencies.map((agency) => (
                     <td
                       key={agency.id}
-                      className="px-6 py-4 text-sm text-neutral-800 text-center"
+                      className="px-6 py-4 text-sm text-black text-center"
                     >
                       {agency.minBudget || 'Contact for quote'}
                     </td>
@@ -242,13 +242,13 @@ export default function CompareClient({ agencies }: CompareClientProps) {
 
                 {/* Year Founded */}
                 <tr className="hover:border-accent transition-colors">
-                  <td className="px-6 py-4 text-sm font-bold text-ink sticky left-0 bg-panel rounded-md">
+                  <td className="px-6 py-4 text-sm font-bold text-black sticky left-0 bg-panel rounded-md">
                     Year Founded
                   </td>
                   {selectedAgencies.map((agency) => (
                     <td
                       key={agency.id}
-                      className="px-6 py-4 text-sm text-neutral-800 text-center"
+                      className="px-6 py-4 text-sm text-black text-center"
                     >
                       {agency.yearFounded || '-'}
                     </td>
@@ -257,13 +257,13 @@ export default function CompareClient({ agencies }: CompareClientProps) {
 
                 {/* Team Size */}
                 <tr className="hover:border-accent transition-colors">
-                  <td className="px-6 py-4 text-sm font-bold text-ink sticky left-0 bg-panel rounded-md">
+                  <td className="px-6 py-4 text-sm font-bold text-black sticky left-0 bg-panel rounded-md">
                     Team Size
                   </td>
                   {selectedAgencies.map((agency) => (
                     <td
                       key={agency.id}
-                      className="px-6 py-4 text-sm text-neutral-800 text-center"
+                      className="px-6 py-4 text-sm text-black text-center"
                     >
                       {agency.teamSize || '-'}
                     </td>
@@ -272,7 +272,7 @@ export default function CompareClient({ agencies }: CompareClientProps) {
 
                 {/* Editor Badges */}
                 <tr className="hover:border-accent transition-colors">
-                  <td className="px-6 py-4 text-sm font-bold text-ink sticky left-0 bg-panel rounded-md">
+                  <td className="px-6 py-4 text-sm font-bold text-black sticky left-0 bg-panel rounded-md">
                     Editor Badges
                   </td>
                   {selectedAgencies.map((agency) => {
@@ -294,7 +294,7 @@ export default function CompareClient({ agencies }: CompareClientProps) {
                             ))}
                           </div>
                         ) : (
-                          <span className="text-neutral-500">-</span>
+                          <span className="text-black">-</span>
                         )}
                       </td>
                     );
@@ -303,15 +303,15 @@ export default function CompareClient({ agencies }: CompareClientProps) {
 
                 {/* Services */}
                 <tr className="hover:border-accent transition-colors">
-                  <td className="px-6 py-4 text-sm font-bold text-ink sticky left-0 bg-panel rounded-md">
+                  <td className="px-6 py-4 text-sm font-bold text-black sticky left-0 bg-panel rounded-md">
                     Services
                   </td>
                   {selectedAgencies.map((agency) => (
-                    <td key={agency.id} className="px-6 py-4 text-sm text-neutral-800">
+                    <td key={agency.id} className="px-6 py-4 text-sm text-black">
                       <ul className="text-left space-y-1">
                         {agency.services.map((service) => (
                           <li key={service} className="flex items-start">
-                            <span className="text-ink mr-2">&#10003;</span>
+                            <span className="text-black mr-2">&#10003;</span>
                             {service}
                           </li>
                         ))}
@@ -322,7 +322,7 @@ export default function CompareClient({ agencies }: CompareClientProps) {
 
                 {/* Specialties */}
                 <tr className="hover:border-accent transition-colors">
-                  <td className="px-6 py-4 text-sm font-bold text-ink sticky left-0 bg-panel rounded-md">
+                  <td className="px-6 py-4 text-sm font-bold text-black sticky left-0 bg-panel rounded-md">
                     Specialties
                   </td>
                   {selectedAgencies.map((agency) => (
@@ -332,14 +332,14 @@ export default function CompareClient({ agencies }: CompareClientProps) {
                           {agency.specialties.map((specialty) => (
                             <span
                               key={specialty}
-                              className="bg-white border border-line text-neutral-800 px-2 py-1 text-xs font-bold rounded-md"
+                              className="bg-white border border-line text-black px-2 py-1 text-xs font-bold rounded-md"
                             >
                               {specialty}
                             </span>
                           ))}
                         </div>
                       ) : (
-                        <span className="text-neutral-500 text-center block">-</span>
+                        <span className="text-black text-center block">-</span>
                       )}
                     </td>
                   ))}
@@ -347,7 +347,7 @@ export default function CompareClient({ agencies }: CompareClientProps) {
 
                 {/* Website + View Profile */}
                 <tr className="bg-white">
-                  <td className="px-6 py-5 text-sm font-bold text-ink sticky left-0 bg-white">
+                  <td className="px-6 py-5 text-sm font-bold text-black sticky left-0 bg-white">
                     Links
                   </td>
                   {selectedAgencies.map((agency) => (
@@ -363,7 +363,7 @@ export default function CompareClient({ agencies }: CompareClientProps) {
                           href={agency.website}
                           target="_blank"
                           rel={externalRel(agency.website)}
-                          className="text-neutral-600 hover:text-accent text-xs underline transition-colors"
+                          className="text-black hover:decoration-2 text-xs underline transition-colors"
                         >
                           {agency.website.replace(/^https?:\/\//, '').replace(/\/$/, '')}
                         </Link>
@@ -380,7 +380,7 @@ export default function CompareClient({ agencies }: CompareClientProps) {
       {/* Helpful tips */}
       {selectedAgencies.length === 1 && (
         <div className="mt-6 bg-panel border border-line p-4 text-center rounded-md">
-          <p className="text-neutral-600 text-sm">
+          <p className="text-black text-sm">
             TIP: Select at least one more agency to see a side-by-side comparison.
           </p>
         </div>

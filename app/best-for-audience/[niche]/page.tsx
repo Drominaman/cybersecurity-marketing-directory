@@ -103,19 +103,19 @@ export default async function NichePage({ params }: { params: Promise<{ niche: s
         <header className="bg-band border-b border-line relative">
           <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-12 relative z-10">
             {/* Breadcrumbs */}
-            <nav className="text-sm text-neutral-600 mb-6">
-              <Link href="/" className="hover:text-accent">Home</Link>
-              <span className="text-neutral-500 mx-2">/</span>
-              <span className="text-ink">Best for {nicheData.name}</span>
+            <nav className="text-sm text-black mb-6">
+              <Link href="/" className="hover:underline">Home</Link>
+              <span className="text-black mx-2">/</span>
+              <span className="text-black">Best for {nicheData.name}</span>
             </nav>
 
-            <h1 className="text-4xl md:text-6xl font-heading font-bold text-ink mb-4">
+            <h1 className="text-4xl md:text-6xl font-heading font-bold text-black mb-4">
               Best for {nicheData.name}
             </h1>
-            <p className="text-neutral-800 text-xl mb-2">
+            <p className="text-black text-xl mb-2">
               {sortedAgencies.length} cybersecurity marketing {sortedAgencies.length === 1 ? 'Agency' : 'Agencies'}
             </p>
-            <p className="text-neutral-800 text-lg max-w-3xl">
+            <p className="text-black text-lg max-w-3xl">
               {nicheData.description}
             </p>
           </div>
@@ -137,10 +137,10 @@ export default async function NichePage({ params }: { params: Promise<{ niche: s
                 <div className="flex items-start gap-4 mb-6">
                   <div className="text-5xl">&#11088;</div>
                   <div>
-                    <h2 className="text-3xl font-heading font-bold text-ink mb-2">
+                    <h2 className="text-3xl font-heading font-bold text-black mb-2">
                       Top recommendation for {nicheData.name}
                     </h2>
-                    <p className="text-neutral-800 text-lg">
+                    <p className="text-black text-lg">
                       Expert pick: highest rated
                     </p>
                   </div>
@@ -149,27 +149,27 @@ export default async function NichePage({ params }: { params: Promise<{ niche: s
                 <div className="bg-white border border-line p-8 rounded-md">
                   <div className="flex items-start justify-between mb-6">
                     <div>
-                      <h3 className="text-4xl font-heading font-bold text-ink mb-2">
+                      <h3 className="text-4xl font-heading font-bold text-black mb-2">
                         {topAgency.name}
                       </h3>
                       {topAgency.rating && (
-                        <div className="text-neutral-800 font-bold text-2xl">
+                        <div className="text-black font-bold text-2xl">
                           {topAgency.rating} expert score
                         </div>
                       )}
                     </div>
                   </div>
 
-                  <p className="text-ink text-lg mb-6 leading-relaxed">
+                  <p className="text-black text-lg mb-6 leading-relaxed">
                     {topAgency.shortDescription}
                   </p>
 
                   {topAgency.editorBadges && topAgency.editorBadges.length > 0 && (
                     <div className="mb-6">
-                      <div className="text-neutral-600 font-bold mb-3">Achievements:</div>
+                      <div className="text-black font-bold mb-3">Achievements:</div>
                       <div className="flex flex-wrap gap-2">
                         {topAgency.editorBadges.map(badge => (
-                          <span key={badge} className="bg-white border border-line px-4 py-2 text-neutral-800 font-bold text-sm rounded-md">
+                          <span key={badge} className="bg-white border border-line px-4 py-2 text-black font-bold text-sm rounded-md">
                             {badge}
                           </span>
                         ))}
@@ -188,7 +188,7 @@ export default async function NichePage({ params }: { params: Promise<{ niche: s
                       href={topAgency.website}
                       target="_blank"
                       rel={externalRel(topAgency.website)}
-                      className="bg-white text-ink border border-ink hover:bg-ink hover:text-white px-8 py-4 font-heading font-bold transition-all inline-flex items-center gap-2 hover:shadow-md rounded-sm"
+                      className="bg-white text-black border border-ink hover:bg-ink hover:underline px-8 py-4 font-heading font-bold transition-all inline-flex items-center gap-2 hover:shadow-md rounded-sm"
                     >
                       Visit website
                     </Link>
@@ -200,7 +200,7 @@ export default async function NichePage({ params }: { params: Promise<{ niche: s
 
           {/* All Agencies Grid */}
           <div className="bg-panel border border-line p-10 mb-12 rounded-md">
-            <h2 className="text-3xl font-heading font-bold text-ink mb-8">
+            <h2 className="text-3xl font-heading font-bold text-black mb-8">
               All {nicheData.name} agencies ({sortedAgencies.length})
             </h2>
 
@@ -218,24 +218,24 @@ export default async function NichePage({ params }: { params: Promise<{ niche: s
                     )}
 
                     <div className="flex items-start justify-between mb-4">
-                      <h3 className="text-2xl font-heading font-bold text-ink group-hover:text-accent transition-colors">
+                      <h3 className="text-2xl font-heading font-bold text-black group-hover:underline transition-colors">
                         {agency.name}
                       </h3>
                       {agency.rating && (
                         <div className="bg-white border border-line px-3 py-1 rounded-md">
-                          <span className="text-neutral-800 font-heading font-bold">{agency.rating} </span>
+                          <span className="text-black font-heading font-bold">{agency.rating} </span>
                         </div>
                       )}
                     </div>
 
-                    <p className="text-neutral-800 mb-6 leading-relaxed">
+                    <p className="text-black mb-6 leading-relaxed">
                       {agency.shortDescription}
                     </p>
 
                     {agency.editorBadges && agency.editorBadges.length > 0 && (
                       <div className="mb-4 flex flex-wrap gap-2">
                         {agency.editorBadges.map(badge => (
-                          <span key={badge} className="bg-white border border-line px-2 py-1 text-neutral-800 font-bold text-xs rounded-md">
+                          <span key={badge} className="bg-white border border-line px-2 py-1 text-black font-bold text-xs rounded-md">
                             {badge}
                           </span>
                         ))}
@@ -243,10 +243,10 @@ export default async function NichePage({ params }: { params: Promise<{ niche: s
                     )}
 
                     <div className="mb-6">
-                      <div className="text-neutral-600 text-xs font-bold mb-2">Location:</div>
-                      <div className="text-ink">{agency.location}</div>
+                      <div className="text-black text-xs font-bold mb-2">Location:</div>
+                      <div className="text-black">{agency.location}</div>
                       {agency.geography && (
-                        <div className="text-neutral-600 text-sm mt-1">&#9670; {agency.geography}</div>
+                        <div className="text-black text-sm mt-1">&#9670; {agency.geography}</div>
                       )}
                     </div>
 
@@ -261,7 +261,7 @@ export default async function NichePage({ params }: { params: Promise<{ niche: s
                         href={agency.website}
                         target="_blank"
                         rel={externalRel(agency.website)}
-                        className="bg-white text-ink border border-ink hover:bg-ink hover:text-white px-6 py-3 font-heading font-bold transition-all text-center text-sm rounded-sm"
+                        className="bg-white text-black border border-ink hover:bg-ink hover:underline px-6 py-3 font-heading font-bold transition-all text-center text-sm rounded-sm"
                       >
                         Website
                       </Link>
@@ -271,7 +271,7 @@ export default async function NichePage({ params }: { params: Promise<{ niche: s
               </div>
             ) : (
               <div className="text-center py-16">
-                <p className="text-neutral-600 text-xl mb-6">
+                <p className="text-black text-xl mb-6">
                   No agencies found for {nicheData.name}
                 </p>
                 <Link
@@ -286,37 +286,37 @@ export default async function NichePage({ params }: { params: Promise<{ niche: s
 
           {/* About Section - Why This Niche Needs Specialized Marketing */}
           <div className="bg-panel border border-line p-10 mb-12 rounded-md">
-            <h2 className="text-3xl font-heading font-bold text-ink mb-6">
+            <h2 className="text-3xl font-heading font-bold text-black mb-6">
               Why {nicheData.name} need specialised marketing
             </h2>
-            <div className="grid md:grid-cols-2 gap-8 text-ink">
+            <div className="grid md:grid-cols-2 gap-8 text-black">
               <div>
-                <h3 className="text-xl font-bold text-ink mb-3">Audience understanding</h3>
-                <p className="text-neutral-800 leading-relaxed">
+                <h3 className="text-xl font-bold text-black mb-3">Audience understanding</h3>
+                <p className="text-black leading-relaxed">
                   {nicheData.name} have unique buyer personas, sales cycles, and competitive dynamics.
                   A marketing agency that understands these nuances can craft messaging that resonates
                   with the right decision-makers and drives qualified pipeline.
                 </p>
               </div>
               <div>
-                <h3 className="text-xl font-bold text-ink mb-3">Market positioning</h3>
-                <p className="text-neutral-800 leading-relaxed">
+                <h3 className="text-xl font-bold text-black mb-3">Market positioning</h3>
+                <p className="text-black leading-relaxed">
                   Standing out in the crowded cybersecurity market requires precise positioning.
                   Agencies experienced with {nicheData.name.toLowerCase()} know how to differentiate
                   your offering and communicate value to your specific target audience.
                 </p>
               </div>
               <div>
-                <h3 className="text-xl font-bold text-ink mb-3">Go-to-market strategy</h3>
-                <p className="text-neutral-800 leading-relaxed">
+                <h3 className="text-xl font-bold text-black mb-3">Go-to-market strategy</h3>
+                <p className="text-black leading-relaxed">
                   From product launches to demand generation campaigns, {nicheData.name.toLowerCase()} require
                   marketing strategies tailored to their stage, budget, and growth objectives.
                   Specialized agencies bring playbooks proven in this segment.
                 </p>
               </div>
               <div>
-                <h3 className="text-xl font-bold text-ink mb-3">Industry credibility</h3>
-                <p className="text-neutral-800 leading-relaxed">
+                <h3 className="text-xl font-bold text-black mb-3">Industry credibility</h3>
+                <p className="text-black leading-relaxed">
                   Building trust in cybersecurity requires deep technical knowledge and industry relationships.
                   Agencies that have worked with {nicheData.name.toLowerCase()} can leverage existing
                   credibility and connections to accelerate your growth.
@@ -327,10 +327,10 @@ export default async function NichePage({ params }: { params: Promise<{ niche: s
 
           {/* CTA Section */}
           <div className="bg-band border border-line p-10 text-center rounded-md">
-            <h2 className="text-3xl font-heading font-bold text-ink mb-4">
+            <h2 className="text-3xl font-heading font-bold text-black mb-4">
               Explore more agencies
             </h2>
-            <p className="text-ink text-lg mb-8 max-w-2xl mx-auto">
+            <p className="text-black text-lg mb-8 max-w-2xl mx-auto">
               Browse the full directory to compare all cybersecurity marketing agencies
             </p>
             <Link

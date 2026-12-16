@@ -80,7 +80,7 @@ export default function ContactForm() {
       <div className="bg-panel border border-line p-10 mb-8 rounded-md">
         <div className="space-y-6">
           <div>
-            <label htmlFor="name" className="block text-xs font-bold text-neutral-800 mb-2">
+            <label htmlFor="name" className="block text-xs font-bold text-black mb-2">
               Name *
             </label>
             <input
@@ -90,12 +90,12 @@ export default function ContactForm() {
               value={name}
               onChange={(e) => setName(e.target.value)}
               placeholder="Your name"
-              className="w-full px-4 py-3 border border-line focus:border-ink outline-none bg-white text-ink placeholder-neutral-400 rounded-md"
+              className="w-full px-4 py-3 border border-line focus:border-ink outline-none bg-white text-black placeholder-black rounded-md"
             />
           </div>
 
           <div>
-            <label htmlFor="email" className="block text-xs font-bold text-neutral-800 mb-2">
+            <label htmlFor="email" className="block text-xs font-bold text-black mb-2">
               Email *
             </label>
             <input
@@ -105,12 +105,12 @@ export default function ContactForm() {
               value={email}
               onChange={(e) => setEmail(e.target.value)}
               placeholder="you@example.com"
-              className="w-full px-4 py-3 border border-line focus:border-ink outline-none bg-white text-ink placeholder-neutral-400 rounded-md"
+              className="w-full px-4 py-3 border border-line focus:border-ink outline-none bg-white text-black placeholder-black rounded-md"
             />
           </div>
 
           <div>
-            <label htmlFor="reason" className="block text-xs font-bold text-neutral-800 mb-2">
+            <label htmlFor="reason" className="block text-xs font-bold text-black mb-2">
               Reason for contact *
             </label>
             <select
@@ -118,7 +118,7 @@ export default function ContactForm() {
               required
               value={reason}
               onChange={(e) => setReason(e.target.value)}
-              className="w-full px-4 py-3 border border-line focus:border-ink outline-none bg-white text-ink rounded-md"
+              className="w-full px-4 py-3 border border-line focus:border-ink outline-none bg-white text-black rounded-md"
             >
               {REASONS.map(([value, label]) => (
                 <option key={value} value={value}>{label}</option>
@@ -127,7 +127,7 @@ export default function ContactForm() {
           </div>
 
           <div>
-            <label htmlFor="message" className="block text-xs font-bold text-neutral-800 mb-2">
+            <label htmlFor="message" className="block text-xs font-bold text-black mb-2">
               Message *
             </label>
             <textarea
@@ -137,7 +137,7 @@ export default function ContactForm() {
               value={message}
               onChange={(e) => setMessage(e.target.value)}
               placeholder="Tell us what you'd like to discuss."
-              className="w-full px-4 py-3 border border-line focus:border-ink outline-none bg-white text-ink placeholder-neutral-400 resize-vertical rounded-md"
+              className="w-full px-4 py-3 border border-line focus:border-ink outline-none bg-white text-black placeholder-black resize-vertical rounded-md"
             />
           </div>
         </div>
@@ -145,15 +145,15 @@ export default function ContactForm() {
 
       {submitStatus === 'success' && (
         <div className="bg-green-50 border border-green-300 p-6 mb-8 text-center">
-          <p className="text-green-700 font-heading font-bold text-lg mb-2">Message sent</p>
-          <p className="text-green-700 text-sm">Thanks. We will get back to you within a few business days.</p>
+          <p className="text-black font-heading font-bold text-lg mb-2">Message sent</p>
+          <p className="text-black text-sm">Thanks. We will get back to you within a few business days.</p>
         </div>
       )}
 
       {submitStatus === 'error' && (
         <div className="bg-red-50 border border-red-300 p-6 mb-8 text-center">
-          <p className="text-red-600 font-heading font-bold text-lg mb-2">Message failed</p>
-          <p className="text-red-700 text-sm">{errorMessage}</p>
+          <p className="text-black font-heading font-bold text-lg mb-2">Message failed</p>
+          <p className="text-black text-sm">{errorMessage}</p>
         </div>
       )}
 

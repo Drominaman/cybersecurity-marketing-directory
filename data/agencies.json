@@ -316,7 +316,8 @@
       "SenseOn",
       "Morphisec",
       "IronVest"
-    ]
+    ],
+    "logo": "/logos/content-visit.webp"
   },
   {
     "id": "ronin",
@@ -348,7 +349,8 @@
       "Strong understanding of brand positioning for security companies"
     ],
     "linkedinUrl": "https://www.linkedin.com/company/deployronin/",
-    "lastVerified": "2026-05-02"
+    "lastVerified": "2026-05-02",
+    "logo": "/logos/ronin.webp"
   },
   {
     "id": "cyberwhyze-whyze-labs",
@@ -382,7 +384,8 @@
     "lastVerified": "2026-05-02",
     "notableClients": [
       "SANS Institute"
-    ]
+    ],
+    "logo": "/logos/cyberwhyze-whyze-labs.webp"
   },
   {
     "id": "everclear-marketing",
@@ -415,7 +418,8 @@
     ],
     "linkedinUrl": "https://www.linkedin.com/company/everclearb2b",
     "clutchUrl": "https://clutch.co/profile/everclear-marketing",
-    "lastVerified": "2026-05-02"
+    "lastVerified": "2026-05-02",
+    "logo": "/logos/everclear-marketing.webp"
   },
   {
     "id": "envy-goenvy",
@@ -450,7 +454,8 @@
       "RevOps capability bridges the gap between marketing and sales"
     ],
     "linkedinUrl": "https://www.linkedin.com/company/goenvy/",
-    "lastVerified": "2026-05-02"
+    "lastVerified": "2026-05-02",
+    "logo": "/logos/envy-goenvy.webp"
   },
   {
     "id": "nola-marketing",
@@ -485,7 +490,8 @@
       "Research partnership with Ponemon Institute on how CISOs engage with cybersecurity marketing"
     ],
     "linkedinUrl": "https://www.linkedin.com/company/nola-marketing-llc",
-    "lastVerified": "2026-05-02"
+    "lastVerified": "2026-05-02",
+    "logo": "/logos/nola-marketing.webp"
   },
   {
     "id": "w2-communications",
@@ -520,7 +526,8 @@
       "Washington DC corridor location close to federal security buyers"
     ],
     "linkedinUrl": "https://www.linkedin.com/company/w2comm",
-    "lastVerified": "2026-06-11"
+    "lastVerified": "2026-06-11",
+    "logo": "/logos/w2-communications.webp"
   },
   {
     "id": "eskenzi-pr",
@@ -555,7 +562,8 @@
       "Marquee security clients including KnowBe4, Varonis, Huntress, and Cato Networks"
     ],
     "linkedinUrl": "https://www.linkedin.com/company/eskenzi-pr-and-marketing",
-    "lastVerified": "2026-06-11"
+    "lastVerified": "2026-06-11",
+    "logo": "/logos/eskenzi-pr.webp"
   },
   {
     "id": "10fold-communications",
@@ -590,7 +598,8 @@
       "Multi-office US presence across California, Texas, and Massachusetts"
     ],
     "linkedinUrl": "https://www.linkedin.com/company/10foldcomms",
-    "lastVerified": "2026-06-11"
+    "lastVerified": "2026-06-11",
+    "logo": "/logos/10fold-communications.webp"
   },
   {
     "id": "highwire",
@@ -627,7 +636,8 @@
       "Scale and media relationships of one of the largest independent US tech PR firms"
     ],
     "linkedinUrl": "https://www.linkedin.com/company/highwirepr",
-    "lastVerified": "2026-06-11"
+    "lastVerified": "2026-06-11",
+    "logo": "/logos/highwire.webp"
   },
   {
     "id": "touchdown-pr",
@@ -661,7 +671,8 @@
       "Ruder Finn backing adds global network resources to a specialist team"
     ],
     "linkedinUrl": "https://www.linkedin.com/company/touchdown-pr-ltd",
-    "lastVerified": "2026-06-11"
+    "lastVerified": "2026-06-11",
+    "logo": "/logos/touchdown-pr.webp"
   },
   {
     "id": "ccgroup",
@@ -698,7 +709,8 @@
       "Hoffman Agency network extends reach into North America and APAC"
     ],
     "linkedinUrl": "https://www.linkedin.com/company/cc-group",
-    "lastVerified": "2026-06-11"
+    "lastVerified": "2026-06-11",
+    "logo": "/logos/ccgroup.webp"
   },
   {
     "id": "obility",
@@ -740,7 +752,8 @@
     ],
     "linkedinUrl": "https://www.linkedin.com/company/obilityb2b",
     "clutchUrl": "https://clutch.co/profile/obility",
-    "lastVerified": "2026-08-30"
+    "lastVerified": "2026-08-30",
+    "logo": "/logos/obility.webp"
   },
   {
     "id": "the-rubicon-agency",
@@ -828,6 +841,7 @@
       "Outbound only: no content, SEO or PR"
     ],
     "linkedinUrl": "https://www.linkedin.com/company/devlo-connects-you-with-more-prospects",
-    "lastVerified": "2026-12-16"
+    "lastVerified": "2026-12-16",
+    "logo": "/logos/devlo.webp"
   }
 ]

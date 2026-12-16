@@ -45,3 +45,5 @@ next-env.d.ts
 
 # Original team photos: only the stylised portraits in public/team are published
 data/team-photos/
+# Logo candidates fetched from agency sites; only the chosen files go in public/logos
+data/logo-candidates/

@@ -86,12 +86,12 @@ function AgencySearchInner({ agencies, allServices }: AgencySearchProps) {
     <>
       {/* Search and Filter */}
       <div className="mb-12 bg-panel border border-line p-4 sm:p-6 md:p-8 rounded-md">
-        <h2 className="text-xl sm:text-2xl font-heading font-bold text-ink mb-6">
+        <h2 className="text-xl sm:text-2xl font-heading font-bold text-black mb-6">
           Search directory
         </h2>
         <div className="grid md:grid-cols-3 gap-4 sm:gap-6">
           <div>
-            <label htmlFor="search" className="block text-xs font-bold text-neutral-800 mb-2">
+            <label htmlFor="search" className="block text-xs font-bold text-black mb-2">
               Search database
             </label>
             <input
@@ -100,18 +100,18 @@ function AgencySearchInner({ agencies, allServices }: AgencySearchProps) {
               placeholder="Search agencies..."
               value={searchTerm}
               onChange={(e) => handleSearchChange(e.target.value)}
-              className="w-full px-4 py-3 border border-line focus:border-ink outline-none bg-white text-ink placeholder-neutral-400 rounded-md"
+              className="w-full px-4 py-3 border border-line focus:border-ink outline-none bg-white text-black placeholder-black rounded-md"
             />
           </div>
           <div>
-            <label htmlFor="service" className="block text-xs font-bold text-neutral-800 mb-2">
+            <label htmlFor="service" className="block text-xs font-bold text-black mb-2">
               Filter by service
             </label>
             <select
               id="service"
               value={selectedService}
               onChange={(e) => handleServiceChange(e.target.value)}
-              className="w-full px-4 py-3 border border-line focus:border-ink outline-none bg-white text-ink text-base rounded-md"
+              className="w-full px-4 py-3 border border-line focus:border-ink outline-none bg-white text-black text-base rounded-md"
             >
               <option value="">All services</option>
               {allServices.map(service => (
@@ -120,14 +120,14 @@ function AgencySearchInner({ agencies, allServices }: AgencySearchProps) {
             </select>
           </div>
           <div>
-            <label htmlFor="market" className="block text-xs font-bold text-neutral-800 mb-2">
+            <label htmlFor="market" className="block text-xs font-bold text-black mb-2">
               Filter by market
             </label>
             <select
               id="market"
               value={selectedMarket}
               onChange={(e) => handleMarketChange(e.target.value)}
-              className="w-full px-4 py-3 border border-line focus:border-ink outline-none bg-white text-ink text-base rounded-md"
+              className="w-full px-4 py-3 border border-line focus:border-ink outline-none bg-white text-black text-base rounded-md"
             >
               {MARKET_FILTERS.map(market => (
                 <option key={market.value} value={market.value}>{market.label}</option>
@@ -137,12 +137,12 @@ function AgencySearchInner({ agencies, allServices }: AgencySearchProps) {
         </div>
         {hasActiveFilters && (
           <div className="mt-4 flex items-center justify-between">
-            <div className="text-sm text-ink font-bold animate-pulse">
+            <div className="text-sm text-black font-bold animate-pulse">
               {filteredAgencies.length} RESULTS FOUND
             </div>
             <button
               onClick={handleClearFilters}
-              className="px-4 py-2 bg-white text-ink border border-ink hover:bg-ink hover:text-white font-semibold text-xs transition-colors rounded-sm"
+              className="px-4 py-2 bg-white text-black border border-ink hover:bg-ink hover:underline font-semibold text-xs transition-colors rounded-sm"
             >
               Clear filters
             </button>
@@ -159,8 +159,8 @@ function AgencySearchInner({ agencies, allServices }: AgencySearchProps) {
 
       {filteredAgencies.length === 0 && (
         <div className="text-center py-12 bg-panel border border-line rounded-md">
-          <p className="text-ink text-lg font-heading font-bold animate-pulse">No matches found</p>
-          <p className="text-neutral-800 text-sm mt-2">Try different search parameters</p>
+          <p className="text-black text-lg font-heading font-bold animate-pulse">No matches found</p>
+          <p className="text-black text-sm mt-2">Try different search parameters</p>
         </div>
       )}
     </>

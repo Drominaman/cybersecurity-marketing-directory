@@ -45,7 +45,7 @@ export default function FAQ() {
   return (
     <>
       <div className="bg-panel border border-line p-10 mt-20 rounded-md">
-        <h2 className="text-3xl font-heading font-bold text-ink mb-8">
+        <h2 className="text-3xl font-heading font-bold text-black mb-8">
           Frequently asked questions
         </h2>
 
@@ -53,23 +53,23 @@ export default function FAQ() {
           {faqs.map((faq, index) => (
             <details key={index} className="border border-line group">
               <summary className="w-full text-left p-4 bg-white hover:border-accent transition-colors cursor-pointer list-none flex justify-between items-center [&::-webkit-details-marker]:hidden rounded-md">
-                <span className="text-ink font-bold text-lg">
-                  <span className="group-open:hidden text-accent" aria-hidden="true">&#8226;</span>
+                <span className="text-black font-bold text-lg">
+                  <span className="group-open:hidden text-black" aria-hidden="true">&#8226;</span>
                   <span className="hidden group-open:inline">▼</span>
                   {' '}{faq.question}
                 </span>
               </summary>
               <div className="p-6 bg-white border-t border-line rounded-md">
-                <p className="text-ink leading-relaxed">
+                <p className="text-black leading-relaxed">
                   {faq.answer}
                   {index === 0 && (
                     <>
                       {' '}
-                      <Link href="/best-cybersecurity-marketing-agency" className="text-neutral-800 hover:text-accent font-bold underline">
+                      <Link href="/best-cybersecurity-marketing-agency" className="text-black hover:decoration-2 font-bold underline">
                         Read our complete guide on the best cybersecurity marketing agencies
                       </Link>
                       {' or '}
-                      <Link href="/" className="text-neutral-800 hover:text-accent font-bold underline">
+                      <Link href="/" className="text-black hover:decoration-2 font-bold underline">
                         browse the full directory to compare agencies
                       </Link>
                       .
@@ -78,7 +78,7 @@ export default function FAQ() {
                   {index === 6 && (
                     <>
                       {' '}
-                      <Link href="/" className="text-neutral-800 hover:text-accent font-bold underline">
+                      <Link href="/" className="text-black hover:decoration-2 font-bold underline">
                         Browse our full directory of cybersecurity marketing agencies
                       </Link>
                       {' to compare these factors across different firms.'}

@@ -113,7 +113,7 @@ export default async function TagPage({ params }: Props) {
   };
 
   return (
-    <div className="min-h-screen bg-white text-ink">
+    <div className="min-h-screen bg-white text-black">
       <Script
         id="tag-schema"
         type="application/ld+json"
@@ -126,15 +126,15 @@ export default async function TagPage({ params }: Props) {
       <div className="bg-panel border-b border-line">
         <div className="max-w-7xl mx-auto px-4 py-3">
           <nav className="flex items-center gap-4 text-sm">
-            <Link href="/" className="text-ink hover:text-accent transition-colors">
+            <Link href="/" className="text-black hover:underline transition-colors">
               Home
             </Link>
-            <span className="text-accent" aria-hidden="true">&#8226;</span>
-            <Link href="/blog" className="text-ink hover:text-accent transition-colors">
+            <span className="text-black" aria-hidden="true">&#8226;</span>
+            <Link href="/blog" className="text-black hover:underline transition-colors">
               Blog
             </Link>
-            <span className="text-accent" aria-hidden="true">&#8226;</span>
-            <span className="text-neutral-600">{tagName}</span>
+            <span className="text-black" aria-hidden="true">&#8226;</span>
+            <span className="text-black">{tagName}</span>
           </nav>
         </div>
       </div>
@@ -143,14 +143,14 @@ export default async function TagPage({ params }: Props) {
       <section className="border-b border-line bg-band py-16 rounded-md">
         <div className="max-w-7xl mx-auto px-4 text-center">
           <div className="inline-block border border-line bg-white px-6 py-3 mb-6 rounded-md">
-            <span className="text-ink text-sm">
+            <span className="text-black text-sm">
               Tag
             </span>
           </div>
-          <h1 className="text-4xl md:text-6xl font-heading font-bold text-ink mb-6">
+          <h1 className="text-4xl md:text-6xl font-heading font-bold text-black mb-6">
             {tagName}
           </h1>
-          <p className="text-xl text-neutral-800 max-w-3xl mx-auto mb-8">
+          <p className="text-xl text-black max-w-3xl mx-auto mb-8">
             {posts.length} {posts.length === 1 ? 'article' : 'articles'} about {tagName} in cybersecurity marketing.
           </p>
         </div>

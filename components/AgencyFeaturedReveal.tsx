@@ -23,22 +23,22 @@ export default function AgencyFeaturedReveal({ agency }: { agency: Agency }) {
             type="button"
             onClick={() => setOpen(false)}
             aria-expanded={true}
-            className="w-full mt-2 border border-accent text-accent px-3 py-2 font-semibold text-xs hover:bg-accent hover:text-white transition-colors rounded-sm"
+            className="w-full mt-2 border border-accent text-black px-3 py-2 font-semibold text-xs hover:bg-accent hover:underline transition-colors rounded-sm"
           >
             Read less ▲
           </button>
         </>
       ) : (
         <div className="bg-panel border border-accent p-4 sm:p-5 rounded-md">
-          <h2 className="text-ink font-heading font-bold text-lg mb-2">
+          <h2 className="text-black font-heading font-bold text-lg mb-2">
             {agency.name}: Our Featured Cybersecurity Marketing Agency
           </h2>
-          <p className="text-ink text-sm mb-3">{agency.shortDescription}</p>
+          <p className="text-black text-sm mb-3">{agency.shortDescription}</p>
           <button
             type="button"
             onClick={() => setOpen(true)}
             aria-expanded={false}
-            className="border border-accent text-accent px-4 py-2 font-semibold text-xs hover:bg-accent hover:text-white transition-colors rounded-sm"
+            className="border border-accent text-black px-4 py-2 font-semibold text-xs hover:bg-accent hover:underline transition-colors rounded-sm"
           >
             Read more ▼
           </button>

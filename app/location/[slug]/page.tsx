@@ -100,15 +100,15 @@ export default async function LocationPage({ params }: { params: Promise<{ slug:
 
       <header className="bg-band border-b border-line">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-12">
-          <nav className="text-sm text-neutral-600 mb-4">
-            <Link href="/" className="hover:text-accent">Home</Link>
-            <span className="text-neutral-500 mx-2">/</span>
-            <span className="text-ink">{location.name}</span>
+          <nav className="text-sm text-black mb-4">
+            <Link href="/" className="hover:underline">Home</Link>
+            <span className="text-black mx-2">/</span>
+            <span className="text-black">{location.name}</span>
           </nav>
-          <h1 className="text-4xl md:text-6xl font-heading font-bold text-ink mb-4">
+          <h1 className="text-4xl md:text-6xl font-heading font-bold text-black mb-4">
             {location.name}
           </h1>
-          <p className="text-neutral-800">
+          <p className="text-black">
             Cybersecurity marketing agencies serving {location.name}
           </p>
         </div>
@@ -123,19 +123,19 @@ export default async function LocationPage({ params }: { params: Promise<{ slug:
         ]} />
 
         <div className="mb-12">
-          <h2 className="text-2xl font-heading font-bold text-ink mb-4">
+          <h2 className="text-2xl font-heading font-bold text-black mb-4">
             {totalAgencies} agencies available
           </h2>
-          <p className="text-ink mb-4">
+          <p className="text-black mb-4">
             These{' '}
-            <Link href="/" className="text-ink hover:text-accent font-bold underline">
+            <Link href="/" className="text-black hover:decoration-2 font-bold underline">
               cybersecurity marketing agencies
             </Link>{' '}
             serve clients in {location.name}. Includes both local agencies and global firms with international capabilities.
           </p>
-          <p className="text-neutral-800">
+          <p className="text-black">
             Want more options? Check the full{' '}
-            <Link href="/" className="text-ink hover:text-accent font-bold underline">
+            <Link href="/" className="text-black hover:decoration-2 font-bold underline">
               cybersecurity marketing agencies
             </Link>{' '}
             directory to see all regions.
@@ -148,11 +148,11 @@ export default async function LocationPage({ params }: { params: Promise<{ slug:
             <div className="bg-panel border border-line p-8 mb-8 rounded-md">
               <div className="flex items-center gap-3 mb-4">
                 <span className="text-4xl">⭐</span>
-                <h3 className="text-3xl font-heading font-bold text-ink">
+                <h3 className="text-3xl font-heading font-bold text-black">
                   Top recommended: serves {location.name}
                 </h3>
               </div>
-              <p className="text-neutral-800 text-lg">
+              <p className="text-black text-lg">
                 These global agencies work with clients in {location.name} and worldwide
               </p>
             </div>
@@ -167,7 +167,7 @@ export default async function LocationPage({ params }: { params: Promise<{ slug:
         {/* Local Agencies Section */}
         {localAgencies.length > 0 && (
           <div className="mb-16">
-            <h3 className="text-2xl font-heading font-bold text-ink mb-6">
+            <h3 className="text-2xl font-heading font-bold text-black mb-6">
               Local agencies in {location.name}
             </h3>
             <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-6">
@@ -180,35 +180,35 @@ export default async function LocationPage({ params }: { params: Promise<{ slug:
 
         {totalAgencies === 0 && (
           <div className="text-center py-12 bg-panel border border-line rounded-md">
-            <p className="text-ink text-lg font-heading font-bold">No agencies found</p>
-            <p className="text-neutral-600 text-sm mt-2">Check main directory for all locations</p>
+            <p className="text-black text-lg font-heading font-bold">No agencies found</p>
+            <p className="text-black text-sm mt-2">Check main directory for all locations</p>
           </div>
         )}
 
         <div className="bg-panel border border-line p-10 mt-12 rounded-md">
-          <h3 className="text-2xl font-heading font-bold text-ink mb-4">
+          <h3 className="text-2xl font-heading font-bold text-black mb-4">
             About the {location.name} cybersecurity market
           </h3>
-          <div className="text-ink space-y-4">
+          <div className="text-black space-y-4">
             <p>
               Cybersecurity is growing in {location.name}. More threats, more regulations, more demand for security products. The{' '}
-              <Link href="/" className="text-ink hover:text-accent font-bold underline">
+              <Link href="/" className="text-black hover:decoration-2 font-bold underline">
                 cybersecurity marketing agencies
               </Link>{' '}
               here know how to reach security buyers in the region.
             </p>
             <p>
               When picking from{' '}
-              <Link href="/" className="text-ink hover:text-accent font-bold underline">
+              <Link href="/" className="text-black hover:decoration-2 font-bold underline">
                 cybersecurity marketing agencies
               </Link>{' '}
               in {location.name}, check:
             </p>
-            <ul className="list-none space-y-2 text-neutral-800">
-              <li className="text-neutral-800"><span className="text-accent" aria-hidden="true">&#8226;</span> Do they know the local market?</li>
-              <li className="text-neutral-800"><span className="text-accent" aria-hidden="true">&#8226;</span> Experience with regional compliance (GDPR, etc.)?</li>
-              <li className="text-neutral-800"><span className="text-accent" aria-hidden="true">&#8226;</span> Understand local buyer behavior?</li>
-              <li className="text-neutral-800"><span className="text-accent" aria-hidden="true">&#8226;</span> Past work with security companies?</li>
+            <ul className="list-none space-y-2 text-black">
+              <li className="text-black"><span className="text-black" aria-hidden="true">&#8226;</span> Do they know the local market?</li>
+              <li className="text-black"><span className="text-black" aria-hidden="true">&#8226;</span> Experience with regional compliance (GDPR, etc.)?</li>
+              <li className="text-black"><span className="text-black" aria-hidden="true">&#8226;</span> Understand local buyer behavior?</li>
+              <li className="text-black"><span className="text-black" aria-hidden="true">&#8226;</span> Past work with security companies?</li>
             </ul>
           </div>
         </div>

@@ -115,7 +115,7 @@ export default async function AuthorPage({ params }: Props) {
   };
 
   return (
-    <div className="min-h-screen bg-white text-ink">
+    <div className="min-h-screen bg-white text-black">
       <script
         type="application/ld+json"
         dangerouslySetInnerHTML={{ __html: JSON.stringify(breadcrumbSchema) }}
@@ -131,15 +131,15 @@ export default async function AuthorPage({ params }: Props) {
       <div className="bg-panel border-b border-line">
         <div className="max-w-7xl mx-auto px-4 py-3">
           <nav className="flex items-center gap-4 text-sm">
-            <Link href="/" className="text-ink hover:text-accent transition-colors">
+            <Link href="/" className="text-black hover:underline transition-colors">
               Home
             </Link>
-            <span className="text-accent" aria-hidden="true">&#8226;</span>
-            <Link href="/blog" className="text-ink hover:text-accent transition-colors">
+            <span className="text-black" aria-hidden="true">&#8226;</span>
+            <Link href="/blog" className="text-black hover:underline transition-colors">
               Blog
             </Link>
-            <span className="text-accent" aria-hidden="true">&#8226;</span>
-            <span className="text-neutral-600">{author.name}</span>
+            <span className="text-black" aria-hidden="true">&#8226;</span>
+            <span className="text-black">{author.name}</span>
           </nav>
         </div>
       </div>
@@ -148,20 +148,20 @@ export default async function AuthorPage({ params }: Props) {
       <section className="border-b border-line bg-band py-16 rounded-md">
         <div className="max-w-7xl mx-auto px-4 text-center">
           <div className="inline-block border border-line bg-white px-6 py-3 mb-6 rounded-md">
-            <span className="text-ink text-sm">
+            <span className="text-black text-sm">
               Author
             </span>
           </div>
-          <h1 className="text-3xl md:text-5xl font-heading font-bold text-ink mb-6">
+          <h1 className="text-3xl md:text-5xl font-heading font-bold text-black mb-6">
             {author.name}
           </h1>
           {author.bio && (
-            <p className="text-xl text-neutral-800 max-w-3xl mx-auto mb-8">
+            <p className="text-xl text-black max-w-3xl mx-auto mb-8">
               {author.bio}
             </p>
           )}
           <div className="inline-block border border-line bg-white px-6 py-3 rounded-md">
-            <span className="text-ink text-lg">
+            <span className="text-black text-lg">
               {author.postCount} {author.postCount === 1 ? 'article' : 'articles'} published
             </span>
           </div>
@@ -172,10 +172,10 @@ export default async function AuthorPage({ params }: Props) {
       <main className="max-w-7xl mx-auto px-4 py-12">
         {posts.length === 0 ? (
           <div className="text-center py-20">
-            <h2 className="text-2xl font-heading font-bold text-ink mb-4">
+            <h2 className="text-2xl font-heading font-bold text-black mb-4">
               No Articles Yet
             </h2>
-            <p className="text-neutral-600 max-w-md mx-auto">
+            <p className="text-black max-w-md mx-auto">
               This author hasn&apos;t published any articles yet. Check back soon.
             </p>
           </div>

@@ -26,7 +26,7 @@ export default function BlogCard({ post }: BlogCardProps) {
   return (
     <article className="bg-panel border border-line overflow-hidden hover:shadow-md transition-all relative">
       {post.featured && (
-        <div className="absolute top-4 right-4 z-10 bg-white border border-line text-ink px-3 py-1 text-xs font-heading font-bold rounded-md">
+        <div className="absolute top-4 right-4 z-10 bg-white border border-line text-black px-3 py-1 text-xs font-heading font-bold rounded-md">
           Featured
         </div>
       )}
@@ -44,32 +44,32 @@ export default function BlogCard({ post }: BlogCardProps) {
 
       <div className="p-6">
         <div className="mb-4">
-          <div className="flex items-center gap-4 text-xs text-neutral-600 mb-3">
-            <time dateTime={post.publishedDate} className="text-ink">
+          <div className="flex items-center gap-4 text-xs text-black mb-3">
+            <time dateTime={post.publishedDate} className="text-black">
               {formattedDate}
             </time>
             {post.readingTime && (
               <>
                 <span>•</span>
-                <span className="text-neutral-800">{post.readingTime} min read</span>
+                <span className="text-black">{post.readingTime} min read</span>
               </>
             )}
             <span>•</span>
             <Link
               href={`/blog/author/${slugify(post.author)}`}
-              className="text-neutral-800 hover:text-accent transition-colors"
+              className="text-black hover:underline transition-colors"
             >
               {post.author}
             </Link>
           </div>
 
-        <h2 className="text-xl font-heading font-bold text-ink mb-3 leading-tight hover:text-accent transition-colors">
+        <h2 className="text-xl font-heading font-bold text-black mb-3 leading-tight hover:underline transition-colors">
           <Link href={`/blog/${post.slug}`}>
             {post.title}
           </Link>
         </h2>
 
-        <p className="text-neutral-800 text-sm mb-4 line-clamp-3">
+        <p className="text-black text-sm mb-4 line-clamp-3">
           {post.excerpt}
         </p>
       </div>
@@ -81,13 +81,13 @@ export default function BlogCard({ post }: BlogCardProps) {
                 <Link
                   key={tag}
                   href={`/blog/tag/${slugify(tag)}`}
-                  className="bg-white border border-line text-neutral-800 px-2 py-1 text-xs font-bold hover:border-accent hover:text-accent transition-colors rounded-md"
+                  className="bg-white border border-line text-black px-2 py-1 text-xs font-bold hover:border-accent hover:underline transition-colors rounded-md"
                 >
                   {tag}
                 </Link>
               ))}
               {post.tags.length > 3 && (
-                <span className="text-neutral-600 text-xs py-1 font-bold">
+                <span className="text-black text-xs py-1 font-bold">
                   +{post.tags.length - 3}
                 </span>
               )}

@@ -96,7 +96,7 @@ export default function RootLayout({
       >
         <a
           href="#main-content"
-          className="sr-only focus:not-sr-only focus:fixed focus:top-4 focus:left-4 focus:z-50 focus:bg-white focus:text-ink focus:px-4 focus:py-2 focus:font-semibold focus:border focus:border-ink"
+          className="sr-only focus:not-sr-only focus:fixed focus:top-4 focus:left-4 focus:z-50 focus:bg-white focus:px-4 focus:py-2 focus:font-semibold focus:border focus:border-ink"
         >
           Skip to main content
         </a>

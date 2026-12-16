@@ -84,11 +84,11 @@ export default function Home() {
         {/* Hero Header */}
         <header className="bg-white border-b border-line">
           <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-16 md:py-20">
-            <p className="text-accent text-sm font-medium uppercase tracking-wider mb-3">The 2026 directory</p>
-            <h1 className="text-3xl sm:text-5xl md:text-6xl font-heading font-bold text-ink mb-5 max-w-4xl leading-tight">
+            <p className="text-black text-sm font-medium uppercase tracking-wider mb-3">The 2026 directory</p>
+            <h1 className="text-3xl sm:text-5xl md:text-6xl font-heading font-bold text-black mb-5 max-w-4xl leading-tight">
               Cybersecurity Marketing Agencies 2026
             </h1>
-            <p className="text-lg md:text-xl text-neutral-800 max-w-2xl">
+            <p className="text-lg md:text-xl text-black max-w-2xl">
               The ultimate directory of specialized cybersecurity marketing agencies
             </p>
             <div className="mt-8">
@@ -99,13 +99,13 @@ export default function Home() {
                 Find an agency
               </a>
             </div>
-            <p className="mt-10 text-neutral-500 text-xs">Last updated: June 2026</p>
-            <p className="mt-1 text-neutral-500 text-xs max-w-3xl">
+            <p className="mt-10 text-black text-xs">Last updated: June 2026</p>
+            <p className="mt-1 text-black text-xs max-w-3xl">
               All listed agencies are assessed for cybersecurity industry expertise and documented client work to provide a vetted selection.
               {featuredAgency && (
                 <>
                   {' '}
-                  <Link href="/methodology#featured" className="underline hover:text-accent">Certain placements may be paid.</Link>
+                  <Link href="/methodology#featured" className="underline hover:decoration-2">Certain placements may be paid.</Link>
                 </>
               )}
             </p>
@@ -139,8 +139,8 @@ export default function Home() {
             { label: 'Regions', value: 3 },
           ].map(({ label, value }) => (
             <div key={label} className="bg-panel border border-line p-4 text-center rounded-md">
-              <div className="text-3xl sm:text-4xl font-heading font-bold text-ink">{value}</div>
-              <div className="text-neutral-600 text-xs mt-1">{label}</div>
+              <div className="text-3xl sm:text-4xl font-heading font-bold text-black">{value}</div>
+              <div className="text-black text-xs mt-1">{label}</div>
             </div>
           ))}
         </div>
@@ -154,10 +154,10 @@ export default function Home() {
         <div className="mt-20 mb-12 bg-panel border border-line p-8 rounded-md">
           <div className="flex flex-col md:flex-row items-center justify-between gap-6">
             <div>
-              <h2 className="text-2xl font-heading font-bold text-ink mb-3">
+              <h2 className="text-2xl font-heading font-bold text-black mb-3">
                 Who is the best cybersecurity marketing agency?
               </h2>
-              <p className="text-ink text-base">
+              <p className="text-black text-base">
                 Read our comprehensive guide comparing the top agencies for AI Visibility, SEO, and content marketing
               </p>
             </div>
@@ -176,11 +176,11 @@ export default function Home() {
         {/* Recently Verified */}
         {recentlyVerified.length > 0 && (
           <div className="bg-panel border border-line p-10 mt-20 rounded-md">
-            <h2 className="text-3xl font-heading font-bold text-ink mb-2">
+            <h2 className="text-3xl font-heading font-bold text-black mb-2">
               Recently Verified
             </h2>
-            <p className="text-neutral-800 mb-8">
-              The most recently fact-checked profiles in the directory. See our <Link href="/methodology" className="underline hover:text-accent">methodology</Link> for how verification works.
+            <p className="text-black mb-8">
+              The most recently fact-checked profiles in the directory. See our <Link href="/methodology" className="underline hover:decoration-2">methodology</Link> for how verification works.
             </p>
             <div className="grid sm:grid-cols-2 lg:grid-cols-3 gap-3">
               {recentlyVerified.map((agency) => (
@@ -189,8 +189,8 @@ export default function Home() {
                   href={`/agency/${agency.id}`}
                   className="flex items-center justify-between gap-3 bg-white border border-line px-4 py-3 hover:border-accent transition-colors group rounded-md"
                 >
-                  <span className="text-ink text-sm font-bold group-hover:text-accent truncate">{agency.name}</span>
-                  <span className="text-neutral-600 text-xs whitespace-nowrap">{agency.lastVerified}</span>
+                  <span className="text-black text-sm font-bold group-hover:underline truncate">{agency.name}</span>
+                  <span className="text-black text-xs whitespace-nowrap">{agency.lastVerified}</span>
                 </Link>
               ))}
             </div>
@@ -199,20 +199,20 @@ export default function Home() {
 
         {/* Introduction Section - Keyword Rich */}
         <div className="mb-12 bg-panel border border-line p-8 rounded-md">
-          <h2 className="text-3xl font-heading font-bold text-ink mb-6">
+          <h2 className="text-3xl font-heading font-bold text-black mb-6">
             Find the Best Cybersecurity Marketing Agencies
           </h2>
-          <div className="text-ink space-y-4 text-lg leading-relaxed">
+          <div className="text-black space-y-4 text-lg leading-relaxed">
             <p>
               This is a directory of cybersecurity marketing agencies for 2026. Whether you&apos;re looking for a cybersecurity marketing company, firm, or full-service agency, we&apos;ve got you covered. The cybersecurity market is projected to reach{' '}
-              <a href="https://cybersecurityventures.com/cybersecurity-market-report/" target="_blank" rel={externalRel("https://cybersecurityventures.com/cybersecurity-market-report/")} className="underline hover:text-accent">over $10 trillion in annual cybercrime costs</a> according to Cybersecurity Ventures, making effective cybersecurity marketing services critical for security vendors. If you run a cybersecurity startup, MSSP, or enterprise security vendor, you need a marketing partner who gets your space.
+              <a href="https://cybersecurityventures.com/cybersecurity-market-report/" target="_blank" rel={externalRel("https://cybersecurityventures.com/cybersecurity-market-report/")} className="underline hover:decoration-2">over $10 trillion in annual cybercrime costs</a> according to Cybersecurity Ventures, making effective cybersecurity marketing services critical for security vendors. If you run a cybersecurity startup, MSSP, or enterprise security vendor, you need a marketing partner who gets your space.
             </p>
             <p>
               Marketing security products is hard. You&apos;re dealing with complex tech, long sales cycles, and technical buyers. Every cyber security marketing agency in this directory has been vetted through{' '}
-              <a href="https://clutch.co/agencies/digital-marketing/cybersecurity" target="_blank" rel={externalRel("https://clutch.co/agencies/digital-marketing/cybersecurity")} className="underline hover:text-accent">third-party review platforms like Clutch</a>,{' '}
-              <a href="https://www.linkedin.com/" target="_blank" rel={externalRel("https://www.linkedin.com/")} className="underline hover:text-accent">LinkedIn company profiles</a>, and documented client results.
+              <a href="https://clutch.co/agencies/digital-marketing/cybersecurity" target="_blank" rel={externalRel("https://clutch.co/agencies/digital-marketing/cybersecurity")} className="underline hover:decoration-2">third-party review platforms like Clutch</a>,{' '}
+              <a href="https://www.linkedin.com/" target="_blank" rel={externalRel("https://www.linkedin.com/")} className="underline hover:decoration-2">LinkedIn company profiles</a>, and documented client results.
             </p>
-            <p className="text-ink font-bold">
+            <p className="text-black font-bold">
               Browse the directory above and find the right partner for your security company.
             </p>
           </div>
@@ -221,13 +221,13 @@ export default function Home() {
         {/* Comparison Table */}
         {allAgencies.length > 0 && (
           <div className="mt-20">
-            <h2 className="text-3xl font-heading font-bold text-ink mb-4">
+            <h2 className="text-3xl font-heading font-bold text-black mb-4">
               Stats comparison
             </h2>
-            <p className="text-ink mb-4">
+            <p className="text-black mb-4">
               Compare all agencies side-by-side
             </p>
-            <p className="text-neutral-800 mb-10">
+            <p className="text-black mb-10">
               Compare all cybersecurity marketing agencies side-by-side.
             </p>
             <ComparisonTable agencies={allAgencies} />
@@ -237,58 +237,58 @@ export default function Home() {
         {/* SEO Content Section */}
         <div className="mt-20 prose prose-lg max-w-none">
           <div className="bg-panel border border-line p-10 rounded-md">
-            <h2 className="text-3xl font-heading font-bold text-ink mb-6">
+            <h2 className="text-3xl font-heading font-bold text-black mb-6">
               How to Choose the Best Cybersecurity Marketing Agencies
             </h2>
-            <div className="text-ink space-y-6 text-base">
+            <div className="text-black space-y-6 text-base">
               <p>
                 Picking the right cybersecurity marketing agency matters. Whether you call it a cybersecurity marketing company, a cyber security marketing firm, or a marketing services provider - the key is finding a partner with real security industry experience. The sales cycles are long, the products are technical, and you need someone who&apos;s worked in this space before. Here&apos;s what to look for:
               </p>
 
-              <h3 className="text-xl font-heading font-bold text-ink mt-8 mb-4 border-b border-line pb-2">
+              <h3 className="text-xl font-heading font-bold text-black mt-8 mb-4 border-b border-line pb-2">
                 What to look for
               </h3>
 
               <ul className="space-y-3 list-none pl-0">
-                <li className="text-neutral-800">
-                  <strong className="text-ink">Industry Experience:</strong> Agencies with proven cybersecurity marketing experience.
+                <li className="text-black">
+                  <strong className="text-black">Industry Experience:</strong> Agencies with proven cybersecurity marketing experience.
                   They must understand technical specs, compliance requirements, and buyer personas.
                 </li>
-                <li className="text-neutral-800">
-                  <strong className="text-ink">Service Range:</strong> Verify they offer the capabilities you need:
+                <li className="text-black">
+                  <strong className="text-black">Service Range:</strong> Verify they offer the capabilities you need:
                   SEO, content, PPC, PR, or full-service programmes.
                 </li>
-                <li className="text-neutral-800">
-                  <strong className="text-ink">Track Record:</strong> Review their results with other security companies.
+                <li className="text-black">
+                  <strong className="text-black">Track Record:</strong> Review their results with other security companies.
                   Look for concrete outcomes: lead volume, traffic growth, pipeline impact.
                 </li>
-                <li className="text-neutral-800">
-                  <strong className="text-ink">Technical Depth:</strong> Must translate complex security concepts into messages
+                <li className="text-black">
+                  <strong className="text-black">Technical Depth:</strong> Must translate complex security concepts into messages
                   that resonate with both technical and business buyers.
                 </li>
-                <li className="text-neutral-800">
-                  <strong className="text-ink">Budget Fit:</strong> Different agencies serve different company stages.
+                <li className="text-black">
+                  <strong className="text-black">Budget Fit:</strong> Different agencies serve different company stages.
                   Match their pricing and engagement model to your budget and growth goals.
                 </li>
               </ul>
 
-              <h3 className="text-xl font-heading font-bold text-ink mt-8 mb-4 border-b border-line pb-2">
+              <h3 className="text-xl font-heading font-bold text-black mt-8 mb-4 border-b border-line pb-2">
                 Core services to expect
               </h3>
 
               <ul className="space-y-2 list-none pl-0 border-l-4 border-line pl-6">
-                <li className="text-neutral-800"><Link href="/blog/cybersecurity-seo-agency" className="underline hover:text-accent">Search Engine Optimization (SEO)</Link> for security keywords</li>
-                <li className="text-neutral-800"><Link href="/blog/cybersecurity-content-marketing-agency" className="underline hover:text-accent">Content marketing</Link> and thought leadership programmes</li>
-                <li className="text-neutral-800">Pay-per-click (PPC) advertising on Google and LinkedIn</li>
-                <li className="text-neutral-800">Public relations and media campaigns</li>
-                <li className="text-neutral-800">Account-based marketing (ABM) for enterprise accounts</li>
-                <li className="text-neutral-800">Social media management</li>
-                <li className="text-neutral-800">Website design and development</li>
-                <li className="text-neutral-800">Marketing automation and lead nurture</li>
+                <li className="text-black"><Link href="/blog/cybersecurity-seo-agency" className="underline hover:decoration-2">Search Engine Optimization (SEO)</Link> for security keywords</li>
+                <li className="text-black"><Link href="/blog/cybersecurity-content-marketing-agency" className="underline hover:decoration-2">Content marketing</Link> and thought leadership programmes</li>
+                <li className="text-black">Pay-per-click (PPC) advertising on Google and LinkedIn</li>
+                <li className="text-black">Public relations and media campaigns</li>
+                <li className="text-black">Account-based marketing (ABM) for enterprise accounts</li>
+                <li className="text-black">Social media management</li>
+                <li className="text-black">Website design and development</li>
+                <li className="text-black">Marketing automation and lead nurture</li>
               </ul>
 
-              <p className="mt-8 text-ink font-semibold border-t border-line pt-6">
-                <span className="text-accent" aria-hidden="true">&#8226;</span> Every agency here has worked with security companies. Compare them, check their case studies, and pick the one that fits your budget and needs.
+              <p className="mt-8 text-black font-semibold border-t border-line pt-6">
+                <span className="text-black" aria-hidden="true">&#8226;</span> Every agency here has worked with security companies. Compare them, check their case studies, and pick the one that fits your budget and needs.
               </p>
             </div>
           </div>
@@ -296,10 +296,10 @@ export default function Home() {
 
         {/* Service Links for SEO */}
         <div className="bg-panel border border-line p-10 mt-20 rounded-md">
-          <h2 className="text-3xl font-heading font-bold text-ink mb-8">
+          <h2 className="text-3xl font-heading font-bold text-black mb-8">
             Browse by service
           </h2>
-          <p className="text-neutral-800 mb-6">
+          <p className="text-black mb-6">
             Find the best cybersecurity marketing agency for your specific needs.
           </p>
           <div className="grid md:grid-cols-3 gap-4">
@@ -319,12 +319,12 @@ export default function Home() {
                   className="bg-white border border-line p-4 hover:border-accent transition-all hover:shadow-md group rounded-md"
                 >
                   <div className="flex items-center justify-between gap-2">
-                    <div className="text-ink font-heading font-bold text-lg group-hover:text-accent">
+                    <div className="text-black font-heading font-bold text-lg group-hover:underline">
                       {label}
                     </div>
-                    <div className="text-neutral-500 text-xs whitespace-nowrap">{count} agencies</div>
+                    <div className="text-black text-xs whitespace-nowrap">{count} agencies</div>
                   </div>
-                  <div className="text-neutral-600 text-sm mt-1">{desc}</div>
+                  <div className="text-black text-sm mt-1">{desc}</div>
                 </Link>
               );
             })}
@@ -333,10 +333,10 @@ export default function Home() {
 
         {/* Location Links for GEO SEO */}
         <div className="bg-panel border border-line p-10 mt-20 rounded-md">
-          <h2 className="text-3xl font-heading font-bold text-ink mb-8">
+          <h2 className="text-3xl font-heading font-bold text-black mb-8">
             Browse by region
           </h2>
-          <p className="text-neutral-800 mb-6">
+          <p className="text-black mb-6">
             Filter by region if you want an agency that knows your local market.
           </p>
           <div className="grid md:grid-cols-3 gap-4">
@@ -344,40 +344,40 @@ export default function Home() {
               href="/location/usa"
               className="bg-white border border-line p-4 text-center hover:border-accent transition-all hover:shadow-md group rounded-md"
             >
-              <div className="text-ink font-heading font-bold text-lg group-hover:text-accent">
+              <div className="text-black font-heading font-bold text-lg group-hover:underline">
                 United States
               </div>
-              <div className="text-neutral-600 text-sm mt-1">View US agencies</div>
+              <div className="text-black text-sm mt-1">View US agencies</div>
             </Link>
 
             <Link
               href="/location/europe"
               className="bg-white border border-line p-4 text-center hover:border-accent transition-all hover:shadow-md group rounded-md"
             >
-              <div className="text-ink font-heading font-bold text-lg group-hover:text-accent">
+              <div className="text-black font-heading font-bold text-lg group-hover:underline">
                 Europe
               </div>
-              <div className="text-neutral-600 text-sm mt-1">View European agencies</div>
+              <div className="text-black text-sm mt-1">View European agencies</div>
             </Link>
 
             <Link
               href="/location/uk"
               className="bg-white border border-line p-4 text-center hover:border-accent transition-all hover:shadow-md group rounded-md"
             >
-              <div className="text-ink font-heading font-bold text-lg group-hover:text-accent">
+              <div className="text-black font-heading font-bold text-lg group-hover:underline">
                 United Kingdom
               </div>
-              <div className="text-neutral-600 text-sm mt-1">View UK agencies</div>
+              <div className="text-black text-sm mt-1">View UK agencies</div>
             </Link>
           </div>
         </div>
 
         {/* Audience/Niche Links */}
         <div className="bg-panel border border-line p-10 mt-20 rounded-md">
-          <h2 className="text-3xl font-heading font-bold text-ink mb-8">
+          <h2 className="text-3xl font-heading font-bold text-black mb-8">
             Browse by audience
           </h2>
-          <p className="text-neutral-800 mb-6">
+          <p className="text-black mb-6">
             Find the right cybersecurity marketing agency for your company type.
           </p>
           <div className="grid md:grid-cols-3 gap-4">
@@ -385,30 +385,30 @@ export default function Home() {
               href="/best-for-audience/startups"
               className="bg-white border border-line p-4 text-center hover:border-accent transition-all hover:shadow-md group rounded-md"
             >
-              <div className="text-ink font-heading font-bold text-lg group-hover:text-accent">
+              <div className="text-black font-heading font-bold text-lg group-hover:underline">
                 Startups
               </div>
-              <div className="text-neutral-600 text-sm mt-1">Agencies for early-stage cyber companies</div>
+              <div className="text-black text-sm mt-1">Agencies for early-stage cyber companies</div>
             </Link>
 
             <Link
               href="/best-for-audience/enterprise"
               className="bg-white border border-line p-4 text-center hover:border-accent transition-all hover:shadow-md group rounded-md"
             >
-              <div className="text-ink font-heading font-bold text-lg group-hover:text-accent">
+              <div className="text-black font-heading font-bold text-lg group-hover:underline">
                 Enterprise
               </div>
-              <div className="text-neutral-600 text-sm mt-1">Agencies for Fortune 500 security vendors</div>
+              <div className="text-black text-sm mt-1">Agencies for Fortune 500 security vendors</div>
             </Link>
 
             <Link
               href="/best-for-audience/mssp"
               className="bg-white border border-line p-4 text-center hover:border-accent transition-all hover:shadow-md group rounded-md"
             >
-              <div className="text-ink font-heading font-bold text-lg group-hover:text-accent">
+              <div className="text-black font-heading font-bold text-lg group-hover:underline">
                 MSSPs
               </div>
-              <div className="text-neutral-600 text-sm mt-1">Agencies for managed security providers</div>
+              <div className="text-black text-sm mt-1">Agencies for managed security providers</div>
             </Link>
           </div>
         </div>

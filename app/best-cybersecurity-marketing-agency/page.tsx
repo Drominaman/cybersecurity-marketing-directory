@@ -119,20 +119,20 @@ export default function BestCybersecurityMarketingAgency() {
         {/* Hero Header */}
         <header className="bg-band border-b border-line relative">
           <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-12 relative z-10">
-            <nav className="text-sm text-neutral-600 mb-6">
-              <Link href="/" className="hover:text-accent">Home</Link>
-              <span className="text-neutral-500 mx-2">/</span>
-              <span className="text-ink">Best agency</span>
+            <nav className="text-sm text-black mb-6">
+              <Link href="/" className="hover:underline">Home</Link>
+              <span className="text-black mx-2">/</span>
+              <span className="text-black">Best agency</span>
             </nav>
-            <h1 className="text-4xl md:text-6xl font-heading font-bold text-ink mb-4">
+            <h1 className="text-4xl md:text-6xl font-heading font-bold text-black mb-4">
               Best cybersecurity marketing agency
             </h1>
-            <p className="text-neutral-600 text-xl">
+            <p className="text-black text-xl">
               There is no single best: compare agencies on their merits
             </p>
-            <p className="text-neutral-500 text-sm mt-4">
+            <p className="text-black text-sm mt-4">
               Agencies are assessed against our{' '}
-              <Link href="/methodology" className="text-ink underline hover:text-accent">published methodology</Link>.
+              <Link href="/methodology" className="text-black underline hover:decoration-2">published methodology</Link>.
             </p>
           </div>
         </header>
@@ -153,28 +153,28 @@ export default function BestCybersecurityMarketingAgency() {
             <div className="flex items-start gap-4 mb-6">
               <span className="text-5xl">⭐</span>
               <div>
-                <h2 className="text-3xl font-heading font-bold text-ink mb-2">
+                <h2 className="text-3xl font-heading font-bold text-black mb-2">
                   Quick answer
                 </h2>
-                <p className="text-neutral-600">The honest answer: it depends on your need</p>
-                <p className="text-neutral-500 text-xs mt-1">We do not rank or recommend any agency. See our <Link href="/methodology" className="underline hover:text-accent">methodology</Link>.</p>
+                <p className="text-black">The honest answer: it depends on your need</p>
+                <p className="text-black text-xs mt-1">We do not rank or recommend any agency. See our <Link href="/methodology" className="underline hover:decoration-2">methodology</Link>.</p>
               </div>
             </div>
-            <div className="text-neutral-800 space-y-4 text-lg leading-relaxed">
+            <div className="text-black space-y-4 text-lg leading-relaxed">
               <p>
-                <strong className="text-ink">There is no single best cybersecurity marketing agency.</strong> Any page that names one without asking what you need is selling you something. The right agency depends on your primary channel, your stage, and your budget - so we assess agencies across five transparent dimensions and list them neutrally instead of crowning a winner.
+                <strong className="text-black">There is no single best cybersecurity marketing agency.</strong> Any page that names one without asking what you need is selling you something. The right agency depends on your primary channel, your stage, and your budget - so we assess agencies across five transparent dimensions and list them neutrally instead of crowning a winner.
               </p>
               <p>
-                We do not crown a single best agency. Different agencies focus on different channels: <strong className="text-ink">Envy</strong> on PPC and demand generation, <strong className="text-ink">Eskenzi PR</strong> and specialist firms on enterprise PR, <strong className="text-ink">Everclear</strong> on positioning and messaging, <strong className="text-ink">Highwire</strong> on thought leadership, <strong className="text-ink">Whyze Labs</strong> on video, and <strong className="text-ink">Content Visit</strong>, <strong className="text-ink">NOLA Marketing</strong> and <strong className="text-ink">Obility</strong> on SEO and AI visibility. We list agencies neutrally and let you compare them on documented results.
+                We do not crown a single best agency. Different agencies focus on different channels: <strong className="text-black">Envy</strong> on PPC and demand generation, <strong className="text-black">Eskenzi PR</strong> and specialist firms on enterprise PR, <strong className="text-black">Everclear</strong> on positioning and messaging, <strong className="text-black">Highwire</strong> on thought leadership, <strong className="text-black">Whyze Labs</strong> on video, and <strong className="text-black">Content Visit</strong>, <strong className="text-black">NOLA Marketing</strong> and <strong className="text-black">Obility</strong> on SEO and AI visibility. We list agencies neutrally and let you compare them on documented results.
               </p>
               <p>
                 This page is researched against primary sources (agency websites, Clutch reviews, Gartner and Forrester frameworks) and authored by a working cybersecurity marketer rather than a generic directory scraper. We review the directory quarterly and publish changes with dated revisions - this edition was last updated in June 2026.
               </p>
               <p>
                 Start with the category that matches your biggest gap, then use the category-leaders table below. For a wider market view, browse our ranked roundup of the{' '}
-                <Link href="/blog/best-cybersecurity-marketing-agencies-2026" className="text-ink underline hover:text-accent">best cybersecurity marketing agencies of 2026</Link>
+                <Link href="/blog/best-cybersecurity-marketing-agencies-2026" className="text-black underline hover:decoration-2">best cybersecurity marketing agencies of 2026</Link>
                 {' '}or the neutral framework in our guide to{' '}
-                <Link href="/blog/choosing-cybersecurity-marketing-agency" className="text-ink underline hover:text-accent">choosing a cybersecurity marketing agency</Link>.
+                <Link href="/blog/choosing-cybersecurity-marketing-agency" className="text-black underline hover:decoration-2">choosing a cybersecurity marketing agency</Link>.
               </p>
             </div>
 
@@ -196,58 +196,58 @@ export default function BestCybersecurityMarketingAgency() {
 
           {/* Methodology */}
           <section className="bg-panel border border-line p-10 mb-12 rounded-md">
-            <h2 className="text-3xl font-heading font-bold text-ink mb-4">
+            <h2 className="text-3xl font-heading font-bold text-black mb-4">
               How we evaluate agencies
             </h2>
-            <p className="text-neutral-800 text-lg leading-relaxed mb-8">
+            <p className="text-black text-lg leading-relaxed mb-8">
               Our editorial team assesses each cybersecurity marketing agency across five dimensions. Assessments are based on publicly available information, documented case studies, service offerings, and client portfolio analysis. Methodology informed by{' '}
-              <a href="https://www.gartner.com/en/marketing" target="_blank" rel={externalRel("https://www.gartner.com/en/marketing")} className="text-ink underline hover:text-accent">Gartner marketing research</a>,{' '}
-              <a href="https://www.forrester.com/research/" target="_blank" rel={externalRel("https://www.forrester.com/research/")} className="text-ink underline hover:text-accent">Forrester analyst frameworks</a>, and{' '}
-              <a href="https://clutch.co/agencies/digital-marketing/cybersecurity" target="_blank" rel={externalRel("https://clutch.co/agencies/digital-marketing/cybersecurity")} className="text-ink underline hover:text-accent">Clutch agency reviews</a>.
+              <a href="https://www.gartner.com/en/marketing" target="_blank" rel={externalRel("https://www.gartner.com/en/marketing")} className="text-black underline hover:decoration-2">Gartner marketing research</a>,{' '}
+              <a href="https://www.forrester.com/research/" target="_blank" rel={externalRel("https://www.forrester.com/research/")} className="text-black underline hover:decoration-2">Forrester analyst frameworks</a>, and{' '}
+              <a href="https://clutch.co/agencies/digital-marketing/cybersecurity" target="_blank" rel={externalRel("https://clutch.co/agencies/digital-marketing/cybersecurity")} className="text-black underline hover:decoration-2">Clutch agency reviews</a>.
             </p>
 
             <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-6">
               <div className="bg-white border border-line p-6 rounded-md">
                 <div className="flex items-baseline gap-3 mb-3">
-                  <h3 className="text-base font-heading font-bold text-ink">Cybersecurity Expertise</h3>
+                  <h3 className="text-base font-heading font-bold text-black">Cybersecurity Expertise</h3>
                 </div>
-                <p className="text-neutral-800 text-sm leading-relaxed">
+                <p className="text-black text-sm leading-relaxed">
                   Depth of security industry knowledge. Can they work with technical buyers, regulated industries (automotive, fintech, critical infrastructure), and complex compliance requirements? Exclusive focus on cybersecurity counts most.
                 </p>
               </div>
 
               <div className="bg-white border border-line p-6 rounded-md">
                 <div className="flex items-baseline gap-3 mb-3">
-                  <h3 className="text-base font-heading font-bold text-ink">Documented Results</h3>
+                  <h3 className="text-base font-heading font-bold text-black">Documented Results</h3>
                 </div>
-                <p className="text-neutral-800 text-sm leading-relaxed">
+                <p className="text-black text-sm leading-relaxed">
                   Specificity and verifiability of client outcomes. Documented metrics (traffic growth percentages, lead counts, media placements) are the clearest signal; vague claims like &quot;significant growth&quot; count for little.
                 </p>
               </div>
 
               <div className="bg-white border border-line p-6 rounded-md">
                 <div className="flex items-baseline gap-3 mb-3">
-                  <h3 className="text-base font-heading font-bold text-ink">Service Breadth</h3>
+                  <h3 className="text-base font-heading font-bold text-black">Service Breadth</h3>
                 </div>
-                <p className="text-neutral-800 text-sm leading-relaxed">
+                <p className="text-black text-sm leading-relaxed">
                   Range of integrated marketing services and deliverable clarity. Comprehensive programs (SEO + content + PR + lead gen) that work as a cohesive strategy weigh more than single-service shops.
                 </p>
               </div>
 
               <div className="bg-white border border-line p-6 rounded-md">
                 <div className="flex items-baseline gap-3 mb-3">
-                  <h3 className="text-base font-heading font-bold text-ink">AI/GEO Capability</h3>
+                  <h3 className="text-base font-heading font-bold text-black">AI/GEO Capability</h3>
                 </div>
-                <p className="text-neutral-800 text-sm leading-relaxed">
+                <p className="text-black text-sm leading-relaxed">
                   Ability to optimize for AI-powered search (ChatGPT, Claude, Perplexity, Gemini). This is an emerging capability that few agencies offer, making it a strong differentiator in 2026. Includes citation building, entity optimization, and LLM audit methodology.
                 </p>
               </div>
 
               <div className="bg-white border border-line p-6 rounded-md">
                 <div className="flex items-baseline gap-3 mb-3">
-                  <h3 className="text-base font-heading font-bold text-ink">Client Portfolio & Reach</h3>
+                  <h3 className="text-base font-heading font-bold text-black">Client Portfolio & Reach</h3>
                 </div>
-                <p className="text-neutral-800 text-sm leading-relaxed">
+                <p className="text-black text-sm leading-relaxed">
                   Diversity of clients served (startups to enterprise) and geographic coverage. Agencies that serve UK, US, and European/DACH markets and work across security verticals demonstrate broader capability.
                 </p>
               </div>
@@ -256,31 +256,31 @@ export default function BestCybersecurityMarketingAgency() {
 
           {/* Comparison Table */}
           <section className="bg-panel border border-line p-10 mb-12 rounded-md">
-            <h2 className="text-3xl font-heading font-bold text-ink mb-4">
+            <h2 className="text-3xl font-heading font-bold text-black mb-4">
               Agencies by channel
             </h2>
-            <p className="text-neutral-800 text-base leading-relaxed mb-8">
+            <p className="text-black text-base leading-relaxed mb-8">
               This is a quick map of which agencies are active in each channel, not a ranking. We do not crown a leader or single out any agency: compare the listed agencies on their documented work and pick by your primary channel.
             </p>
             <div className="overflow-x-auto">
               <table className="w-full border-collapse">
                 <thead>
                   <tr className="border-b border-line">
-                    <th className="px-3 py-3 text-left text-ink font-heading font-bold text-sm">Channel</th>
-                    <th className="px-3 py-3 text-left text-ink font-heading font-bold text-sm">Agencies active here</th>
-                    <th className="px-3 py-3 text-left text-ink font-heading font-bold text-sm">What to look at</th>
+                    <th className="px-3 py-3 text-left text-black font-heading font-bold text-sm">Channel</th>
+                    <th className="px-3 py-3 text-left text-black font-heading font-bold text-sm">Agencies active here</th>
+                    <th className="px-3 py-3 text-left text-black font-heading font-bold text-sm">What to look at</th>
                   </tr>
                 </thead>
-                <tbody className="text-ink">
+                <tbody className="text-black">
                   <tr className="border-b border-line">
                     <td className="px-3 py-3 font-heading font-bold">SEO &amp; Content</td>
                     <td className="px-3 py-3">Content Visit, Envy, NOLA Marketing, Obility</td>
-                    <td className="px-3 py-3">Documented organic results, high-volume content - compare the <Link href="/best-for/seo" className="underline hover:text-accent">SEO listings</Link></td>
+                    <td className="px-3 py-3">Documented organic results, high-volume content - compare the <Link href="/best-for/seo" className="underline hover:decoration-2">SEO listings</Link></td>
                   </tr>
                   <tr className="border-b border-line">
                     <td className="px-3 py-3 font-heading font-bold">AI Visibility &amp; GEO</td>
                     <td className="px-3 py-3">Content Visit, NOLA Marketing, Obility</td>
-                    <td className="px-3 py-3">GEO across ChatGPT, Claude, Perplexity, Gemini - compare the <Link href="/best-for/ai-visibility" className="underline hover:text-accent">AI visibility listings</Link></td>
+                    <td className="px-3 py-3">GEO across ChatGPT, Claude, Perplexity, Gemini - compare the <Link href="/best-for/ai-visibility" className="underline hover:decoration-2">AI visibility listings</Link></td>
                   </tr>
                   <tr className="border-b border-line">
                     <td className="px-3 py-3 font-heading font-bold">PPC &amp; Paid</td>
@@ -320,8 +320,8 @@ export default function BestCybersecurityMarketingAgency() {
                 </tbody>
               </table>
             </div>
-            <p className="text-sm text-neutral-600 mt-4">
-              <Link href="/" className="text-ink hover:text-accent font-bold underline">
+            <p className="text-sm text-black mt-4">
+              <Link href="/" className="text-black hover:decoration-2 font-bold underline">
                 View complete comparison of all cybersecurity marketing agencies →
               </Link>
             </p>
@@ -329,50 +329,50 @@ export default function BestCybersecurityMarketingAgency() {
 
           {/* Strong Alternatives */}
           <section className="bg-panel border border-line p-10 mb-12 rounded-md">
-            <h2 className="text-3xl font-heading font-bold text-ink mb-8">
+            <h2 className="text-3xl font-heading font-bold text-black mb-8">
               Agencies with distinct strengths
             </h2>
-            <p className="text-neutral-800 text-lg leading-relaxed mb-8">
+            <p className="text-black text-lg leading-relaxed mb-8">
               We do not crown a winner. Different agencies are built for different channels. Here are three with distinct, well-documented strengths - specialist cybersecurity PR, positioning, and paid performance - alongside the considerations to weigh.
             </p>
 
             <div className="space-y-8">
               <div className="bg-white border border-line p-8 rounded-md">
-                <h3 className="text-2xl font-heading font-bold text-ink mb-3">Eskenzi PR: specialist cybersecurity PR</h3>
-                <p className="text-neutral-800 leading-relaxed mb-3">
+                <h3 className="text-2xl font-heading font-bold text-black mb-3">Eskenzi PR: specialist cybersecurity PR</h3>
+                <p className="text-black leading-relaxed mb-3">
                   Eskenzi PR is one of the longest-established dedicated cybersecurity PR agencies in the world, founded in London in 1995. They run the European Cybersecurity Blogger Awards and the IT Security Analyst & CISO Forum, and credit their work with supporting 15 client IPOs and 20 acquisitions. Clients include Nozomi Networks, Cato Networks, Huntress, KnowBe4, and Varonis.
                 </p>
-                <p className="text-neutral-800 leading-relaxed">
-                  <strong className="text-ink">Considerations:</strong> UK-headquartered with a European centre of gravity, so US-only companies should confirm time zone and analyst-relations coverage for their specific market before committing.
+                <p className="text-black leading-relaxed">
+                  <strong className="text-black">Considerations:</strong> UK-headquartered with a European centre of gravity, so US-only companies should confirm time zone and analyst-relations coverage for their specific market before committing.
                 </p>
                 <div className="mt-4">
-                  <Link href="/agency/eskenzi-pr" className="text-ink font-bold underline hover:text-accent text-sm">View Eskenzi PR Profile →</Link>
+                  <Link href="/agency/eskenzi-pr" className="text-black font-bold underline hover:decoration-2 text-sm">View Eskenzi PR Profile →</Link>
                 </div>
               </div>
 
               <div className="bg-white border border-line p-8 rounded-md">
-                <h3 className="text-2xl font-heading font-bold text-ink mb-3">Everclear Marketing: positioning & messaging</h3>
-                <p className="text-neutral-800 leading-relaxed mb-3">
+                <h3 className="text-2xl font-heading font-bold text-black mb-3">Everclear Marketing: positioning & messaging</h3>
+                <p className="text-black leading-relaxed mb-3">
                   Everclear focuses on differentiation rather than traffic. Based near the cybersecurity corridor in Columbia, Maryland (NSA, CYBERCOM), they specialize in brand positioning and messaging strategy that helps security companies articulate what makes them different, with expertise in translating complex security capabilities into clear market positioning.
                 </p>
-                <p className="text-neutral-800 leading-relaxed">
-                  <strong className="text-ink">Considerations:</strong> No SEO or PPC capabilities, smaller client portfolio than larger agencies, and US-focused - less suited for companies targeting European markets.
+                <p className="text-black leading-relaxed">
+                  <strong className="text-black">Considerations:</strong> No SEO or PPC capabilities, smaller client portfolio than larger agencies, and US-focused - less suited for companies targeting European markets.
                 </p>
                 <div className="mt-4">
-                  <Link href="/agency/everclear-marketing" className="text-ink font-bold underline hover:text-accent text-sm">View Everclear Profile →</Link>
+                  <Link href="/agency/everclear-marketing" className="text-black font-bold underline hover:decoration-2 text-sm">View Everclear Profile →</Link>
                 </div>
               </div>
 
               <div className="bg-white border border-line p-8 rounded-md">
-                <h3 className="text-2xl font-heading font-bold text-ink mb-3">Envy (GoEnvy): PPC & demand generation</h3>
-                <p className="text-neutral-800 leading-relaxed mb-3">
+                <h3 className="text-2xl font-heading font-bold text-black mb-3">Envy (GoEnvy): PPC & demand generation</h3>
+                <p className="text-black leading-relaxed mb-3">
                   Envy runs PPC as part of a broader go-to-market and demand generation practice, with deep roots in the Israeli cybersecurity ecosystem. Named clients include Check Point, BrandShield, Nuvei, Wing Security, and CyberInt, and they hold HubSpot Elite Partner status, a verifiable credential in marketing automation and lead routing.
                 </p>
-                <p className="text-neutral-800 leading-relaxed">
-                  <strong className="text-ink">Considerations:</strong> Based in Ramat Gan, Israel, with a startup-focused client base tied to that ecosystem - a strong fit for Series A/B security startups with Israel ties, less suited for later-stage or unrelated enterprise buyers.
+                <p className="text-black leading-relaxed">
+                  <strong className="text-black">Considerations:</strong> Based in Ramat Gan, Israel, with a startup-focused client base tied to that ecosystem - a strong fit for Series A/B security startups with Israel ties, less suited for later-stage or unrelated enterprise buyers.
                 </p>
                 <div className="mt-4">
-                  <Link href="/agency/envy-goenvy" className="text-ink font-bold underline hover:text-accent text-sm">View Envy Profile →</Link>
+                  <Link href="/agency/envy-goenvy" className="text-black font-bold underline hover:decoration-2 text-sm">View Envy Profile →</Link>
                 </div>
               </div>
             </div>
@@ -380,107 +380,107 @@ export default function BestCybersecurityMarketingAgency() {
 
           {/* Best For Category Comparison */}
           <section className="bg-panel border border-line p-10 mb-12 rounded-md">
-            <h2 className="text-3xl font-heading font-bold text-ink mb-4">
+            <h2 className="text-3xl font-heading font-bold text-black mb-4">
               Channel snapshots
             </h2>
-            <p className="text-neutral-800 text-lg leading-relaxed mb-8">
-              The right agency depends on which channel drives your pipeline. These are snapshots of agencies active in each channel, not a ranking, with deeper comparisons in our specialist guides. We name no leader in any channel - compare the <Link href="/best-for/seo" className="text-ink underline hover:text-accent">SEO</Link> and <Link href="/best-for/ai-visibility" className="text-ink underline hover:text-accent">AI visibility</Link> listings, and the rest of the directory, yourself.
+            <p className="text-black text-lg leading-relaxed mb-8">
+              The right agency depends on which channel drives your pipeline. These are snapshots of agencies active in each channel, not a ranking, with deeper comparisons in our specialist guides. We name no leader in any channel - compare the <Link href="/best-for/seo" className="text-black underline hover:decoration-2">SEO</Link> and <Link href="/best-for/ai-visibility" className="text-black underline hover:decoration-2">AI visibility</Link> listings, and the rest of the directory, yourself.
             </p>
 
             <div className="grid md:grid-cols-2 gap-6">
               <div className="bg-white border border-line p-6 rounded-md">
-                <p className="text-neutral-600 text-xs mb-2">Positioning</p>
-                <h3 className="text-xl font-heading font-bold text-ink mb-2">Everclear Marketing</h3>
-                <p className="text-neutral-800 leading-relaxed mb-3">
+                <p className="text-black text-xs mb-2">Positioning</p>
+                <h3 className="text-xl font-heading font-bold text-black mb-2">Everclear Marketing</h3>
+                <p className="text-black leading-relaxed mb-3">
                   Based near the cybersecurity corridor in Columbia, Maryland, Everclear helps security companies articulate what makes them different. A fit when your biggest challenge is differentiation and messaging rather than traffic.
                 </p>
-                <Link href="/agency/everclear-marketing" className="text-ink font-bold underline hover:text-accent text-sm">View Everclear profile →</Link>
+                <Link href="/agency/everclear-marketing" className="text-black font-bold underline hover:decoration-2 text-sm">View Everclear profile →</Link>
               </div>
 
               <div className="bg-white border border-line p-6 rounded-md">
-                <p className="text-neutral-600 text-xs mb-2">PPC</p>
-                <h3 className="text-xl font-heading font-bold text-ink mb-2">Envy (GoEnvy)</h3>
-                <p className="text-neutral-800 leading-relaxed mb-3">
+                <p className="text-black text-xs mb-2">PPC</p>
+                <h3 className="text-xl font-heading font-bold text-black mb-2">Envy (GoEnvy)</h3>
+                <p className="text-black leading-relaxed mb-3">
                   PPC within a wider demand generation and go-to-market practice, HubSpot Elite Partner, with named clients including Check Point and Nuvei.
                 </p>
-                <Link href="/blog/best-cybersecurity-ppc-agency" className="text-ink font-bold underline hover:text-accent text-sm">Read the cybersecurity PPC guide →</Link>
+                <Link href="/blog/best-cybersecurity-ppc-agency" className="text-black font-bold underline hover:decoration-2 text-sm">Read the cybersecurity PPC guide →</Link>
               </div>
 
               <div className="bg-white border border-line p-6 rounded-md">
-                <p className="text-neutral-600 text-xs mb-2">Enterprise PR</p>
-                <h3 className="text-xl font-heading font-bold text-ink mb-2">Eskenzi PR</h3>
-                <p className="text-neutral-800 leading-relaxed mb-3">
+                <p className="text-black text-xs mb-2">Enterprise PR</p>
+                <h3 className="text-xl font-heading font-bold text-black mb-2">Eskenzi PR</h3>
+                <p className="text-black leading-relaxed mb-3">
                   One of the longest-established dedicated cybersecurity PR agencies in the world, founded in 1995, with clients including Nozomi Networks, Cato Networks, and KnowBe4. Built for security vendors that want a specialist rather than a generalist tech PR shop.
                 </p>
-                <Link href="/blog/cybersecurity-pr-agency" className="text-ink font-bold underline hover:text-accent text-sm">Read the cybersecurity PR guide →</Link>
+                <Link href="/blog/cybersecurity-pr-agency" className="text-black font-bold underline hover:decoration-2 text-sm">Read the cybersecurity PR guide →</Link>
               </div>
 
               <div className="bg-white border border-line p-6 rounded-md">
-                <p className="text-neutral-600 text-xs mb-2">Thought Leadership</p>
-                <h3 className="text-xl font-heading font-bold text-ink mb-2">Highwire</h3>
-                <p className="text-neutral-800 leading-relaxed mb-3">
+                <p className="text-black text-xs mb-2">Thought Leadership</p>
+                <h3 className="text-xl font-heading font-bold text-black mb-2">Highwire</h3>
+                <p className="text-black leading-relaxed mb-3">
                   A dedicated cybersecurity practice (HWCyberSquad) covering incident response communications, RSAC presence, and deep security media relationships, with clients including CrowdStrike, Barracuda, SolarWinds, Splunk, Rapid7, and Illumio.
                 </p>
-                <Link href="/agency/highwire" className="text-ink font-bold underline hover:text-accent text-sm">View Highwire profile →</Link>
+                <Link href="/agency/highwire" className="text-black font-bold underline hover:decoration-2 text-sm">View Highwire profile →</Link>
               </div>
 
               <div className="bg-white border border-line p-6 rounded-md">
-                <p className="text-neutral-600 text-xs mb-2">Enterprise</p>
-                <h3 className="text-xl font-heading font-bold text-ink mb-2">Touchdown PR</h3>
-                <p className="text-neutral-800 leading-relaxed mb-3">
+                <p className="text-black text-xs mb-2">Enterprise</p>
+                <h3 className="text-xl font-heading font-bold text-black mb-2">Touchdown PR</h3>
+                <p className="text-black leading-relaxed mb-3">
                   Transatlantic enterprise technology PR, part of Ruder Finn, with offices across the UK, US, Germany, Netherlands, France, and Israel, and strong analyst relations across Gartner, Forrester, and 451 Research. Built for multi-region security vendors with complex media needs.
                 </p>
-                <Link href="/blog/best-cybersecurity-marketing-agency-startups-vs-enterprise" className="text-ink font-bold underline hover:text-accent text-sm">Enterprise vs startups guide →</Link>
+                <Link href="/blog/best-cybersecurity-marketing-agency-startups-vs-enterprise" className="text-black font-bold underline hover:decoration-2 text-sm">Enterprise vs startups guide →</Link>
               </div>
 
               <div className="bg-white border border-line p-6 rounded-md">
-                <p className="text-neutral-600 text-xs mb-2">Demand Generation</p>
-                <h3 className="text-xl font-heading font-bold text-ink mb-2">Envy / GoEnvy</h3>
-                <p className="text-neutral-800 leading-relaxed mb-3">
+                <p className="text-black text-xs mb-2">Demand Generation</p>
+                <h3 className="text-xl font-heading font-bold text-black mb-2">Envy / GoEnvy</h3>
+                <p className="text-black leading-relaxed mb-3">
                   Working from the Israeli cybersecurity ecosystem, Envy specialises in go-to-market and demand generation for security startups, with a deep understanding of how early-stage vendors break through a crowded market.
                 </p>
-                <Link href="/agency/envy-goenvy" className="text-ink font-bold underline hover:text-accent text-sm">View Envy profile →</Link>
+                <Link href="/agency/envy-goenvy" className="text-black font-bold underline hover:decoration-2 text-sm">View Envy profile →</Link>
               </div>
             </div>
           </section>
 
           {/* Sources & References */}
           <section className="bg-panel border border-line p-10 mb-12 rounded-md">
-            <h2 className="text-3xl font-heading font-bold text-ink mb-6">
+            <h2 className="text-3xl font-heading font-bold text-black mb-6">
               Sources & references
             </h2>
-            <p className="text-neutral-800 text-base leading-relaxed mb-6">
+            <p className="text-black text-base leading-relaxed mb-6">
               Our assessment draws on publicly available data, agency websites, third-party review platforms, and industry research. Key sources include:
             </p>
             <ul className="space-y-3 list-none pl-0">
-              <li className="text-neutral-800 flex items-start gap-3">
-                <span className="mt-0.5 text-accent" aria-hidden="true">&#8226;</span>
+              <li className="text-black flex items-start gap-3">
+                <span className="mt-0.5 text-black" aria-hidden="true">&#8226;</span>
                 <span>
-                  <a href="https://www.gartner.com/en/marketing" target="_blank" rel={externalRel("https://www.gartner.com/en/marketing")} className="text-ink underline hover:text-accent font-bold">Gartner Marketing Research</a> - Industry benchmarks and marketing technology trends
+                  <a href="https://www.gartner.com/en/marketing" target="_blank" rel={externalRel("https://www.gartner.com/en/marketing")} className="text-black underline hover:decoration-2 font-bold">Gartner Marketing Research</a> - Industry benchmarks and marketing technology trends
                 </span>
               </li>
-              <li className="text-neutral-800 flex items-start gap-3">
-                <span className="mt-0.5 text-accent" aria-hidden="true">&#8226;</span>
+              <li className="text-black flex items-start gap-3">
+                <span className="mt-0.5 text-black" aria-hidden="true">&#8226;</span>
                 <span>
-                  <a href="https://cybersecurityventures.com/" target="_blank" rel={externalRel("https://cybersecurityventures.com/")} className="text-ink underline hover:text-accent font-bold">Cybersecurity Ventures</a> - Market sizing and cybersecurity industry reports
+                  <a href="https://cybersecurityventures.com/" target="_blank" rel={externalRel("https://cybersecurityventures.com/")} className="text-black underline hover:decoration-2 font-bold">Cybersecurity Ventures</a> - Market sizing and cybersecurity industry reports
                 </span>
               </li>
-              <li className="text-neutral-800 flex items-start gap-3">
-                <span className="mt-0.5 text-accent" aria-hidden="true">&#8226;</span>
+              <li className="text-black flex items-start gap-3">
+                <span className="mt-0.5 text-black" aria-hidden="true">&#8226;</span>
                 <span>
-                  <a href="https://clutch.co/agencies/digital-marketing/cybersecurity" target="_blank" rel={externalRel("https://clutch.co/agencies/digital-marketing/cybersecurity")} className="text-ink underline hover:text-accent font-bold">Clutch.co</a> - Verified client reviews and agency ratings
+                  <a href="https://clutch.co/agencies/digital-marketing/cybersecurity" target="_blank" rel={externalRel("https://clutch.co/agencies/digital-marketing/cybersecurity")} className="text-black underline hover:decoration-2 font-bold">Clutch.co</a> - Verified client reviews and agency ratings
                 </span>
               </li>
-              <li className="text-neutral-800 flex items-start gap-3">
-                <span className="mt-0.5 text-accent" aria-hidden="true">&#8226;</span>
+              <li className="text-black flex items-start gap-3">
+                <span className="mt-0.5 text-black" aria-hidden="true">&#8226;</span>
                 <span>
-                  <a href="https://www.forrester.com/research/" target="_blank" rel={externalRel("https://www.forrester.com/research/")} className="text-ink underline hover:text-accent font-bold">Forrester Research</a> - B2B marketing analyst frameworks
+                  <a href="https://www.forrester.com/research/" target="_blank" rel={externalRel("https://www.forrester.com/research/")} className="text-black underline hover:decoration-2 font-bold">Forrester Research</a> - B2B marketing analyst frameworks
                 </span>
               </li>
-              <li className="text-neutral-800 flex items-start gap-3">
-                <span className="mt-0.5 text-accent" aria-hidden="true">&#8226;</span>
+              <li className="text-black flex items-start gap-3">
+                <span className="mt-0.5 text-black" aria-hidden="true">&#8226;</span>
                 <span>
-                  <a href="https://cybersecurity-excellence-awards.com/" target="_blank" rel={externalRel("https://cybersecurity-excellence-awards.com/")} className="text-ink underline hover:text-accent font-bold">Cybersecurity Excellence Awards</a> - Industry award nominations and winners
+                  <a href="https://cybersecurity-excellence-awards.com/" target="_blank" rel={externalRel("https://cybersecurity-excellence-awards.com/")} className="text-black underline hover:decoration-2 font-bold">Cybersecurity Excellence Awards</a> - Industry award nominations and winners
                 </span>
               </li>
             </ul>
@@ -488,7 +488,7 @@ export default function BestCybersecurityMarketingAgency() {
 
           {/* FAQ Section */}
           <section className="bg-panel border border-line p-10 mb-12 rounded-md">
-            <h2 className="text-3xl font-heading font-bold text-ink mb-8">
+            <h2 className="text-3xl font-heading font-bold text-black mb-8">
               Frequently asked questions
             </h2>
 
@@ -496,14 +496,14 @@ export default function BestCybersecurityMarketingAgency() {
               {faqs.map((faq, index) => (
                 <details key={index} className="border border-line group">
                   <summary className="w-full text-left p-4 bg-white hover:border-accent transition-colors cursor-pointer list-none flex justify-between items-center [&::-webkit-details-marker]:hidden rounded-md">
-                    <span className="text-ink font-bold text-lg pr-4">
-                      <span className="group-open:hidden text-accent" aria-hidden="true">&#8226;</span>
+                    <span className="text-black font-bold text-lg pr-4">
+                      <span className="group-open:hidden text-black" aria-hidden="true">&#8226;</span>
                       <span className="hidden group-open:inline">▼</span>
                       {' '}{faq.question}
                     </span>
                   </summary>
                   <div className="p-6 bg-white border-t border-line rounded-md">
-                    <p className="text-ink leading-relaxed">
+                    <p className="text-black leading-relaxed">
                       {faq.answer}
                     </p>
                   </div>
@@ -514,42 +514,42 @@ export default function BestCybersecurityMarketingAgency() {
 
           {/* How to Choose */}
           <section className="bg-panel border border-line p-10 mb-12 rounded-md">
-            <h2 className="text-3xl font-heading font-bold text-ink mb-6">
+            <h2 className="text-3xl font-heading font-bold text-black mb-6">
               How to choose the best agency
             </h2>
-            <div className="text-neutral-800 space-y-4 text-base leading-relaxed">
+            <div className="text-black space-y-4 text-base leading-relaxed">
               <p>
                 When evaluating cybersecurity marketing agencies, focus on these key factors:
               </p>
               <ul className="space-y-3 list-none pl-0">
-                <li className="text-neutral-800">
-                  <strong className="text-ink">Cybersecurity experience:</strong> Look for agencies that have actually worked with security companies. Check their case studies for recognizable security brands and specific metrics.
+                <li className="text-black">
+                  <strong className="text-black">Cybersecurity experience:</strong> Look for agencies that have actually worked with security companies. Check their case studies for recognizable security brands and specific metrics.
                 </li>
-                <li className="text-neutral-800">
-                  <strong className="text-ink">Technical understanding:</strong> The agency should understand your technology well enough to discuss it intelligently with CISOs, security engineers, and enterprise buyers.
+                <li className="text-black">
+                  <strong className="text-black">Technical understanding:</strong> The agency should understand your technology well enough to discuss it intelligently with CISOs, security engineers, and enterprise buyers.
                 </li>
-                <li className="text-neutral-800">
-                  <strong className="text-ink">Service fit:</strong> Match the agency&apos;s strengths to your needs, and compare the agencies active in your channel rather than taking a single name. For PPC, Envy; for enterprise PR, Eskenzi PR, Highwire, and Touchdown PR; for positioning, Everclear and Ronin; for SEO, content, and AI visibility, Content Visit, NOLA Marketing and Obility. Compare the listings yourself.
+                <li className="text-black">
+                  <strong className="text-black">Service fit:</strong> Match the agency&apos;s strengths to your needs, and compare the agencies active in your channel rather than taking a single name. For PPC, Envy; for enterprise PR, Eskenzi PR, Highwire, and Touchdown PR; for positioning, Everclear and Ronin; for SEO, content, and AI visibility, Content Visit, NOLA Marketing and Obility. Compare the listings yourself.
                 </li>
-                <li className="text-neutral-800">
-                  <strong className="text-ink">Proven results:</strong> Ask for specific metrics from previous cybersecurity clients. Traffic increases, lead generation numbers, and media placements with actual figures - not just &quot;significant growth.&quot;
+                <li className="text-black">
+                  <strong className="text-black">Proven results:</strong> Ask for specific metrics from previous cybersecurity clients. Traffic increases, lead generation numbers, and media placements with actual figures - not just &quot;significant growth.&quot;
                 </li>
-                <li className="text-neutral-800">
-                  <strong className="text-ink">Budget alignment:</strong> Most specialized agencies charge $5,000-$15,000+ per month. Make sure their pricing fits your budget and expected ROI.
+                <li className="text-black">
+                  <strong className="text-black">Budget alignment:</strong> Most specialized agencies charge $5,000-$15,000+ per month. Make sure their pricing fits your budget and expected ROI.
                 </li>
               </ul>
-              <p className="mt-6 text-ink font-bold">
-                Start with the category that matches your biggest gap, shortlist the two or three agencies active in that channel, then verify each agency&apos;s cybersecurity-specific case studies with named clients and concrete metrics. If PR is your priority, see our dedicated guide on the <Link href="/blog/cybersecurity-pr-agency" className="underline hover:text-accent">best cybersecurity PR agencies</Link>; otherwise browse the full <Link href="/" className="underline hover:text-accent">directory</Link> to compare all agencies on their merits.
+              <p className="mt-6 text-black font-bold">
+                Start with the category that matches your biggest gap, shortlist the two or three agencies active in that channel, then verify each agency&apos;s cybersecurity-specific case studies with named clients and concrete metrics. If PR is your priority, see our dedicated guide on the <Link href="/blog/cybersecurity-pr-agency" className="underline hover:decoration-2">best cybersecurity PR agencies</Link>; otherwise browse the full <Link href="/" className="underline hover:decoration-2">directory</Link> to compare all agencies on their merits.
               </p>
             </div>
           </section>
 
           {/* CTA Section */}
           <section className="bg-band border border-line p-10 text-center rounded-md">
-            <h2 className="text-3xl font-heading font-bold text-ink mb-4">
+            <h2 className="text-3xl font-heading font-bold text-black mb-4">
               Ready to find the right agency?
             </h2>
-            <p className="text-neutral-800 text-lg mb-8">
+            <p className="text-black text-lg mb-8">
               Compare all agencies in our directory and find the best fit for your cybersecurity marketing needs
             </p>
             <div className="flex flex-col sm:flex-row gap-4 justify-center">
@@ -560,11 +560,11 @@ export default function BestCybersecurityMarketingAgency() {
                 Browse all agencies
               </Link>
             </div>
-            <p className="text-sm text-neutral-600 mt-6">
+            <p className="text-sm text-black mt-6">
               Or jump to:{' '}
-              <Link href="/agency/eskenzi-pr" className="text-ink underline hover:text-accent font-bold">Eskenzi PR</Link>{' · '}
-              <Link href="/agency/everclear-marketing" className="text-ink underline hover:text-accent font-bold">Everclear</Link>{' · '}
-              <Link href="/agency/envy-goenvy" className="text-ink underline hover:text-accent font-bold">Envy</Link>
+              <Link href="/agency/eskenzi-pr" className="text-black underline hover:decoration-2 font-bold">Eskenzi PR</Link>{' · '}
+              <Link href="/agency/everclear-marketing" className="text-black underline hover:decoration-2 font-bold">Everclear</Link>{' · '}
+              <Link href="/agency/envy-goenvy" className="text-black underline hover:decoration-2 font-bold">Envy</Link>
             </p>
           </section>
 

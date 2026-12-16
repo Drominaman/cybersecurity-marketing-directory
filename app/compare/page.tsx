@@ -31,10 +31,10 @@ export default function ComparePage() {
 
       <header className="bg-band border-b border-line relative">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-12 relative z-10">
-          <h1 className="text-4xl md:text-6xl font-heading font-bold text-ink mb-4">
+          <h1 className="text-4xl md:text-6xl font-heading font-bold text-black mb-4">
             Compare agencies
           </h1>
-          <div className="flex items-center gap-4 text-ink">
+          <div className="flex items-center gap-4 text-black">
             <p className="text-base md:text-lg">
               Select up to 3 cybersecurity marketing agencies to compare side-by-side
             </p>
@@ -48,7 +48,7 @@ export default function ComparePage() {
           'Compare services, ratings, location, specialties, and budget ranges.',
           `${agencies.length} agencies available for comparison.`,
         ]} />
-        <Suspense fallback={<div className="text-ink text-center py-12">Loading comparison...</div>}>
+        <Suspense fallback={<div className="text-black text-center py-12">Loading comparison...</div>}>
           <CompareClient agencies={agencies} />
         </Suspense>
       </main>

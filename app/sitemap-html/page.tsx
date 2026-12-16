@@ -65,7 +65,7 @@ const KEY_PAGES: [string, string][] = [
 function SectionBox({ title, children }: { title: string; children: React.ReactNode }) {
   return (
     <section className="bg-panel border border-line p-6 sm:p-10 mb-10 rounded-md">
-      <h2 className="text-2xl sm:text-3xl font-heading font-bold text-ink mb-6">
+      <h2 className="text-2xl sm:text-3xl font-heading font-bold text-black mb-6">
         {title}
       </h2>
       {children}
@@ -86,17 +86,17 @@ export default function SitemapPage() {
         <header className="bg-band border-b border-line relative">
           <div className="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8 py-12 relative z-10">
             <nav className="mb-6 text-xs">
-              <Link href="/" className="text-neutral-600 hover:text-accent transition-colors">Home</Link>
-              <span className="text-neutral-500 mx-2">&gt;</span>
-              <span className="text-ink">Sitemap</span>
+              <Link href="/" className="text-black hover:underline transition-colors">Home</Link>
+              <span className="text-black mx-2">&gt;</span>
+              <span className="text-black">Sitemap</span>
             </nav>
-            <h1 className="text-4xl sm:text-5xl font-heading font-bold text-ink mb-4">
+            <h1 className="text-4xl sm:text-5xl font-heading font-bold text-black mb-4">
               Sitemap
             </h1>
-            <p className="text-neutral-800 text-lg max-w-2xl">
+            <p className="text-black text-lg max-w-2xl">
               Every page on the directory in one place: agency profiles, service and location pages,
               and the full blog archive. For search engines, see the{' '}
-              <Link href="/sitemap.xml" className="text-ink underline hover:text-accent">XML sitemap</Link>.
+              <Link href="/sitemap.xml" className="text-black underline hover:decoration-2">XML sitemap</Link>.
             </p>
           </div>
         </header>
@@ -109,7 +109,7 @@ export default function SitemapPage() {
                 <Link
                   key={agency.id}
                   href={`/agency/${agency.id}`}
-                  className="text-neutral-800 hover:text-accent underline decoration-neutral-400 hover:decoration-accent transition-colors text-sm py-1"
+                  className="text-black hover:decoration-2 underline decoration-neutral-400 hover:decoration-accent transition-colors text-sm py-1"
                 >
                   {agency.name}
                 </Link>
@@ -123,7 +123,7 @@ export default function SitemapPage() {
                 <Link
                   key={slug}
                   href={`/best-for/${slug}`}
-                  className="text-neutral-800 hover:text-accent underline decoration-neutral-400 hover:decoration-accent transition-colors text-sm py-1"
+                  className="text-black hover:decoration-2 underline decoration-neutral-400 hover:decoration-accent transition-colors text-sm py-1"
                 >
                   Best for {name}
                 </Link>
@@ -133,13 +133,13 @@ export default function SitemapPage() {
 
           <div className="grid md:grid-cols-2 gap-6 mb-10">
             <div className="bg-panel border border-line p-6 sm:p-8 rounded-md">
-              <h2 className="text-xl font-heading font-bold text-ink mb-4">Location Pages</h2>
+              <h2 className="text-xl font-heading font-bold text-black mb-4">Location Pages</h2>
               <div className="flex flex-col gap-2">
                 {LOCATIONS.map(([slug, name]) => (
                   <Link
                     key={slug}
                     href={`/location/${slug}`}
-                    className="text-neutral-800 hover:text-accent underline decoration-neutral-400 hover:decoration-accent transition-colors text-sm"
+                    className="text-black hover:decoration-2 underline decoration-neutral-400 hover:decoration-accent transition-colors text-sm"
                   >
                     Agencies in {name}
                   </Link>
@@ -148,13 +148,13 @@ export default function SitemapPage() {
             </div>
 
             <div className="bg-panel border border-line p-6 sm:p-8 rounded-md">
-              <h2 className="text-xl font-heading font-bold text-ink mb-4">By Company Stage</h2>
+              <h2 className="text-xl font-heading font-bold text-black mb-4">By Company Stage</h2>
               <div className="flex flex-col gap-2">
                 {AUDIENCES.map(([slug, name]) => (
                   <Link
                     key={slug}
                     href={`/best-for-audience/${slug}`}
-                    className="text-neutral-800 hover:text-accent underline decoration-neutral-400 hover:decoration-accent transition-colors text-sm"
+                    className="text-black hover:decoration-2 underline decoration-neutral-400 hover:decoration-accent transition-colors text-sm"
                   >
                     Best for {name}
                   </Link>
@@ -169,9 +169,9 @@ export default function SitemapPage() {
                 <Link
                   key={tag.slug}
                   href={`/blog/tag/${tag.slug}`}
-                  className="bg-white border border-line text-neutral-800 hover:text-accent hover:border-accent transition-colors px-3 py-1.5 text-xs font-bold rounded-md"
+                  className="bg-white border border-line text-black hover:underline hover:border-accent transition-colors px-3 py-1.5 text-xs font-bold rounded-md"
                 >
-                  {tag.name} <span className="text-neutral-500">({tag.postCount})</span>
+                  {tag.name} <span className="text-black">({tag.postCount})</span>
                 </Link>
               ))}
             </div>
@@ -183,7 +183,7 @@ export default function SitemapPage() {
                 <Link
                   key={post.slug}
                   href={`/blog/${post.slug}`}
-                  className="text-neutral-800 hover:text-accent underline decoration-neutral-400 hover:decoration-accent transition-colors text-sm py-1"
+                  className="text-black hover:decoration-2 underline decoration-neutral-400 hover:decoration-accent transition-colors text-sm py-1"
                 >
                   {post.title}
                 </Link>
@@ -197,7 +197,7 @@ export default function SitemapPage() {
                 <Link
                   key={href}
                   href={href}
-                  className="text-neutral-800 hover:text-accent underline decoration-neutral-400 hover:decoration-accent transition-colors text-sm"
+                  className="text-black hover:decoration-2 underline decoration-neutral-400 hover:decoration-accent transition-colors text-sm"
                 >
                   {label}
                 </Link>

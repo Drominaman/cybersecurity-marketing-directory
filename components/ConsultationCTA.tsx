@@ -134,7 +134,7 @@ export default function ConsultationCTA() {
     >
       <button
         onClick={handleDismiss}
-        className="absolute top-2 right-3 text-neutral-600 hover:text-accent text-xl font-bold transition-colors"
+        className="absolute top-2 right-3 text-black hover:underline text-xl font-bold transition-colors"
         aria-label="Dismiss"
       >
         &times;
@@ -142,15 +142,15 @@ export default function ConsultationCTA() {
 
       {status === 'success' ? (
         <div className="text-center py-2">
-          <p className="text-ink font-heading font-bold text-sm mb-1">We&apos;ll be in touch</p>
-          <p className="text-neutral-600 text-xs">Check your inbox soon.</p>
+          <p className="text-black font-heading font-bold text-sm mb-1">We&apos;ll be in touch</p>
+          <p className="text-black text-xs">Check your inbox soon.</p>
         </div>
       ) : (
         <>
-          <p className="text-xs font-bold text-neutral-600 mb-1">
+          <p className="text-xs font-bold text-black mb-1">
             Free consultation
           </p>
-          <p className="text-ink font-heading font-bold text-sm mb-4">
+          <p className="text-black font-heading font-bold text-sm mb-4">
             Get a free {contextText} consultation
           </p>
 
@@ -171,7 +171,7 @@ export default function ConsultationCTA() {
               value={email}
               onChange={(e) => setEmail(e.target.value)}
               placeholder="your@email.com"
-              className="w-full px-3 py-2 border border-line bg-white text-ink text-sm placeholder-neutral-400 outline-none focus:border-ink rounded-md"
+              className="w-full px-3 py-2 border border-line bg-white text-black text-sm placeholder-black outline-none focus:border-ink rounded-md"
             />
             <button
               type="submit"
@@ -181,7 +181,7 @@ export default function ConsultationCTA() {
               {status === 'submitting' ? 'Sending...' : 'Get consultation'}
             </button>
             {status === 'error' && (
-              <p className="text-red-600 text-xs text-center">Something went wrong. Try again.</p>
+              <p className="text-black text-xs text-center">Something went wrong. Try again.</p>
             )}
           </form>
         </>

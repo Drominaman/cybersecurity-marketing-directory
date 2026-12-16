@@ -9,13 +9,13 @@ export default function NotFound() {
 
       <main className="flex-1 flex items-center justify-center px-4">
         <div className="text-center max-w-2xl">
-          <div className="text-9xl font-heading font-bold text-ink mb-6">
+          <div className="text-9xl font-heading font-bold text-black mb-6">
             404
           </div>
-          <h1 className="text-3xl md:text-4xl font-heading font-bold text-ink mb-4">
+          <h1 className="text-3xl md:text-4xl font-heading font-bold text-black mb-4">
             Page not found
           </h1>
-          <p className="text-neutral-600 mb-10">
+          <p className="text-black mb-10">
             The page you asked for does not exist or has moved.
           </p>
 
@@ -28,13 +28,13 @@ export default function NotFound() {
             </Link>
             <Link
               href="/blog"
-              className="bg-white text-ink px-8 py-4 font-heading font-bold hover:bg-panel transition-all border border-line hover:shadow-md rounded-md"
+              className="bg-white text-black px-8 py-4 font-heading font-bold hover:bg-panel transition-all border border-line hover:shadow-md rounded-md"
             >
               Blog
             </Link>
             <Link
               href="/best-for/seo"
-              className="bg-white text-ink px-8 py-4 font-heading font-bold hover:bg-panel transition-all border border-line hover:shadow-md rounded-md"
+              className="bg-white text-black px-8 py-4 font-heading font-bold hover:bg-panel transition-all border border-line hover:shadow-md rounded-md"
             >
               Browse services
             </Link>

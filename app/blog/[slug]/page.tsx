@@ -75,7 +75,7 @@ function mdxImage(props: React.ImgHTMLAttributes<HTMLImageElement>) {
         {...props}
       />
       {props.alt && (
-        <figcaption className="text-center text-sm text-neutral-500 mt-2 italic">
+        <figcaption className="text-center text-sm text-black mt-2 italic">
           {props.alt}
         </figcaption>
       )}
@@ -85,13 +85,13 @@ function mdxImage(props: React.ImgHTMLAttributes<HTMLImageElement>) {
 
 const mdxComponents = {
   h1: (props: React.HTMLAttributes<HTMLHeadingElement>) => (
-    <h1 className="text-3xl md:text-4xl font-heading font-bold text-ink mb-6 mt-10" {...props} />
+    <h1 className="text-3xl md:text-4xl font-heading font-bold text-black mb-6 mt-10" {...props} />
   ),
   h2: (props: React.HTMLAttributes<HTMLHeadingElement>) => (
-    <h2 className="text-2xl md:text-3xl font-heading font-bold text-ink mb-4 mt-8" {...props} />
+    <h2 className="text-2xl md:text-3xl font-heading font-bold text-black mb-4 mt-8" {...props} />
   ),
   h3: (props: React.HTMLAttributes<HTMLHeadingElement>) => (
-    <h3 className="text-xl font-heading font-bold text-neutral-800 mb-3 mt-6" {...props} />
+    <h3 className="text-xl font-heading font-bold text-black mb-3 mt-6" {...props} />
   ),
   p: (props: React.HTMLAttributes<HTMLParagraphElement>) => {
     // Markdown compiles a standalone `![alt](url)` line into a paragraph
@@ -107,38 +107,38 @@ const mdxComponents = {
     if (isImageOnly) {
       return <>{onlyChild}</>;
     }
-    return <p className="text-neutral-800 mb-4 leading-relaxed" {...props} />;
+    return <p className="text-black mb-4 leading-relaxed" {...props} />;
   },
   ul: (props: React.HTMLAttributes<HTMLUListElement>) => (
     <ul className="list-none space-y-2 mb-6 ml-4" {...props} />
   ),
   ol: (props: React.HTMLAttributes<HTMLOListElement>) => (
-    <ol className="list-decimal list-inside space-y-2 mb-6 ml-4 text-neutral-800" {...props} />
+    <ol className="list-decimal list-inside space-y-2 mb-6 ml-4 text-black" {...props} />
   ),
   li: (props: React.HTMLAttributes<HTMLLIElement>) => (
-    <li className="text-neutral-800 flex items-start gap-2">
-      <span className="mt-1 text-accent" aria-hidden="true">&#8226;</span>
+    <li className="text-black flex items-start gap-2">
+      <span className="mt-1 text-black" aria-hidden="true">&#8226;</span>
       <span {...props} />
     </li>
   ),
   a: (props: React.AnchorHTMLAttributes<HTMLAnchorElement>) => (
     <a
-      className="text-ink hover:text-accent underline transition-colors"
+      className="text-black hover:decoration-2 underline transition-colors"
       {...props}
       rel={props.href && /^https?:\/\//.test(props.href) ? externalRel(props.href) : props.rel}
     />
   ),
   blockquote: (props: React.HTMLAttributes<HTMLQuoteElement>) => (
-    <blockquote className="border-l-4 border-line pl-4 my-6 italic text-neutral-600" {...props} />
+    <blockquote className="border-l-4 border-line pl-4 my-6 italic text-black" {...props} />
   ),
   code: (props: React.HTMLAttributes<HTMLElement>) => (
-    <code className="bg-white border border-line px-2 py-1 text-sm text-neutral-800 rounded-md" {...props} />
+    <code className="bg-white border border-line px-2 py-1 text-sm text-black rounded-md" {...props} />
   ),
   pre: (props: React.HTMLAttributes<HTMLPreElement>) => (
     <pre className="bg-panel border border-line p-4 overflow-x-auto mb-6 text-sm rounded-md" {...props} />
   ),
   strong: (props: React.HTMLAttributes<HTMLElement>) => (
-    <strong className="text-ink font-bold" {...props} />
+    <strong className="text-black font-bold" {...props} />
   ),
   hr: () => (
     <hr className="border-t border-line my-8" />
@@ -158,10 +158,10 @@ const mdxComponents = {
     <tr className="border-b border-line" {...props} />
   ),
   th: (props: React.ThHTMLAttributes<HTMLTableCellElement>) => (
-    <th className="px-4 py-3 text-left text-ink font-bold border border-line" {...props} />
+    <th className="px-4 py-3 text-left text-black font-bold border border-line" {...props} />
   ),
   td: (props: React.TdHTMLAttributes<HTMLTableCellElement>) => (
-    <td className="px-4 py-3 text-ink border border-line" {...props} />
+    <td className="px-4 py-3 text-black border border-line" {...props} />
   ),
   img: mdxImage,
 };
@@ -210,7 +210,7 @@ export default async function BlogPostPage({ params }: Props) {
   ]);
 
   return (
-    <div className="min-h-screen bg-white text-ink">
+    <div className="min-h-screen bg-white text-black">
       <script
         type="application/ld+json"
         dangerouslySetInnerHTML={{ __html: JSON.stringify(articleSchema) }}
@@ -226,15 +226,15 @@ export default async function BlogPostPage({ params }: Props) {
       <div className="bg-panel border-b border-line">
         <div className="max-w-7xl mx-auto px-4 py-3">
           <nav className="flex items-center gap-4 text-sm">
-            <Link href="/" className="text-ink hover:text-accent transition-colors">
+            <Link href="/" className="text-black hover:underline transition-colors">
               Home
             </Link>
-            <span className="text-accent" aria-hidden="true">&#8226;</span>
-            <Link href="/blog" className="text-ink hover:text-accent transition-colors">
+            <span className="text-black" aria-hidden="true">&#8226;</span>
+            <Link href="/blog" className="text-black hover:underline transition-colors">
               Blog
             </Link>
-            <span className="text-accent" aria-hidden="true">&#8226;</span>
-            <span className="text-neutral-600 truncate max-w-xs">{post.title}</span>
+            <span className="text-black" aria-hidden="true">&#8226;</span>
+            <span className="text-black truncate max-w-xs">{post.title}</span>
           </nav>
         </div>
       </div>
@@ -244,26 +244,26 @@ export default async function BlogPostPage({ params }: Props) {
         {/* Article Header */}
         <header className="mb-10">
           <div className="flex flex-wrap items-center gap-4 text-sm mb-6">
-            <time dateTime={post.publishedDate} className="text-ink">
+            <time dateTime={post.publishedDate} className="text-black">
               {formattedDate}
             </time>
             {post.readingTime && (
               <>
-                <span className="text-neutral-500">•</span>
-                <span className="text-neutral-600">{post.readingTime} min read</span>
+                <span className="text-black">•</span>
+                <span className="text-black">{post.readingTime} min read</span>
               </>
             )}
-            <span className="text-neutral-500">•</span>
+            <span className="text-black">•</span>
             <Link
               href={`/blog/author/${slugify(post.author)}`}
-              className="text-ink hover:text-accent underline transition-colors"
+              className="text-black hover:decoration-2 underline transition-colors"
             >
               {post.author}
             </Link>
             {post.updatedDate && post.updatedDate !== post.publishedDate && (
               <>
-                <span className="text-neutral-500">•</span>
-                <span className="text-neutral-600 text-xs">
+                <span className="text-black">•</span>
+                <span className="text-black text-xs">
                   Updated: {new Date(post.updatedDate).toLocaleDateString('en-US', {
                     year: 'numeric',
                     month: 'short',
@@ -274,11 +274,11 @@ export default async function BlogPostPage({ params }: Props) {
             )}
           </div>
 
-          <h1 className="text-3xl md:text-5xl font-heading font-bold text-ink mb-6 leading-tight">
+          <h1 className="text-3xl md:text-5xl font-heading font-bold text-black mb-6 leading-tight">
             {post.title}
           </h1>
 
-          <p className="text-xl text-neutral-600 mb-6">
+          <p className="text-xl text-black mb-6">
             {post.excerpt}
           </p>
 
@@ -288,7 +288,7 @@ export default async function BlogPostPage({ params }: Props) {
                 <Link
                   key={tag}
                   href={`/blog/tag/${slugify(tag)}`}
-                  className="bg-white border border-line text-neutral-800 px-3 py-1 text-xs font-bold hover:border-accent hover:text-accent transition-colors rounded-md"
+                  className="bg-white border border-line text-black px-3 py-1 text-xs font-bold hover:border-accent hover:underline transition-colors rounded-md"
                 >
                   {tag}
                 </Link>
@@ -317,7 +317,7 @@ export default async function BlogPostPage({ params }: Props) {
         {/* Related Posts */}
         {relatedPosts.length > 0 && (
           <section className="border border-line bg-panel p-6 mb-10 rounded-md">
-            <h2 className="text-xl font-heading font-bold text-ink mb-6">
+            <h2 className="text-xl font-heading font-bold text-black mb-6">
               Related Articles
             </h2>
             <div className="grid md:grid-cols-3 gap-4">
@@ -327,10 +327,10 @@ export default async function BlogPostPage({ params }: Props) {
                   href={`/blog/${related.slug}`}
                   className="block bg-white border border-line p-4 hover:border-accent transition-colors rounded-md"
                 >
-                  <h3 className="text-sm font-bold text-ink mb-2 line-clamp-2">
+                  <h3 className="text-sm font-bold text-black mb-2 line-clamp-2">
                     {related.title}
                   </h3>
-                  <p className="text-xs text-neutral-500">
+                  <p className="text-xs text-black">
                     {related.readingTime} min read
                   </p>
                 </Link>

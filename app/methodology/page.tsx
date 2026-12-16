@@ -42,27 +42,27 @@ export default function MethodologyPage() {
         dangerouslySetInnerHTML={{ __html: JSON.stringify(breadcrumbSchema) }}
       />
       <SiteNav />
-      <main id="main-content" className="min-h-screen bg-white text-ink">
+      <main id="main-content" className="min-h-screen bg-white text-black">
         <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 py-12">
           {/* Breadcrumbs */}
           <nav className="mb-8 text-xs">
-            <Link href="/" className="text-neutral-600 hover:text-accent transition-colors">
+            <Link href="/" className="text-black hover:underline transition-colors">
               Home
             </Link>
-            <span className="text-neutral-500 mx-2">&gt;</span>
-            <span className="text-ink">Methodology</span>
+            <span className="text-black mx-2">&gt;</span>
+            <span className="text-black">Methodology</span>
           </nav>
 
           <div className="mb-10">
             <h1 className="text-4xl sm:text-5xl font-heading font-bold mb-4">
               How we assess and list agencies
             </h1>
-            <p className="text-neutral-800 text-lg max-w-3xl">
+            <p className="text-black text-lg max-w-3xl">
               A directory is only useful if you know how it works. This page explains how agencies get
               in, how we assess them, how often data is re-verified, who runs this site, and what
               money does and does not buy here.
             </p>
-            <p className="mt-4 text-neutral-500 text-xs">Last updated: June 2026</p>
+            <p className="mt-4 text-black text-xs">Last updated: June 2026</p>
           </div>
 
           <TldrSummary
@@ -82,14 +82,14 @@ export default function MethodologyPage() {
             <h2 className="text-2xl font-heading font-bold mb-6">
               Reviewed vs listed
             </h2>
-            <div className="space-y-4 text-neutral-800 leading-relaxed">
+            <div className="space-y-4 text-black leading-relaxed">
               <p>
-                <strong className="text-ink">Reviewed agencies</strong> have been through a full
+                <strong className="text-black">Reviewed agencies</strong> have been through a full
                 editorial assessment across the five dimensions below. No numeric score is assigned, and
                 no agency is crowned: the assessment informs our neutral profile notes, not a ranking.
               </p>
               <p>
-                <strong className="text-ink">Listed agencies</strong> have passed verification, which
+                <strong className="text-black">Listed agencies</strong> have passed verification, which
                 means we have confirmed they are a real, active agency with demonstrable cybersecurity work,
                 a working website, and accurate company information. A listing is not
                 an endorsement; it is a verified record.
@@ -107,7 +107,7 @@ export default function MethodologyPage() {
             <h2 className="text-2xl font-heading font-bold mb-6">
               How we assess agencies
             </h2>
-            <p className="text-neutral-800 leading-relaxed mb-6">
+            <p className="text-black leading-relaxed mb-6">
               We assess agencies across the five dimensions below to write accurate, neutral profiles. We
               do not turn this into a ranking or crown a leader. Assessments are reviewed quarterly and
               revised when an agency&apos;s circumstances materially change (acquisitions, rebrands, major
@@ -117,17 +117,17 @@ export default function MethodologyPage() {
               {assessmentCriteria.map((c) => (
                 <div key={c.name} className="border-l-4 border-line pl-5">
                   <div className="flex items-baseline gap-3 mb-1">
-                    <h3 className="text-lg font-heading font-bold text-ink">{c.name}</h3>
+                    <h3 className="text-lg font-heading font-bold text-black">{c.name}</h3>
                   </div>
-                  <p className="text-neutral-800 leading-relaxed text-sm">{c.detail}</p>
+                  <p className="text-black leading-relaxed text-sm">{c.detail}</p>
                 </div>
               ))}
             </div>
-            <p className="text-neutral-800 leading-relaxed mt-6">
+            <p className="text-black leading-relaxed mt-6">
               This assessment informs our neutral profile notes only. The directory does not name a single best
               agency, crown category leaders, or publish &quot;Top Pick&quot; labels for anyone. Our assessment and
               editorial profiles are not for sale. The one paid option is a clearly-labelled{' '}
-              <Link href="#featured" className="text-ink underline hover:text-accent">Featured</Link>{' '}
+              <Link href="#featured" className="text-black underline hover:decoration-2">Featured</Link>{' '}
               placement, which buys position and a richer profile, never a recommendation or any change to
               how we assess an agency.
             </p>
@@ -138,13 +138,13 @@ export default function MethodologyPage() {
             <h2 className="text-2xl font-heading font-bold mb-6">
               What gets an agency listed
             </h2>
-            <div className="text-neutral-800 leading-relaxed space-y-4">
+            <div className="text-black leading-relaxed space-y-4">
               <p>To qualify for a listing, an agency must have:</p>
               <ul className="space-y-2 ml-1">
-                <li className="flex gap-3"><span className="text-accent" aria-hidden="true">&#8226;</span><span>Demonstrable cybersecurity client work: named clients, published case studies, or verifiable references</span></li>
-                <li className="flex gap-3"><span className="text-accent" aria-hidden="true">&#8226;</span><span>At least two years of operation as an agency</span></li>
-                <li className="flex gap-3"><span className="text-accent" aria-hidden="true">&#8226;</span><span>A working website and a verifiable LinkedIn company presence</span></li>
-                <li className="flex gap-3"><span className="text-accent" aria-hidden="true">&#8226;</span><span>At least one service in the categories this directory covers</span></li>
+                <li className="flex gap-3"><span className="text-black" aria-hidden="true">&#8226;</span><span>Demonstrable cybersecurity client work: named clients, published case studies, or verifiable references</span></li>
+                <li className="flex gap-3"><span className="text-black" aria-hidden="true">&#8226;</span><span>At least two years of operation as an agency</span></li>
+                <li className="flex gap-3"><span className="text-black" aria-hidden="true">&#8226;</span><span>A working website and a verifiable LinkedIn company presence</span></li>
+                <li className="flex gap-3"><span className="text-black" aria-hidden="true">&#8226;</span><span>At least one service in the categories this directory covers</span></li>
               </ul>
               <p>
                 We decline submissions that cannot demonstrate cybersecurity experience, misrepresent
@@ -160,19 +160,19 @@ export default function MethodologyPage() {
             <h2 className="text-2xl font-heading font-bold mb-6">
               Verification cadence
             </h2>
-            <div className="text-neutral-800 leading-relaxed space-y-4">
+            <div className="text-black leading-relaxed space-y-4">
               <p>
                 Directory data rots. Agencies move, rebrand, merge, and change their service mix, and most
                 directories never notice. Our process:
               </p>
               <ul className="space-y-2 ml-1">
-                <li className="flex gap-3"><span className="text-accent" aria-hidden="true">&#8226;</span><span><strong className="text-ink">On intake:</strong> website, LinkedIn, location, founding year, services, and client claims are verified against primary sources before a profile goes live</span></li>
-                <li className="flex gap-3"><span className="text-accent" aria-hidden="true">&#8226;</span><span><strong className="text-ink">Quarterly:</strong> every profile is re-checked for dead links, moved offices, rebrands, and acquisitions</span></li>
-                <li className="flex gap-3"><span className="text-accent" aria-hidden="true">&#8226;</span><span><strong className="text-ink">Continuously:</strong> corrections reported by agencies or readers are verified and applied, and material changes are recorded in the public changelog</span></li>
+                <li className="flex gap-3"><span className="text-black" aria-hidden="true">&#8226;</span><span><strong className="text-black">On intake:</strong> website, LinkedIn, location, founding year, services, and client claims are verified against primary sources before a profile goes live</span></li>
+                <li className="flex gap-3"><span className="text-black" aria-hidden="true">&#8226;</span><span><strong className="text-black">Quarterly:</strong> every profile is re-checked for dead links, moved offices, rebrands, and acquisitions</span></li>
+                <li className="flex gap-3"><span className="text-black" aria-hidden="true">&#8226;</span><span><strong className="text-black">Continuously:</strong> corrections reported by agencies or readers are verified and applied, and material changes are recorded in the public changelog</span></li>
               </ul>
               <p>
                 Profiles carry a last-verified date. If you spot something wrong,{' '}
-                <Link href="/contact?reason=correction" className="text-ink underline hover:text-accent">
+                <Link href="/contact?reason=correction" className="text-black underline hover:decoration-2">
                   contact us
                 </Link>{' '}
                 and we will check it.
@@ -185,13 +185,13 @@ export default function MethodologyPage() {
             <h2 className="text-2xl font-heading font-bold mb-6">
               Independence
             </h2>
-            <div className="text-neutral-800 leading-relaxed space-y-4">
+            <div className="text-black leading-relaxed space-y-4">
               <p>
                 The directory does not recommend, rank, or crown any agency. Every agency is assessed against
                 the same five dimensions and listed neutrally, and the comparison is left to you. There is
                 no Best Overall, no category leader, and no &quot;Top Pick&quot; in the listings. The one paid
                 option, a{' '}
-                <Link href="#featured" className="text-ink underline hover:text-accent">Featured</Link>{' '}
+                <Link href="#featured" className="text-black underline hover:decoration-2">Featured</Link>{' '}
                 placement, is always labelled and boosts position only: it is not a recommendation and does
                 not change how any other agency is listed.
               </p>
@@ -207,25 +207,25 @@ export default function MethodologyPage() {
             <h2 className="text-2xl font-heading font-bold mb-6">
               Featured listings
             </h2>
-            <div className="text-neutral-800 leading-relaxed space-y-4">
+            <div className="text-black leading-relaxed space-y-4">
               <p>
-                A listing can be <strong className="text-ink">Featured</strong>. A featured listing
-                is a <strong className="text-ink">paid placement</strong>: an agency pays to be shown
+                A listing can be <strong className="text-black">Featured</strong>. A featured listing
+                is a <strong className="text-black">paid placement</strong>: an agency pays to be shown
                 at the top of the directory, with a richer profile, and it carries a{' '}
-                <span className="inline-block text-[10px] text-neutral-600">Sponsored</span>{' '}
+                <span className="inline-block text-[10px] text-black">Sponsored</span>{' '}
                 label wherever it appears.
               </p>
-              <p className="text-ink font-bold">What a featured placement does not buy:</p>
+              <p className="text-black font-bold">What a featured placement does not buy:</p>
               <ul className="space-y-2 ml-1">
-                <li className="flex gap-3"><span className="text-accent" aria-hidden="true">&#8226;</span><span>It does not buy a recommendation, ranking, score, &quot;Top Pick&quot;, or any editorial endorsement. Featured means a labelled placement, not best.</span></li>
-                <li className="flex gap-3"><span className="text-accent" aria-hidden="true">&#8226;</span><span>It does not change how any <em>other</em> agency is listed, described, or ordered. The rest of the directory stays neutral.</span></li>
-                <li className="flex gap-3"><span className="text-accent" aria-hidden="true">&#8226;</span><span>It does not change our assessment or the facts on the featured agency&apos;s own profile, which are verified the same way as everyone else&apos;s.</span></li>
+                <li className="flex gap-3"><span className="text-black" aria-hidden="true">&#8226;</span><span>It does not buy a recommendation, ranking, score, &quot;Top Pick&quot;, or any editorial endorsement. Featured means a labelled placement, not best.</span></li>
+                <li className="flex gap-3"><span className="text-black" aria-hidden="true">&#8226;</span><span>It does not change how any <em>other</em> agency is listed, described, or ordered. The rest of the directory stays neutral.</span></li>
+                <li className="flex gap-3"><span className="text-black" aria-hidden="true">&#8226;</span><span>It does not change our assessment or the facts on the featured agency&apos;s own profile, which are verified the same way as everyone else&apos;s.</span></li>
               </ul>
               <p>
                 A featured placement is the only paid position on the site, and it is always labelled.
                 Everything outside the Featured label is editorial and is not for sale. To ask about a
                 featured placement,{' '}
-                <Link href="/contact?reason=featured-listing" className="text-ink underline hover:text-accent">
+                <Link href="/contact?reason=featured-listing" className="text-black underline hover:decoration-2">
                   contact us
                 </Link>.
               </p>
@@ -237,10 +237,10 @@ export default function MethodologyPage() {
             <h2 className="text-2xl font-heading font-bold mb-6">
               Submissions and paid evaluation
             </h2>
-            <div className="text-neutral-800 leading-relaxed space-y-4">
+            <div className="text-black leading-relaxed space-y-4">
               <p>
                 We encourage agencies with genuine cybersecurity experience to{' '}
-                <Link href="/submit-agency" className="text-ink underline hover:text-accent">
+                <Link href="/submit-agency" className="text-black underline hover:decoration-2">
                   submit for evaluation
                 </Link>
                 . Submissions carry a fee because evaluation is real work: researching your client base,
@@ -248,7 +248,7 @@ export default function MethodologyPage() {
                 maintaining your data quarterly after you are live.
               </p>
               <p>
-                <strong className="text-ink">The fee buys the evaluation, not the outcome.</strong>{' '}
+                <strong className="text-black">The fee buys the evaluation, not the outcome.</strong>{' '}
                 Paying does not guarantee a listing, does not influence your assessment, and does not buy a
                 recommendation, ranking, or favourable editorial language, because we do not rank or
                 recommend agencies. Agencies we decline receive a full refund and a short explanation of
@@ -256,7 +256,7 @@ export default function MethodologyPage() {
               </p>
               <p>
                 See current tiers and what each includes on the{' '}
-                <Link href="/submit-agency" className="text-ink underline hover:text-accent">
+                <Link href="/submit-agency" className="text-black underline hover:decoration-2">
                   listing page
                 </Link>
                 .
@@ -269,7 +269,7 @@ export default function MethodologyPage() {
             <h2 className="text-2xl font-heading font-bold mb-6">
               Agency of the Year
             </h2>
-            <div className="text-neutral-800 leading-relaxed space-y-4">
+            <div className="text-black leading-relaxed space-y-4">
               <p>
                 Once a year we run the {agencyOfTheYear.name} award. It is separate from the directory.
                 Entry is free, an outside panel judges it, and nothing we are paid for affects it. The
@@ -277,7 +277,7 @@ export default function MethodologyPage() {
               </p>
               <p>
                 Agencies connected to the people who run this directory cannot enter. See the{' '}
-                <Link href={agencyOfTheYear.path} className="text-ink underline hover:text-accent">
+                <Link href={agencyOfTheYear.path} className="text-black underline hover:decoration-2">
                   award rules and dates
                 </Link>
                 .

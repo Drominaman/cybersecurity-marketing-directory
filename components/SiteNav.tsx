@@ -26,14 +26,14 @@ export default function SiteNav() {
           </span>
           <span className="font-heading font-bold leading-tight text-[15px] sm:text-base">
             Cybersecurity Marketing
-            <span className="block text-[11px] font-medium tracking-[0.3em] text-white/70 uppercase">Agencies</span>
+            <span className="block text-[11px] font-medium tracking-[0.3em] text-white uppercase">Agencies</span>
           </span>
         </Link>
 
         {/* Desktop nav */}
         <div className="hidden md:flex items-center gap-7 text-sm">
           {links.map(({ href, label }) => (
-            <Link key={href} href={href} className="font-medium text-white hover:text-accent transition-colors">
+            <Link key={href} href={href} className="font-medium text-white hover:underline transition-colors">
               {label}
             </Link>
           ))}
@@ -48,7 +48,7 @@ export default function SiteNav() {
         {/* Hamburger button */}
         <button
           onClick={() => setMenuOpen(!menuOpen)}
-          className="md:hidden text-white text-xl px-2 py-1 hover:text-accent transition-colors"
+          className="md:hidden text-white text-xl px-2 py-1 hover:underline transition-colors"
           aria-label="Toggle menu"
           aria-expanded={menuOpen}
         >
@@ -64,7 +64,7 @@ export default function SiteNav() {
               key={href}
               href={href}
               onClick={() => setMenuOpen(false)}
-              className="block py-3 text-sm font-medium text-white hover:text-accent transition-colors border-b border-white/15"
+              className="block py-3 text-sm font-medium text-white hover:underline transition-colors border-b border-white/15"
             >
               {label}
             </Link>

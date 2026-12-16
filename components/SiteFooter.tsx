@@ -53,9 +53,9 @@ export default function SiteFooter() {
                 {col.links.map((l) => (
                   <li key={l.href}>
                     {l.plain ? (
-                      <a href={l.href} className="text-white/75 hover:text-accent transition-colors">{l.label}</a>
+                      <a href={l.href} className="text-white hover:underline transition-colors">{l.label}</a>
                     ) : (
-                      <Link href={l.href} className="text-white/75 hover:text-accent transition-colors">{l.label}</Link>
+                      <Link href={l.href} className="text-white hover:underline transition-colors">{l.label}</Link>
                     )}
                   </li>
                 ))}
@@ -63,7 +63,7 @@ export default function SiteFooter() {
             </div>
           ))}
         </div>
-        <div className="border-t border-white/15 pt-6 flex flex-col md:flex-row md:items-start md:justify-between gap-4 text-xs text-white/70">
+        <div className="border-t border-white/15 pt-6 flex flex-col md:flex-row md:items-start md:justify-between gap-4 text-xs text-white">
           <p className="max-w-md leading-relaxed">
             A directory of cybersecurity marketing agencies, with named clients, documented work and a published methodology.
           </p>

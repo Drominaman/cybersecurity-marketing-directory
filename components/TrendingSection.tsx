@@ -72,10 +72,10 @@ export default function TrendingSection({ agencyNamesById, postTitlesBySlug }: T
 
   return (
     <div className="bg-panel border border-line p-10 mt-20 rounded-md">
-      <h2 className="text-3xl font-heading font-bold text-ink mb-2">
+      <h2 className="text-3xl font-heading font-bold text-black mb-2">
         Trending Now
       </h2>
-      <p className="text-neutral-800 mb-8">
+      <p className="text-black mb-8">
         {readers !== null
           ? `Read by ${readers.toLocaleString()} visitors in the last 30 days. Ranked by page views, counted by this site's own cookieless beacon.`
           : "Ranked by page views over the last 30 days, counted by this site's own cookieless beacon."}
@@ -87,11 +87,11 @@ export default function TrendingSection({ agencyNamesById, postTitlesBySlug }: T
             href={item.href}
             className="flex items-center justify-between gap-3 bg-white border border-line px-4 py-3 hover:border-accent transition-colors group rounded-md"
           >
-            <span className="text-ink text-sm font-bold group-hover:text-accent truncate">
-              <span className="text-neutral-500 mr-2">{String(i + 1).padStart(2, '0')}</span>
+            <span className="text-black text-sm font-bold group-hover:underline truncate">
+              <span className="text-black mr-2">{String(i + 1).padStart(2, '0')}</span>
               {item.label}
             </span>
-            <span className="text-neutral-600 text-xs whitespace-nowrap">{item.views} views</span>
+            <span className="text-black text-xs whitespace-nowrap">{item.views} views</span>
           </Link>
         ))}
       </div>

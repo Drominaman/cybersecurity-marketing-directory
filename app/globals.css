@@ -32,7 +32,7 @@
 
   body {
     background-color: var(--color-page);
-    color: #1f1f24;
+    color: #000000;
     font-family: var(--font-sans);
     font-weight: 300;
     line-height: 1.6;
@@ -45,7 +45,7 @@
   h3,
   h4 {
     font-family: var(--font-montserrat), "Helvetica Neue", Helvetica, Arial, sans-serif;
-    color: var(--color-ink);
+    color: #000000;
   }
 
   strong,
@@ -56,6 +56,11 @@
   *:focus-visible {
     outline: 2px solid var(--color-accent);
     outline-offset: 2px;
+  }
+
+  ::placeholder {
+    color: #000000;
+    opacity: 1;
   }
 
   ::selection {
