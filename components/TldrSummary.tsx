@@ -8,7 +8,7 @@ interface TldrSummaryProps {
 export default function TldrSummary({ points }: TldrSummaryProps) {
   return (
     <div className="tldr-summary bg-panel rounded-md p-6 sm:p-8 mb-10">
-      <h2 className="text-lg font-semibold text-black mb-4">TL;DR</h2>
+      <h2 className="text-lg font-semibold text-black mb-4">Summary</h2>
       <ul className="space-y-2.5">
         {points.map((point, i) => (
           <li key={i} className="text-black flex items-start gap-3 text-[15px] leading-relaxed">

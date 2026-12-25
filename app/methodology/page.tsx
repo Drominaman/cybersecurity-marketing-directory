@@ -68,7 +68,7 @@ export default function MethodologyPage() {
           <TldrSummary
             points={[
               'Two listing types: Reviewed (fully assessed across five dimensions) and Listed (verified basics).',
-              'The directory does not rank agencies, name a single best, or crown category leaders. We list every agency neutrally and let you compare on documented results.',
+              'The directory does not rank agencies, name a single best, or crown category leaders. Agencies are compared on documented results.',
               'A separate annual award, Cybersecurity Marketing Agency of the Year, is free to enter and judged by an outside panel. It does not change how any agency is listed.',
               'Every profile is re-verified quarterly and carries a last-verified date.',
               'We are independent: every agency is held to the same criteria and none receives a recommendation.',

@@ -212,24 +212,15 @@ export default function Home() {
               <a href="https://clutch.co/agencies/digital-marketing/cybersecurity" target="_blank" rel={externalRel("https://clutch.co/agencies/digital-marketing/cybersecurity")} className="underline hover:decoration-2">third-party review platforms like Clutch</a>,{' '}
               <a href="https://www.linkedin.com/" target="_blank" rel={externalRel("https://www.linkedin.com/")} className="underline hover:decoration-2">LinkedIn company profiles</a>, and documented client results.
             </p>
-            <p className="text-black font-bold">
-              Browse the directory above and find the right partner for your security company.
-            </p>
           </div>
         </div>
 
         {/* Comparison Table */}
         {allAgencies.length > 0 && (
           <div className="mt-20">
-            <h2 className="text-3xl font-heading font-bold text-black mb-4">
-              Stats comparison
+            <h2 className="text-3xl font-heading font-bold text-black mb-10">
+              Prices, services and clients compared
             </h2>
-            <p className="text-black mb-4">
-              Compare all agencies side-by-side
-            </p>
-            <p className="text-black mb-10">
-              Compare all cybersecurity marketing agencies side-by-side.
-            </p>
             <ComparisonTable agencies={allAgencies} />
           </div>
         )}
